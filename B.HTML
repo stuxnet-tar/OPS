@@ -544,7 +544,7 @@
         // ════════════════════════════════════════════════════════════════
         //  FILE REGISTRY — Add / edit files here.
         //  Each entry must have: name, filename, path, type, category.
-        //  Path should be relative to this HTML file (e.g. "foo.pdf").
+        //  Path should be relative to this HTML file (e.g. "PDFs/Mathematics/foo.pdf").
         //  Categories are auto-detected from filename patterns, but you can
         //  override by setting category explicitly.
         // ════════════════════════════════════════════════════════════════
@@ -573,111 +573,116 @@
 
         // ─── Build the file list ──────────────────────────────────────
 
-        // 1. All PDFs (math notes, worksheets, answer keys) – we'll manually list them from the directory
-        const pdfFilenames = [
-            "3-D DIMENSIONAL GEOMETRY DPP.pdf",
-            "ANUJ SIR MODULE FOUNDATION.pdf",
-            "BINOMIAL THEOREM COMPLETE.pdf",
-            "caculus Test 2.pdf",
-            "CARTESIAN SYSTEM COMPLETE.pdf",
-            "CIRCLE COMPLETE.pdf",
-            "CIRCLE DPP WITH SOL.pdf",
-            "COMPLEX NUMBERS DPP.pdf",
-            "definite integration DPP-1.pdf",
-            "DETERMINANTS WITH SOLUTION.pdf",
-            "differentiation DPP-1.pdf",
-            "differentiation DPP-2.pdf",
-            "differentiation DPP-3.pdf",
-            "differentiation DPP-4.pdf",
-            "differentiation DPP-5.pdf",
-            "DIRECT & INDIRECT.pdf",
-            "Electricity Worksheet.pdf",
-            "ELLIPSE COMPLETE.pdf",
-            "HYPERBOLA COMPLETE.pdf",
-            "Indefinite integration DPP-2.pdf",
-            "Indefinite integration DPP-3.pdf",
-            "Indefinite integration DPP-4.pdf",
-            "Inequalities & Logarithm - 1.pdf",
-            "INVERSE TRIGONOMETRY DPP.pdf",
-            "limit conti and differ. TEST 2.pdf",
-            "Limit Test 1 (1).pdf",
-            "Limit Test 1.pdf",
-            "LWS NISHKARSH OFFLINE MATHS BOOKLET-1 F 2026-1 NDA.pdf",
-            "MATRICES WITH SOLUTION.pdf",
-            "MODULE SOLANKI SIR- 2.pdf",
-            "Motion Worksheet.pdf",
-            "NISHKARSH BATCH SOLUTION MODULE.pdf",
-            "PARABOLA COMPLETE.pdf",
-            "Parts Of Speech.pdf",
-            "Passive Voice.pdf",
-            "PERMUTATION & COMBINATION DPP.pdf",
-            "PROPERTIES OF TRIANGLE COMPLETE.pdf",
-            "Quadratic Equation - 1 (1).pdf",
-            "Quadratic Equation - 1.pdf",
-            "QUADRATIC EQUN-25 (2).pdf",
-            "RELATION COMPLETE DPP-.pdf",
-            "RELATION DPP WITHOUT SOLUTION.pdf",
-            "SEQUENCE & SERIES- complete.pdf",
-            "Sequence and Series DPP-1.pdf",
-            "SETS COMPLETE DPP-.pdf",
-            "STATISTICS DPP WITH SOLUTION.pdf",
-            "STRAIGHT LINE COMPLETE.pdf",
-            "STRAIGHT LINE DPP WITH SOL.pdf",
-            "SURPRIZE TEST.pdf",
-            "T-RATIOS & IDENTITIES DPP WITH SOL.pdf",
-            "Test 3.pdf",
-            "Test Complex Numbers-2.pdf",
-            "Test Inequalities & Logarithm-2.pdf",
-            "TEST-1 INEQUALITIES, LOGARITHM.pdf",
-            "TEST-3.pdf",
-            "Test-Binomial Theorem , Permutation & Combination.pdf",
-            "Test-Binomial Theorem-1.pdf",
-            "Test-Binomial Theorem-2.pdf",
-            "Test-Combination-.pdf",
-            "Test-Complex Numbers-1.pdf",
-            "Test-Matrices & Determinants-1.pdf",
-            "Test-Matrices & Determinants-2.pdf",
-            "Test-Matrices & Determinants-3.pdf",
-            "Test-Permutation & Combination-2.pdf",
-            "Test-Permutation.pdf",
-            "Test-Sets & Relation-1.pdf",
-            "Test-Sets & Relation-2.pdf",
-            "Test-T-Ratios & Identities-1.pdf",
-            "Test-T-ratios & Identities-2.pdf",
-            "Test-T-ratios & Identities-3.pdf",
-            "Time & Tense.pdf",
-            "TRIGONOMETRIC EQUATIONS COMPLETE.pdf",
-            "Trogonometry (1).pdf",
-            "Trogonometry.pdf",
-            "Unit 1 - Foundation Mathematics (Compared).pdf",
-            "VECTOR DPP WITH SOL.pdf",
-            "VECTOR DPP-(7-3-26) WITH SOL.pdf"
+        // 1. Study material PDFs (paths relative to this HTML file)
+        const pdfPaths = [
+            // Mathematics (71)
+            "PDFs/Mathematics/3D_Geometry_DPP_(121)_Mathematics.pdf",
+            "PDFs/Mathematics/Binomial_Theorem_and_Permutation_Combination_Test_(25)_Mathematics.pdf",
+            "PDFs/Mathematics/Binomial_Theorem_Complete_(92)_Mathematics.pdf",
+            "PDFs/Mathematics/Binomial_Theorem_Test_1_(15)_Mathematics.pdf",
+            "PDFs/Mathematics/Binomial_Theorem_Test_2_(20)_Mathematics.pdf",
+            "PDFs/Mathematics/Calculus_Test_2_(30)_Mathematics.pdf",
+            "PDFs/Mathematics/Calculus_Test_2_Copy_2_(30)_Mathematics.pdf",
+            "PDFs/Mathematics/Calculus_Test_3_(48)_Mathematics.pdf",
+            "PDFs/Mathematics/Cartesian_System_Complete_(25)_Mathematics.pdf",
+            "PDFs/Mathematics/Circle_Complete_(45)_Mathematics.pdf",
+            "PDFs/Mathematics/Circle_DPP_with_Solutions_(45)_Mathematics.pdf",
+            "PDFs/Mathematics/Combination_Test_(15)_Mathematics.pdf",
+            "PDFs/Mathematics/Complex_Numbers_DPP_(141)_Mathematics.pdf",
+            "PDFs/Mathematics/Complex_Numbers_Test_1_(25)_Mathematics.pdf",
+            "PDFs/Mathematics/Complex_Numbers_Test_2_(30)_Mathematics.pdf",
+            "PDFs/Mathematics/Definite_Integration_DPP-1_(27)_Mathematics.pdf",
+            "PDFs/Mathematics/Definite_Integration_DPP-2_(20)_Mathematics.pdf",
+            "PDFs/Mathematics/Definite_Integration_DPP-3_(11)_Mathematics.pdf",
+            "PDFs/Mathematics/Determinants_with_Solutions_(145)_Mathematics.pdf",
+            "PDFs/Mathematics/Differentiation_DPP-1_(13)_Mathematics.pdf",
+            "PDFs/Mathematics/Differentiation_DPP-2_(13)_Mathematics.pdf",
+            "PDFs/Mathematics/Differentiation_DPP-3_(25)_Mathematics.pdf",
+            "PDFs/Mathematics/Differentiation_DPP-4_(21)_Mathematics.pdf",
+            "PDFs/Mathematics/Differentiation_DPP-5_(25)_Mathematics.pdf",
+            "PDFs/Mathematics/Ellipse_Complete_(39)_Mathematics.pdf",
+            "PDFs/Mathematics/Foundation_Mathematics_Inequalities_and_Logarithms_(109)_Mathematics.pdf",
+            "PDFs/Mathematics/Foundation_Mathematics_Inequalities_and_Logarithms_Copy_2_(109)_Mathematics.pdf",
+            "PDFs/Mathematics/Hyperbola_Complete_(34)_Mathematics.pdf",
+            "PDFs/Mathematics/Indefinite_Integration_DPP-4_(20)_Mathematics.pdf",
+            "PDFs/Mathematics/Inequalities_and_Logarithm_Test_1_(25)_Mathematics.pdf",
+            "PDFs/Mathematics/Inequalities_and_Logarithm_Test_2_(25)_Mathematics.pdf",
+            "PDFs/Mathematics/Inverse_Trigonometry_DPP_(100)_Mathematics.pdf",
+            "PDFs/Mathematics/Limit_Test_1_(30)_Mathematics.pdf",
+            "PDFs/Mathematics/Limit_Test_1_Copy_2_(30)_Mathematics.pdf",
+            "PDFs/Mathematics/Limits_Continuity_and_Differentiability_Test_2_(30)_Mathematics.pdf",
+            "PDFs/Mathematics/LWS_Inequalities_and_Logarithm_Test_1_(20)_Mathematics.pdf",
+            "PDFs/Mathematics/Matrices_and_Determinants_Test_1_(30)_Mathematics.pdf",
+            "PDFs/Mathematics/Matrices_and_Determinants_Test_2_(25)_Mathematics.pdf",
+            "PDFs/Mathematics/Matrices_and_Determinants_Test_3_(20)_Mathematics.pdf",
+            "PDFs/Mathematics/Matrices_with_Solutions_(80)_Mathematics.pdf",
+            "PDFs/Mathematics/Nishkarsh_NDA_Maths_Booklet_1_(445)_Mathematics.pdf",
+            "PDFs/Mathematics/Nishkarsh_NDA_Maths_Booklet_1_Solutions_(445)_Mathematics.pdf",
+            "PDFs/Mathematics/Parabola_Complete_(29)_Mathematics.pdf",
+            "PDFs/Mathematics/Permutation_and_Combination_DPP_(184)_Mathematics.pdf",
+            "PDFs/Mathematics/Permutation_and_Combination_Test_2_(30)_Mathematics.pdf",
+            "PDFs/Mathematics/Permutation_Test_(20)_Mathematics.pdf",
+            "PDFs/Mathematics/Properties_of_Triangles_Complete_(59)_Mathematics.pdf",
+            "PDFs/Mathematics/Quadratic_Equations_Complete_(147)_Mathematics.pdf",
+            "PDFs/Mathematics/Quadratic_Equations_Test_1_(25)_Mathematics.pdf",
+            "PDFs/Mathematics/Quadratic_Equations_Test_1_Copy_2_(25)_Mathematics.pdf",
+            "PDFs/Mathematics/Relation_Complete_DPP_with_Solutions_(50)_Mathematics.pdf",
+            "PDFs/Mathematics/Relation_DPP_without_Solutions_(50)_Mathematics.pdf",
+            "PDFs/Mathematics/Sequence_and_Series_Complete_(186)_Mathematics.pdf",
+            "PDFs/Mathematics/Sequence_and_Series_DPP-1_(41)_Mathematics.pdf",
+            "PDFs/Mathematics/Sets_and_Relation_Test_1_(15)_Mathematics.pdf",
+            "PDFs/Mathematics/Sets_and_Relation_Test_2_(25)_Mathematics.pdf",
+            "PDFs/Mathematics/Sets_Complete_DPP_(60)_Mathematics.pdf",
+            "PDFs/Mathematics/Solanki_Sir_Calculus_Module_(1132)_Mathematics.pdf",
+            "PDFs/Mathematics/Statistics_DPP_with_Solutions_(152)_Mathematics.pdf",
+            "PDFs/Mathematics/Straight_Line_Complete_(107)_Mathematics.pdf",
+            "PDFs/Mathematics/Straight_Line_DPP_with_Solutions_(107)_Mathematics.pdf",
+            "PDFs/Mathematics/Surprise_Test_Calculus_(20)_Mathematics.pdf",
+            "PDFs/Mathematics/T-Ratios_and_Identities_DPP_with_Solutions_(167)_Mathematics.pdf",
+            "PDFs/Mathematics/T-Ratios_and_Identities_Test_1_(20)_Mathematics.pdf",
+            "PDFs/Mathematics/T-Ratios_and_Identities_Test_2_(20)_Mathematics.pdf",
+            "PDFs/Mathematics/T-Ratios_and_Identities_Test_3_(20)_Mathematics.pdf",
+            "PDFs/Mathematics/Trigonometric_Equations_Complete_(30)_Mathematics.pdf",
+            "PDFs/Mathematics/Trigonometry_Complete_(410)_Mathematics.pdf",
+            "PDFs/Mathematics/Trigonometry_Complete_Copy_2_(410)_Mathematics.pdf",
+            "PDFs/Mathematics/Vector_DPP_with_Solutions_(137)_Mathematics.pdf",
+            "PDFs/Mathematics/Vector_DPP_with_Solutions_Copy_2_(137)_Mathematics.pdf",
+            // Physics (2)
+            "PDFs/Physics/Electricity_Worksheet_(25)_Physics.pdf",
+            "PDFs/Physics/Motion_Worksheet_(25)_Physics.pdf",
+            // English_Grammar (4)
+            "PDFs/English_Grammar/Direct_and_Indirect_Speech_(70)_English_Grammar.pdf",
+            "PDFs/English_Grammar/Parts_of_Speech_(100)_English_Grammar.pdf",
+            "PDFs/English_Grammar/Passive_Voice_(50)_English_Grammar.pdf",
+            "PDFs/English_Grammar/Time_and_Tense_(60)_English_Grammar.pdf",
+            // History (1)
+            "PDFs/History/Modern_History_MCQ_Practice_(50)_History.pdf"
         ];
 
-        // Answer keys PDFs
-        const answerKeyFilenames = [
-            "NDA_NA_II_2015_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_II_2016_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_II_2017_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_II_2018_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_II_2019_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_II_2021_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_II_2022_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_II_2023_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_II_2024_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_II_2025_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_I_2015_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_I_2016_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_I_2017_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_I_2018_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_I_2019_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_I_2021_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_I_2022_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_I_2023_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_I_2024_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_I_2025_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_I_2026_Maths_GAT_Answer_Key_Series_A.pdf",
-            "NDA_NA_I_II_2020_Maths_GAT_Answer_Key_Series_A.pdf"
+        // Answer keys PDFs (paths relative to this HTML file)
+        const answerKeyPaths = [
+            "PDFs/Answer_Keys/NDA_NA_I_2015_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_II_2015_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_I_2016_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_II_2016_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_I_2017_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_II_2017_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_I_2018_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_II_2018_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_I_2019_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_II_2019_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_I_II_2020_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_I_2021_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_II_2021_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_I_2022_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_II_2022_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_I_2023_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_II_2023_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_I_2024_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_II_2024_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_I_2025_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_I_2026_Answer_Key_Series_A_(270)_Mathematics_GAT.pdf",
+            "PDFs/Answer_Keys/NDA_NA_Answer_Key_Archive_Index_(0)_Mathematics_GAT.pdf"
         ];
 
         // 2. HTML files (OPS Programs)
@@ -704,7 +709,7 @@
                 entries.push({
                     name: display,
                     filename: filename,
-                    path: filename,
+                    path: `tests/${filename}`,
                     type: 'JSON',
                     category: 'Question Banks'
                 });
@@ -721,7 +726,7 @@
             jsonEntries.push({
                 name: `NDA English Grammar Mock ${num} (50Q)`,
                 filename: `NDA_English_Grammar_Mock_${num}_50Q_QForge.json`,
-                path: `NDA_English_Grammar_Mock_${num}_50Q_QForge.json`,
+                path: `tests/English_Grammar/NDA_English_Grammar_Mock_${num}_50Q_QForge.json`,
                 type: 'JSON',
                 category: 'Question Banks'
             });
@@ -733,7 +738,7 @@
             jsonEntries.push({
                 name: `NDA English Batch01 Test ${num} (50Q)`,
                 filename: `NDA_English_Batch01_Test_${num}_50Q_QForge.json`,
-                path: `NDA_English_Batch01_Test_${num}_50Q_QForge.json`,
+                path: `tests/English/NDA_English_Batch01_Test_${num}_50Q_QForge.json`,
                 type: 'JSON',
                 category: 'Question Banks'
             });
@@ -745,7 +750,7 @@
             jsonEntries.push({
                 name: `NDA Geography Batch01 Test ${num} (50Q)`,
                 filename: `NDA_Geography_Batch01_Test_${num}_50Q_QForge.json`,
-                path: `NDA_Geography_Batch01_Test_${num}_50Q_QForge.json`,
+                path: `tests/Geography/NDA_Geography_Batch01_Test_${num}_50Q_QForge.json`,
                 type: 'JSON',
                 category: 'Question Banks'
             });
@@ -757,7 +762,7 @@
             jsonEntries.push({
                 name: `NDA Science Batch01 Test ${num} (50Q)`,
                 filename: `NDA_Science_Batch01_Test_${num}_50Q_QForge.json`,
-                path: `NDA_Science_Batch01_Test_${num}_50Q_QForge.json`,
+                path: `tests/Science/NDA_Science_Batch01_Test_${num}_50Q_QForge.json`,
                 type: 'JSON',
                 category: 'Question Banks'
             });
@@ -769,7 +774,7 @@
             jsonEntries.push({
                 name: `Polity Paper ${num} (50Q)`,
                 filename: `Polity_Paper_${num}_50Q_QForge.json`,
-                path: `Polity_Paper_${num}_50Q_QForge.json`,
+                path: `tests/Indian_Polity/Polity_Paper_${num}_50Q_QForge.json`,
                 type: 'JSON',
                 category: 'Question Banks'
             });
@@ -784,7 +789,7 @@
             jsonEntries.push({
                 name: name,
                 filename: filename,
-                path: filename,
+                path: `tests/Mathematics/${filename}`,
                 type: 'JSON',
                 category: 'Question Banks'
             });
@@ -796,7 +801,7 @@
             jsonEntries.push({
                 name: `Biology General Science Paper ${num} (50Q)`,
                 filename: `Biology_General_Science_Paper_${num}_50Q_QForge.json`,
-                path: `Biology_General_Science_Paper_${num}_50Q_QForge.json`,
+                path: `tests/Biology_and_General_Science/Biology_General_Science_Paper_${num}_50Q_QForge.json`,
                 type: 'JSON',
                 category: 'Question Banks'
             });
@@ -808,7 +813,7 @@
             jsonEntries.push({
                 name: `Chemistry Paper ${num} (50Q)`,
                 filename: `Chemistry_Paper_${num}_50Q_QForge.json`,
-                path: `Chemistry_Paper_${num}_50Q_QForge.json`,
+                path: `tests/Chemistry/Chemistry_Paper_${num}_50Q_QForge.json`,
                 type: 'JSON',
                 category: 'Question Banks'
             });
@@ -820,7 +825,7 @@
             jsonEntries.push({
                 name: `English Paper ${num} (50Q)`,
                 filename: `English_Paper_${num}_50Q_QForge.json`,
-                path: `English_Paper_${num}_50Q_QForge.json`,
+                path: `tests/English/English_Paper_${num}_50Q_QForge.json`,
                 type: 'JSON',
                 category: 'Question Banks'
             });
@@ -832,7 +837,7 @@
             jsonEntries.push({
                 name: `NDA Geography Advanced Test ${num} (50Q)`,
                 filename: `NDA_Geography_Advanced_Test_${num}_50Q_QForge.json`,
-                path: `NDA_Geography_Advanced_Test_${num}_50Q_QForge.json`,
+                path: `tests/Geography/NDA_Geography_Advanced_Test_${num}_50Q_QForge.json`,
                 type: 'JSON',
                 category: 'Question Banks'
             });
@@ -844,7 +849,7 @@
             jsonEntries.push({
                 name: `History Paper ${num} (50Q)`,
                 filename: `History_Paper_${num}_50Q_QForge.json`,
-                path: `History_Paper_${num}_50Q_QForge.json`,
+                path: `tests/History/History_Paper_${num}_50Q_QForge.json`,
                 type: 'JSON',
                 category: 'Question Banks'
             });
@@ -856,7 +861,7 @@
             jsonEntries.push({
                 name: `Physics Paper ${num} (50Q)`,
                 filename: `Physics_Paper_${num}_50Q_QForge.json`,
-                path: `Physics_Paper_${num}_50Q_QForge.json`,
+                path: `tests/Physics/Physics_Paper_${num}_50Q_QForge.json`,
                 type: 'JSON',
                 category: 'Question Banks'
             });
@@ -868,7 +873,7 @@
             jsonEntries.push({
                 name: `NDA Advanced Full Mock ${num} (120Q)`,
                 filename: `NDA_Advanced_Full_Mock_${num}_120Q_QForge.json`,
-                path: `NDA_Advanced_Full_Mock_${num}_120Q_QForge.json`,
+                path: `tests/Mathematics/NDA_Advanced_Full_Mock_${num}_120Q_QForge.json`,
                 type: 'JSON',
                 category: 'Question Banks'
             });
@@ -887,23 +892,25 @@
 
         const files = [];
 
-        // Add PDFs (study material)
-        pdfFilenames.forEach(fname => {
+        // Add PDFs (study material) - entries are paths relative to this HTML file
+        pdfPaths.forEach(path => {
+            const fname = path.split('/').pop();
             files.push({
                 name: displayNameFromFilename(fname),
                 filename: fname,
-                path: fname,
+                path: path,
                 type: 'PDF',
                 category: inferCategory(fname, 'PDF')
             });
         });
 
         // Add answer keys (override category)
-        answerKeyFilenames.forEach(fname => {
+        answerKeyPaths.forEach(path => {
+            const fname = path.split('/').pop();
             files.push({
                 name: displayNameFromFilename(fname),
                 filename: fname,
-                path: fname,
+                path: path,
                 type: 'PDF',
                 category: 'Answer Keys'
             });

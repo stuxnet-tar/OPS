@@ -7,7 +7,7 @@
   <meta name="referrer" content="no-referrer">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#050a10">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src blob:; object-src blob:; frame-src blob:; connect-src 'SELF'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src blob:; object-src blob:; frame-src blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
   <title>OPS</title>
   <meta name="description" content="OPS OS, QForge and OPS combined in one encrypted offline HTML program.">
   <style>
@@ -2150,6 +2150,69 @@ body.focus-mode .content {
   display: none;
 }
 
+.lib-toolbar {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.6fr) minmax(170px, 1fr) minmax(170px, 1fr) auto;
+  align-items: end;
+  gap: 12px;
+}
+
+.lib-toolbar .btn {
+  margin-bottom: 1px;
+}
+
+.lib-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.lib-row-main {
+  min-width: 0;
+}
+
+.lib-row-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.lib-row-title strong {
+  font-size: 12px;
+}
+
+.lib-meta {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.lib-file {
+  margin: 4px 0 0;
+  color: var(--muted-2);
+  font-size: 9px;
+  overflow-wrap: anywhere;
+}
+
+.lib-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex: 0 0 auto;
+}
+
+.lib-pager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+
 @media (max-width: 1180px) {
   .grid-5 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -2248,6 +2311,19 @@ body.focus-mode .content {
   .palette {
     grid-template-columns: repeat(10, 1fr);
     max-height: 260px;
+  }
+
+  .lib-toolbar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lib-toolbar .lib-search {
+    grid-column: 1 / -1;
+  }
+
+  .lib-row {
+    align-items: stretch;
+    flex-direction: column;
   }
 }
 
@@ -2358,6 +2434,14 @@ body.focus-mode .content {
 
   .hero::after {
     display: none;
+  }
+
+  .lib-toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .lib-actions .btn {
+    flex: 1;
   }
 }
 
@@ -2727,6 +2811,7 @@ window.__OPS_SYLLABUS__=[{"id":"maths-number-systems-and-fundamentals","sourceIn
       pages: [
         ["q-home", "⌂", "Exam Control", "Launch and resume"],
         ["q-exam", "◉", "JSON Exam", "Question-pack workspace"],
+        ["q-library", "▦", "Paper Library", "All papers in tests/"],
         ["q-pdf", "▤", "PDF + OMR", "Previous-year papers"],
         ["q-results", "◎", "Results Vault", "History and trends"],
         ["q-tools", "⚒", "Practice Tools", "Accuracy, time and drills"],
@@ -2764,6 +2849,12 @@ window.__OPS_SYLLABUS__=[{"id":"maths-number-systems-and-fundamentals","sourceIn
     knowledgeId: "",
     evidenceId: "",
     pendingPack: null,
+    pendingPackSource: "",
+    paperLibrary: null,
+    paperLibraryError: "",
+    paperLibraryLoading: null,
+    paperLibraryFilter: { search: "", subject: "all", series: "all", page: 0 },
+    paperLibraryBusy: "",
     pendingPdfFile: null,
     pendingImport: null,
     pendingLegacy: null,
@@ -3228,9 +3319,17 @@ async function loadVaultRecord(id = "primary") {
         session.storageMode = "server";
         return result.vault;
       }
+
+      if (result.success === true && result.exists === false) {
+        // Server is reachable and has no vault (fresh install or reset): discard any stale
+        // browser-cached vault so the setup panel appears instead of the old lock screen.
+        await deleteVaultRecord();
+        session.storageMode = "server";
+        return null;
+      }
     }
   } catch {
-    // Server unavailable — continue to local fallback.
+    // Server unavailable - continue to local fallback.
   }
 
   try {
@@ -3900,6 +3999,7 @@ async function loadVaultRecord(id = "primary") {
       "os-secure": renderOSSecure,
       "q-home": renderQHome,
       "q-exam": renderQExam,
+      "q-library": renderQLibrary,
       "q-pdf": renderQPdf,
       "q-results": renderQResults,
       "q-tools": renderQTools,
@@ -5403,6 +5503,8 @@ async function loadVaultRecord(id = "primary") {
       },
     });
     runtime.pendingPack = null;
+    runtime.pendingPackSource = "";
+    runtime.paperLibraryBusy = "";
     markDirty();
     showPage("q-exam");
   }
@@ -5440,6 +5542,359 @@ async function loadVaultRecord(id = "primary") {
     renderQExam();
   }
 
+  const PAPER_LIBRARY_PAGE_SIZE = 24;
+
+  function encodePaperPath(relativePath) {
+    return String(relativePath || "")
+      .split("/")
+      .filter(Boolean)
+      .map((segment) => encodeURIComponent(segment))
+      .join("/");
+  }
+
+  function normalizePaperLibrary(raw) {
+    if (!raw || typeof raw !== "object" || !Array.isArray(raw.papers) || !raw.papers.length) {
+      throw new Error("The paper index is not a valid manifest.");
+    }
+    const papers = raw.papers
+      .filter((entry) => entry && typeof entry === "object" && entry.file)
+      .map((entry) => {
+        const file = String(entry.file).replace(/^.*[\\/]/, "");
+        const folder = String(entry.folder || "Other").replace(/[\\/]+/g, "_").trim() || "Other";
+        const pathSegments = String(entry.path || "")
+          .replace(/\\/g, "/")
+          .replace(/^\/+/, "")
+          .split("/")
+          .filter(Boolean);
+        const path =
+          pathSegments.length >= 2 &&
+          pathSegments[0] === "tests" &&
+          pathSegments.every((segment) => segment !== "." && segment !== "..")
+            ? pathSegments.join("/")
+            : `tests/${folder}/${file}`;
+        return {
+          file,
+          folder,
+          path,
+          id: String(entry.id || file),
+          title: String(entry.title || file.replace(/\.json$/i, "")),
+          subject: String(entry.subject || "General"),
+          series: String(entry.series || "Other Papers"),
+          seriesKey: String(entry.seriesKey || "Other"),
+          number: Number.isFinite(Number(entry.number)) ? Number(entry.number) : null,
+          questions: Math.max(0, Math.round(number(entry.questions))),
+          durationMinutes: Math.max(0, Math.round(number(entry.durationMinutes))),
+          maxMarks: number(entry.maxMarks),
+          marking: { correct: number(entry.marking?.correct, 1), incorrect: number(entry.marking?.incorrect, 0) },
+        };
+      });
+    if (!papers.length) throw new Error("The paper index contains no papers.");
+    return { ...raw, papers };
+  }
+
+  function loadPaperLibrary(force = false) {
+    if (runtime.paperLibrary && !force) return Promise.resolve(runtime.paperLibrary);
+    if (runtime.paperLibraryLoading && !force) return runtime.paperLibraryLoading;
+    runtime.paperLibraryError = "";
+    const request = fetch(`tests/manifest.json${force ? `?t=${Date.now()}` : ""}`, { cache: "no-store" })
+      .then(async (response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status} while reading tests/manifest.json.`);
+        const manifest = normalizePaperLibrary(await response.json());
+        runtime.paperLibrary = manifest;
+        runtime.paperLibraryError = "";
+        return manifest;
+      })
+      .catch((error) => {
+        runtime.paperLibraryError = error?.message || "Could not read tests/manifest.json.";
+        throw error;
+      })
+      .finally(() => {
+        runtime.paperLibraryLoading = null;
+      });
+    runtime.paperLibraryLoading = request;
+    return request;
+  }
+
+  function paperLibrarySubjects(manifest) {
+    const subjects =
+      Array.isArray(manifest.subjects) && manifest.subjects.length
+        ? manifest.subjects.slice()
+        : [...new Set(manifest.papers.map((paper) => paper.subject))];
+    return subjects.sort((a, b) => a.localeCompare(b, "en"));
+  }
+
+  function paperLibrarySeries(manifest) {
+    if (Array.isArray(manifest.series) && manifest.series.length) return manifest.series.slice();
+    return [...new Set(manifest.papers.map((paper) => paper.series))];
+  }
+
+  function paperLibraryMatches(manifest) {
+    const subjects = paperLibrarySubjects(manifest);
+    const series = paperLibrarySeries(manifest);
+    const filters = runtime.paperLibraryFilter;
+    if (filters.subject !== "all" && !subjects.includes(filters.subject)) filters.subject = "all";
+    if (filters.series !== "all" && !series.includes(filters.series)) filters.series = "all";
+    const tokens = String(filters.search || "")
+      .trim()
+      .toLowerCase()
+      .split(/\s+/)
+      .filter(Boolean);
+    const order = new Map(series.map((name, index) => [name, index]));
+    const list = manifest.papers
+      .filter((paper) => {
+        if (filters.subject !== "all" && paper.subject !== filters.subject) return false;
+        if (filters.series !== "all" && paper.series !== filters.series) return false;
+        if (!tokens.length) return true;
+        const haystack = `${paper.title} ${paper.subject} ${paper.series} ${paper.folder} ${paper.path} ${paper.file} ${paper.id}`.toLowerCase();
+        return tokens.every((token) => haystack.includes(token));
+      })
+      .sort(
+        (a, b) =>
+          String(a.folder).localeCompare(String(b.folder), "en") ||
+          (order.get(a.series) ?? 99) - (order.get(b.series) ?? 99) ||
+          (a.number ?? 9999) - (b.number ?? 9999) ||
+          a.title.localeCompare(b.title, "en"),
+      );
+    const pageCount = Math.max(1, Math.ceil(list.length / PAPER_LIBRARY_PAGE_SIZE));
+    const page = clamp(Math.round(number(filters.page, 0)), 0, pageCount - 1);
+    filters.page = page;
+    return { subjects, series, list, page, pageCount };
+  }
+
+  function openLibraryFilePicker() {
+    readFile(".json,application/json,text/plain", async (file) => {
+      const pack = parsePackText(await file.text());
+      runtime.pendingPack = pack;
+      runtime.pendingPackSource = `Uploaded file · ${file.name}`;
+      showPage("q-exam");
+      toast(`${pack.questions.length} questions validated.`, "good");
+    });
+  }
+
+  function updatePaperLibraryResults() {
+    const manifest = runtime.paperLibrary;
+    const container = $("#libResults");
+    if (!manifest || !container) return;
+    const { list, page, pageCount } = paperLibraryMatches(manifest);
+    const busy = runtime.paperLibraryBusy;
+    const start = page * PAPER_LIBRARY_PAGE_SIZE;
+    const rows = list.slice(start, start + PAPER_LIBRARY_PAGE_SIZE);
+    const total = manifest.papers.length;
+    const summary =
+      list.length === total
+        ? `${formatNumber(total, 0)} papers`
+        : `${formatNumber(list.length, 0)} of ${formatNumber(total, 0)} papers`;
+    container.innerHTML = `
+      <div class="card-head">
+        <div><h3>${escapeHtml(summary)}</h3><p>${
+          list.length
+            ? `Showing ${formatNumber(start + 1, 0)}–${formatNumber(Math.min(start + PAPER_LIBRARY_PAGE_SIZE, list.length), 0)} · Open validates a pack first; Start exam begins the timed attempt.`
+            : "No paper matches the current search and filters."
+        }</p></div>
+        <span class="pill accent">PAGE ${formatNumber(page + 1, 0)} / ${formatNumber(pageCount, 0)}</span>
+      </div>
+      ${
+        rows.length
+          ? `<div class="list">${rows
+              .map((paper) => {
+                const loading = busy === paper.path;
+                const disabled = busy ? "disabled" : "";
+                return `<div class="list-item lib-row">
+                  <div class="lib-row-main">
+                    <div class="lib-row-title"><strong>${escapeHtml(paper.title)}</strong><span class="pill">${escapeHtml(paper.subject)}</span><span class="pill">${escapeHtml(paper.folder)}</span></div>
+                    <p class="lib-meta">${escapeHtml(paper.series)} · ${formatNumber(paper.questions, 0)} Q · ${formatNumber(paper.durationMinutes, 0)} min · Max ${formatNumber(paper.maxMarks)} · +${formatNumber(paper.marking.correct)} / ${formatNumber(paper.marking.incorrect)}</p>
+                    <p class="lib-file mono">${escapeHtml(paper.path)}</p>
+                  </div>
+                  <div class="lib-actions">
+                    <button class="btn small" type="button" data-lib-open="${escapeHtml(paper.path)}" ${disabled}>${loading ? "Loading…" : "Open"}</button>
+                    <button class="btn primary small" type="button" data-lib-start="${escapeHtml(paper.path)}" ${disabled}>${loading ? "Loading…" : "Start exam"}</button>
+                  </div>
+                </div>`;
+              })
+              .join("")}</div>
+             ${
+               pageCount > 1
+                 ? `<div class="lib-pager">
+                      <button class="btn small" type="button" data-lib-page="0" ${page === 0 ? "disabled" : ""}>« First</button>
+                      <button class="btn small" type="button" data-lib-page="${page - 1}" ${page === 0 ? "disabled" : ""}>← Prev</button>
+                      <span class="pill">${formatNumber(page + 1, 0)} / ${formatNumber(pageCount, 0)}</span>
+                      <button class="btn small" type="button" data-lib-page="${page + 1}" ${page >= pageCount - 1 ? "disabled" : ""}>Next →</button>
+                      <button class="btn small" type="button" data-lib-page="${pageCount - 1}" ${page >= pageCount - 1 ? "disabled" : ""}>Last »</button>
+                    </div>`
+                 : ""
+             }`
+          : '<div class="empty">No papers match the current search and filters. Use Reset filters to restore the full library.</div>'
+      }`;
+    container.onclick = (event) => {
+      const button = event.target.closest("button");
+      if (!button) return;
+      if (button.dataset.libPage !== undefined) {
+        runtime.paperLibraryFilter.page = number(button.dataset.libPage, 0);
+        updatePaperLibraryResults();
+        $("#libResults")?.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
+      const targetPath = button.dataset.libOpen || button.dataset.libStart;
+      if (!targetPath) return;
+      const entry = manifest.papers.find((paper) => paper.path === targetPath);
+      if (!entry) return toast("That paper is missing from the current index. Refresh the index and try again.", "bad");
+      loadPaperFromLibrary(entry, button.dataset.libStart ? "start" : "open");
+    };
+  }
+
+  async function loadPaperFromLibrary(entry, mode = "open") {
+    if (runtime.paperLibraryBusy) return toast("Another paper is still loading.", "");
+    runtime.paperLibraryBusy = entry.path;
+    updatePaperLibraryResults();
+    try {
+      const response = await fetch(encodePaperPath(entry.path), { cache: "no-store" });
+      if (!response.ok) throw new Error(`The paper file returned HTTP ${response.status}.`);
+      const pack = parsePackText(await response.text());
+      if (mode === "start") {
+        const active = normalizeExamSession(session.data?.qforge?.currentSession);
+        if (active && !active.state.submitted) {
+          const replace = await confirmDialog(
+            "Replace active exam",
+            `"${active.pack.title}" is still in progress. Starting "${pack.title}" will discard that session.`,
+            "Start new exam",
+            true,
+          );
+          if (!replace) {
+            runtime.paperLibraryBusy = "";
+            if (runtime.page === "q-library") updatePaperLibraryResults();
+            toast("Active exam kept. Resume it from JSON Exam.", "");
+            return;
+          }
+        }
+      }
+      runtime.pendingPack = pack;
+      runtime.pendingPackSource = `Paper Library · ${entry.path}`;
+      runtime.paperLibraryBusy = "";
+      if (mode === "start") {
+        startExam(pack);
+        toast(`Exam started · ${pack.questions.length} questions · ${pack.durationMinutes} minutes.`, "good");
+      } else {
+        showPage("q-exam");
+        toast(`${pack.questions.length} questions validated.`, "good");
+      }
+    } catch (error) {
+      runtime.paperLibraryBusy = "";
+      if (runtime.page === "q-library") updatePaperLibraryResults();
+      const message = /Failed to fetch|NetworkError|Load failed/i.test(String(error?.message || ""))
+        ? "Could not read the paper from tests/. Serve the app over HTTP so the folder is reachable."
+        : error?.message || "The paper could not be loaded.";
+      toast(message, "bad");
+    }
+  }
+
+  function renderQLibrary() {
+    try {
+      if (!runtime.paperLibrary && !runtime.paperLibraryError) {
+        safeSetContent(`
+          <section class="page-head">
+            <div><p class="eyebrow">QFORGE // PAPER LIBRARY</p><h2>Built-in question papers</h2><p>Loading the paper index from <span class="mono">tests/manifest.json</span>…</p></div>
+          </section>
+          <section class="card"><div class="empty">Indexing all papers stored in tests/…</div></section>`);
+        loadPaperLibrary()
+          .then(() => {
+            if (runtime.page === "q-library") renderQLibrary();
+          })
+          .catch(() => {
+            if (runtime.page === "q-library") renderQLibrary();
+          });
+        return;
+      }
+      if (!runtime.paperLibrary) {
+        const message = runtime.paperLibraryError || "The paper index could not be loaded.";
+        safeSetContent(`
+          <section class="page-head">
+            <div><p class="eyebrow">QFORGE // PAPER LIBRARY</p><h2>Built-in question papers</h2><p>The built-in library reads <span class="mono">tests/manifest.json</span> and the JSON papers beside it.</p></div>
+            <div class="actions"><button class="btn primary" id="libRetry" type="button">Retry index</button><button class="btn" id="libOpenFileError" type="button">Open JSON file</button></div>
+          </section>
+          <section class="card">
+            <div class="callout danger"><strong>Paper index unavailable.</strong> ${escapeHtml(message)}</div>
+            <p style="margin-top:12px">Open this page through the local web server rather than directly from disk so the browser can read <span class="mono">tests/</span>. Individual papers can still be opened manually with Open JSON file.</p>
+            <div class="list" style="margin-top:12px">
+              <div class="list-item"><strong>1 · Start the server</strong><p>Run the PHP or static server from the project folder (see README.md) and open index.html through its http:// address.</p></div>
+              <div class="list-item"><strong>2 · Retry the index</strong><p>The library will fetch tests/manifest.json again and list every paper.</p></div>
+            </div>
+          </section>`);
+        $("#libRetry").onclick = () => {
+          runtime.paperLibrary = null;
+          runtime.paperLibraryError = "";
+          renderQLibrary();
+        };
+        $("#libOpenFileError").onclick = () => openLibraryFilePicker();
+        return;
+      }
+      const manifest = runtime.paperLibrary;
+      const { subjects, series } = paperLibraryMatches(manifest);
+      const filters = runtime.paperLibraryFilter;
+      const fullMocks = manifest.papers.filter((paper) => paper.questions === 120).length;
+      const folders = [...new Set(manifest.papers.map((paper) => paper.folder))].sort((a, b) => a.localeCompare(b, "en"));
+      const totalQuestions = number(manifest.totalQuestions) || manifest.papers.reduce((sum, paper) => sum + paper.questions, 0);
+      const option = (value, label, selected) =>
+        `<option value="${escapeHtml(value)}"${value === selected ? " selected" : ""}>${escapeHtml(label)}</option>`;
+      safeSetContent(`
+        <section class="page-head">
+          <div><p class="eyebrow">QFORGE // PAPER LIBRARY</p><h2>Built-in question papers</h2><p>All ${formatNumber(manifest.papers.length, 0)} QForge papers are organised into ${formatNumber(folders.length, 0)} subject folders inside <span class="mono">tests/</span>. Pick a paper to validate it in JSON Exam or start the timed attempt immediately.</p></div>
+          <div class="actions"><button class="btn" id="libRefresh" type="button">Refresh index</button><button class="btn" id="libOpenFile" type="button">Open JSON file</button></div>
+        </section>
+        <section class="grid grid-4">
+          ${metricCard("Papers in library", formatNumber(manifest.papers.length, 0), `${formatNumber(folders.length, 0)} subject folders in tests/`)}
+          ${metricCard("Total questions", formatNumber(totalQuestions, 0), `${formatNumber(subjects.length, 0)} subjects`)}
+          ${metricCard("Series", formatNumber(series.length, 0), "Papers, tests and mocks")}
+          ${metricCard("Full-length mocks", formatNumber(fullMocks, 0), "120 questions · 150 minutes")}
+        </section>
+        <section class="card" style="margin-top:14px">
+          <div class="lib-toolbar">
+            <label class="field lib-search"><span>Search</span><input class="input" id="libSearch" type="search" placeholder="Title, subject, folder, series or file name" value="${escapeHtml(filters.search)}" autocomplete="off"></label>
+            <label class="field"><span>Subject</span><select id="libSubject">${option("all", `All subjects (${subjects.length})`, filters.subject)}${subjects.map((subject) => option(subject, subject, filters.subject)).join("")}</select></label>
+            <label class="field"><span>Series</span><select id="libSeries">${option("all", `All series (${series.length})`, filters.series)}${series.map((name) => option(name, name, filters.series)).join("")}</select></label>
+            <button class="btn small" id="libClear" type="button">Reset filters</button>
+          </div>
+        </section>
+        <section class="card" style="margin-top:14px"><div id="libResults"></div></section>`);
+      const searchInput = $("#libSearch");
+      searchInput.oninput = () => {
+        runtime.paperLibraryFilter.search = searchInput.value;
+        runtime.paperLibraryFilter.page = 0;
+        updatePaperLibraryResults();
+      };
+      $("#libSubject").onchange = (event) => {
+        runtime.paperLibraryFilter.subject = event.target.value;
+        runtime.paperLibraryFilter.page = 0;
+        updatePaperLibraryResults();
+      };
+      $("#libSeries").onchange = (event) => {
+        runtime.paperLibraryFilter.series = event.target.value;
+        runtime.paperLibraryFilter.page = 0;
+        updatePaperLibraryResults();
+      };
+      $("#libClear").onclick = () => {
+        runtime.paperLibraryFilter = { search: "", subject: "all", series: "all", page: 0 };
+        renderQLibrary();
+      };
+      $("#libRefresh").onclick = async () => {
+        const button = $("#libRefresh");
+        button.disabled = true;
+        button.textContent = "Refreshing…";
+        try {
+          runtime.paperLibrary = null;
+          await loadPaperLibrary(true);
+          toast(`Paper index refreshed: ${runtime.paperLibrary.papers.length} papers.`, "good");
+        } catch (error) {
+          toast(runtime.paperLibraryError || error?.message || "The paper index could not be refreshed.", "bad");
+        }
+        if (runtime.page === "q-library") renderQLibrary();
+      };
+      $("#libOpenFile").onclick = () => openLibraryFilePicker();
+      updatePaperLibraryResults();
+    } catch (e) {
+      console.error("Error in renderQLibrary:", e);
+    }
+  }
+
   function renderQHome() {
     try {
       const overview = qforgeOverview();
@@ -5453,6 +5908,7 @@ async function loadVaultRecord(id = "primary") {
           <p>Run JSON question packs, practise directly from PDFs with a live OMR, preserve every attempt and turn errors into targeted drills—all inside the encrypted ecosystem vault.</p>
           <div class="actions">
             <button class="btn primary" data-go="q-exam" type="button">${active && !active.state.submitted ? "Resume JSON exam" : "Load JSON exam"}</button>
+            <button class="btn" data-go="q-library" type="button">Paper library</button>
             <button class="btn" data-go="q-pdf" type="button">${session.data.qforge.pdfSession ? "Resume PDF + OMR" : "Open PDF + OMR"}</button>
             <button class="btn" data-go="q-results" type="button">Inspect results</button>
           </div>
@@ -5500,7 +5956,7 @@ async function loadVaultRecord(id = "primary") {
       const html = `
         <section class="page-head">
           <div><p class="eyebrow">QFORGE // PACK INTAKE</p><h2>Load and validate a question pack</h2><p>Compatible with QForge packs using questions/items, options/choices, answerIndex, letter answers or 1-based answers.</p></div>
-          <div class="actions"><button class="btn" id="loadSamplePack" type="button">Use systems-check pack</button><button class="btn" id="openPackFile" type="button">Open JSON file</button></div>
+          <div class="actions"><button class="btn" id="openLibraryFromLoader" type="button">Paper library</button><button class="btn" id="loadSamplePack" type="button">Use systems-check pack</button><button class="btn" id="openPackFile" type="button">Open JSON file</button></div>
         </section>
         <section class="grid grid-3">
           <article class="card span-2">
@@ -5513,6 +5969,7 @@ async function loadVaultRecord(id = "primary") {
             ${
               pack
                 ? `<div class="kpi"><span>TITLE</span><b style="font-size:14px">${escapeHtml(pack.title)}</b><small>${escapeHtml(pack.subject)}</small></div>
+                   ${runtime.pendingPackSource ? `<p class="lib-file mono" style="margin-top:8px">SOURCE · ${escapeHtml(runtime.pendingPackSource)}</p>` : ""}
                    <div class="item-line" style="margin-top:12px"><span>Questions</span><b>${pack.questions.length}</b></div>
                    <div class="item-line"><span>Duration</span><b>${pack.durationMinutes} min</b></div>
                    <div class="item-line"><span>Marking</span><b>+${formatNumber(pack.marking.correct)} / ${formatNumber(pack.marking.incorrect)}</b></div>
@@ -5524,19 +5981,23 @@ async function loadVaultRecord(id = "primary") {
           </article>
         </section>`;
       safeSetContent(html);
+      $("#openLibraryFromLoader").onclick = () => showPage("q-library");
       $("#loadSamplePack").onclick = () => {
         runtime.pendingPack = normalizePack(samplePack());
+        runtime.pendingPackSource = "Built-in systems-check sample";
         renderExamLoader();
       };
       $("#openPackFile").onclick = () =>
         readFile(".json,application/json,text/plain", async (file) => {
           runtime.pendingPack = parsePackText(await file.text());
+          runtime.pendingPackSource = `Uploaded file · ${file.name}`;
           renderExamLoader();
           toast(`${runtime.pendingPack.questions.length} questions validated.`, "good");
         });
       $("#validatePack").onclick = () => {
         try {
           runtime.pendingPack = parsePackText($("#packCode").value);
+          runtime.pendingPackSource = "Pasted JSON";
           renderExamLoader();
           toast(`${runtime.pendingPack.questions.length} questions validated.`, "good");
         } catch (error) {
@@ -5545,6 +6006,7 @@ async function loadVaultRecord(id = "primary") {
       };
       $("#clearPack").onclick = () => {
         runtime.pendingPack = null;
+        runtime.pendingPackSource = "";
         renderExamLoader();
       };
       if (pack) {
@@ -6286,6 +6748,7 @@ async function loadVaultRecord(id = "primary") {
       })),
     });
     runtime.pendingPack = pack;
+    runtime.pendingPackSource = "Generated drill from results";
     showPage("q-exam");
     toast(`${pack.questions.length}-question drill generated.`, "good");
   }
@@ -7016,7 +7479,7 @@ async function loadVaultRecord(id = "primary") {
     try {
       const pack = runtime.paperStudioPack;
       const html = `
-        <section class="page-head"><div><p class="eyebrow">OPS OS // PAPER STUDIO</p><h2>JSON to exam paper and report</h2><p>Validate QForge-compatible JSON, create a clean printable paper and answer key, or hand the same pack directly to QForge.</p></div><div class="actions"><button class="btn" id="paperOpenFile" type="button">Open JSON</button>${pack ? '<button class="btn primary" id="paperPrint" type="button">Print paper</button>' : ""}</div></section>
+        <section class="page-head"><div><p class="eyebrow">OPS OS // PAPER STUDIO</p><h2>JSON to exam paper and report</h2><p>Validate QForge-compatible JSON, create a clean printable paper and answer key, or hand the same pack directly to QForge.</p></div><div class="actions"><button class="btn" id="paperOpenLibrary" type="button">Browse paper library</button><button class="btn" id="paperOpenFile" type="button">Open JSON</button>${pack ? '<button class="btn primary" id="paperPrint" type="button">Print paper</button>' : ""}</div></section>
         <section class="grid grid-3">
           <article class="card span-2">
             <label class="form-label" for="paperJson">QUESTION-PACK JSON</label>
@@ -7034,6 +7497,15 @@ async function loadVaultRecord(id = "primary") {
             : ""
         }`;
       safeSetContent(html);
+      $("#paperOpenLibrary").onclick = () => {
+        if (APP_MODE === "combined") {
+          runtime.workspace = "qforge";
+          runtime.selectedTool = "qforge";
+          showPage("q-library");
+        } else {
+          navigateToTool("qforge");
+        }
+      };
       $("#paperOpenFile").onclick = () => readFile(".json,application/json,text/plain", async (file) => {
         runtime.paperStudioPack = parsePackText(await file.text());
         renderOSPaperStudio();
@@ -7054,6 +7526,7 @@ async function loadVaultRecord(id = "primary") {
         $("#paperExportJson").onclick = () => downloadFile(`${pack.title.replace(/[^a-z0-9]+/gi, "-") || "QForge-pack"}.json`, JSON.stringify(pack, null, 2), "application/json");
         $("#paperSendQforge").onclick = () => {
           runtime.pendingPack = pack;
+          runtime.pendingPackSource = "OPS OS Paper Studio";
           if (APP_MODE === "combined") {
             runtime.workspace = "qforge";
             showPage("q-exam");

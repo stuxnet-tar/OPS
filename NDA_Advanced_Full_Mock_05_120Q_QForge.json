@@ -1,0 +1,2439 @@
+{
+  "version": 1,
+  "id": "nda-advanced-full-mock-05-2026-v1",
+  "title": "NDA Mathematics — Advanced Full Mock 05",
+  "subject": "Mathematics",
+  "durationMinutes": 150,
+  "marking": {
+    "correct": 2.5,
+    "incorrect": -0.833333,
+    "unattended": 0
+  },
+  "settings": {
+    "lockAfterCheck": true
+  },
+  "paperPattern": {
+    "totalQuestions": 120,
+    "maximumMarks": 300,
+    "durationMinutes": 150,
+    "negativeMarking": "One-third of the marks assigned to a question",
+    "format": "Four-option, single-correct objective questions"
+  },
+  "contentNote": "Original advanced NDA-pattern simulation questions. They are not verbatim UPSC PYQs. The set is intentionally harder than a typical recent NDA Mathematics paper while remaining within the official syllabus.",
+  "coverage": {
+    "scope": "Complete NDA Mathematics syllabus",
+    "broadDistribution": {
+      "Algebra": 30,
+      "Matrices": 10,
+      "Trigonometry": 20,
+      "Geometry": 20,
+      "Differential Calculus": 10,
+      "Integral Calculus and Differential Equations": 12,
+      "Vector Algebra": 8,
+      "Statistics and Probability": 10
+    },
+    "reference": "Official UPSC NDA Mathematics syllabus and recent official question-paper style"
+  },
+  "questions": [
+    {
+      "id": "NDA-ADV-FULL-05-Q001",
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The number of onto functions from a set containing 10 elements to a set containing 4 elements is:",
+      "options": [
+        "1048576",
+        "34105",
+        "818520",
+        "818544"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q002",
+      "subject": "Mathematics",
+      "chapter": "Inequalities",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The number of real solutions of |x − (-6)| + |x − (1)| = 13 is:",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "3"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q003",
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The matrix [[λ, 2, -1], [6, 2, -4], [-3, 3, -2]] is singular for λ equal to:",
+      "options": [
+        "3",
+        "−2",
+        "−4",
+        "−3"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q004",
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The value of ∫[0 to 39] x⁄[x² + (39 − x)²] dx is:",
+      "options": [
+        "π⁄4",
+        "π⁄2",
+        "π⁄8",
+        "39π⁄4"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q005",
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "From 10 men and 5 women, a committee of 4 is formed. In how many ways can it be formed if it must contain at least 3 women?",
+      "options": [
+        "1365",
+        "100",
+        "105",
+        "106"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q006",
+      "subject": "Mathematics",
+      "chapter": "Polynomials",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The remainder when 5x³ + 3x² + 5x − 3 is divided by x − (-3) is:",
+      "options": [
+        "−129",
+        "−123",
+        "126",
+        "−126"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q007",
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If X·[[-4, 5], [2, 1]] = [[10, -16], [14, -28]], then the (1,1) entry of X is:",
+      "options": [
+        "−3",
+        "10",
+        "3",
+        "−17"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q008",
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "A population grows at a rate proportional to its size and doubles in 65 years. The factor by which it grows in 195⁄2 years is:",
+      "options": [
+        "2√2",
+        "3",
+        "4",
+        "√2"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q009",
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If Var(X) = 10 and Y = 2X + 3, then Var(Y) is:",
+      "options": [
+        "40",
+        "20",
+        "43",
+        "19"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q010",
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "For a = (10, 5, 0) and b = (4, 8, 8), cos of the angle between them is:",
+      "options": [
+        "80⁄18000",
+        "80⁄√18000",
+        "√18000⁄80",
+        "269⁄√18000"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q011",
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The value of ∫[0 to 12] x⁄[x² + (12 − x)²] dx is:",
+      "options": [
+        "π⁄2",
+        "π⁄4",
+        "π⁄8",
+        "12π⁄4"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q012",
+      "subject": "Mathematics",
+      "chapter": "Differentiation",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The slope of the tangent to y = x³ + 2⁄x at x = 5 is:",
+      "options": [
+        "1877⁄25",
+        "1873⁄25",
+        "623⁄25",
+        "−1873⁄25"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q013",
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "Using the digits 0, 1, 2, 3, 6, 7, 8 without repetition, how many 5-digit numbers divisible by 5 can be formed?",
+      "options": [
+        "365",
+        "355",
+        "370",
+        "360"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q014",
+      "subject": "Mathematics",
+      "chapter": "Inverse Trigonometric Functions",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If A = tan⁻¹(4) + tan⁻¹(9), then tan A is:",
+      "options": [
+        "13⁄37",
+        "−5⁄37",
+        "13⁄35",
+        "−13⁄35"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q015",
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If -1x − 4y − 3z = -19, -2x − 4y − 4z = -20, 4x + 5y = 46, then 4x + 2y + 3z equals:",
+      "options": [
+        "7",
+        "20",
+        "19",
+        "17"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q016",
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If 4x + 2y − 3z = 1, -3x + 4y + 1z = -22, -3x + 1y − 2z = 8, then 2x + 1y + 4z equals:",
+      "options": [
+        "−11",
+        "−26",
+        "−29",
+        "−27"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q017",
+      "subject": "Mathematics",
+      "chapter": "Multiple and Sub-multiple Angles",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If cos θ = 7⁄9, then cos 3θ is:",
+      "options": [
+        "329⁄729",
+        "17⁄81",
+        "7⁄9",
+        "−329⁄729"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q018",
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "A right triangle has sides 55, 300 and 305. If R and r denote its circumradius and inradius, respectively, then R⁄r equals:",
+      "options": [
+        "355⁄2",
+        "61⁄10",
+        "255⁄2",
+        "10⁄61"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q019",
+      "subject": "Mathematics",
+      "chapter": "Trigonometric Ratios and Identities",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The maximum value of 26 sin x + 29 cos x is:",
+      "options": [
+        "55",
+        "3",
+        "1517",
+        "√1517"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q020",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The tangent to the circle (x − (-2))² + (y − (6))² = 16 at the point (2, 6) is:",
+      "options": [
+        "x = 2",
+        "y = 10",
+        "x = -6",
+        "y = 2"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q021",
+      "subject": "Mathematics",
+      "chapter": "Inverse Trigonometric Functions",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If A = tan⁻¹(2) + tan⁻¹(7), then tan A is:",
+      "options": [
+        "3⁄5",
+        "−1⁄3",
+        "9⁄13",
+        "−9⁄13"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q022",
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If X ~ Binomial(6, 3⁄4), then P(X = 5) is:",
+      "options": [
+        "9⁄2048",
+        "3645⁄4096",
+        "243⁄1024",
+        "729⁄2048"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q023",
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The term independent of x in (x⁴ + x⁻²)²¹ is:",
+      "options": [
+        "116280",
+        "203490",
+        "54264",
+        "2441880"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q024",
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers and Quadratic Equations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The roots of x² − 14x + k = 0 differ by 8. The value of k is:",
+      "options": [
+        "65",
+        "56",
+        "33",
+        "9"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q025",
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "In triangle ABC, a = 14, b = 9 and c = 18. The value of cos A is:",
+      "options": [
+        "−47⁄252",
+        "439⁄504",
+        "209⁄324",
+        "−209⁄324"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q026",
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If Var(X) = 2 and Y = 3X − 10, then Var(Y) is:",
+      "options": [
+        "18",
+        "6",
+        "8",
+        "102"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q027",
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The angles A, B and C of a triangle are in arithmetic progression and A:C = 7:8. The smallest angle is:",
+      "options": [
+        "60°",
+        "56°",
+        "64°",
+        "4°"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q028",
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "Two groups have sizes 12 and 19, means 12 and 11, and variances 1 and 3, respectively. The variance of the combined group is:",
+      "options": [
+        "2367⁄961",
+        "69⁄31",
+        "3328⁄961",
+        "3773⁄1922"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q029",
+      "subject": "Mathematics",
+      "chapter": "Binary Number System",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "In binary arithmetic, 110111111₂ + 11110₂ equals:",
+      "options": [
+        "111011110₂",
+        "111011100₂",
+        "111011101₂",
+        "111011111₂"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q030",
+      "subject": "Mathematics",
+      "chapter": "Limits and Continuity",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "lim[x→0] [√(1 + 7x) − √(1 − 3x)]⁄x equals:",
+      "options": [
+        "5",
+        "2",
+        "10",
+        "21⁄2"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q031",
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "In a geometric progression with positive common ratio, the 2nd term is 4 and the 8th term is 16384. The sum of the first 8 terms is:",
+      "options": [
+        "16388",
+        "5461",
+        "21844",
+        "21845"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q032",
+      "subject": "Mathematics",
+      "chapter": "Parabola",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "For the parabola y² = 12x, the tangent at parameter t = -9 meets the x-axis at x equal to:",
+      "options": [
+        "−243",
+        "243",
+        "−54",
+        "−486"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q033",
+      "subject": "Mathematics",
+      "chapter": "Applications of Integrals",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The area enclosed by y = 11x and y = x² is:",
+      "options": [
+        "1331⁄3",
+        "121⁄2",
+        "1331⁄2",
+        "1331⁄6"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q034",
+      "subject": "Mathematics",
+      "chapter": "Trigonometric Equations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The number of solutions of sin(9x) = 0 in 0 ≤ x ≤ 6π is:",
+      "options": [
+        "54",
+        "108",
+        "55",
+        "56"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q035",
+      "subject": "Mathematics",
+      "chapter": "Multiple and Sub-multiple Angles",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If cos θ = 12⁄29, then cos 3θ is:",
+      "options": [
+        "23364⁄24389",
+        "−553⁄841",
+        "12⁄29",
+        "−23364⁄24389"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q036",
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The perpendicular distance of (-2, 4) from the line 5x + 12y − 77 = 0 is:",
+      "options": [
+        "3",
+        "39",
+        "3⁄13",
+        "4"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q037",
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers and Quadratic Equations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If z = (3 + 6i)⁄(2 + i), then |z|² is:",
+      "options": [
+        "81⁄5",
+        "9",
+        "15",
+        "5"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q038",
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If dy⁄dx = 10xy and y(0) ≠ 0, then y(7)⁄y(0) is:",
+      "options": [
+        "e^(246)",
+        "e^(245)",
+        "e^(244)",
+        "e^(490)"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q039",
+      "subject": "Mathematics",
+      "chapter": "Differentiation",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The slope of the tangent to y = x³ + 8⁄x at x = 2 is:",
+      "options": [
+        "14",
+        "2",
+        "−10",
+        "10"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q040",
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The acute angle between the pair of lines represented by 68x² + (21)xy + y² = 0 is:",
+      "options": [
+        "tan⁻¹(69⁄13)",
+        "tan⁻¹(13⁄69)",
+        "45°",
+        "90°"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q041",
+      "subject": "Mathematics",
+      "chapter": "Logarithms",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If log2(x − 6) + log2(x − 27) = log2(130), then the admissible real value of x is:",
+      "options": [
+        "1",
+        "32",
+        "31",
+        "33"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q042",
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "A right triangle has sides 32, 24 and 40. If R and r denote its circumradius and inradius, respectively, then Rr equals:",
+      "options": [
+        "28",
+        "12",
+        "2⁄5",
+        "160"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q043",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The tangent to the circle (x − (0))² + (y − (3))² = 9 at the point (3, 3) is:",
+      "options": [
+        "y = 6",
+        "x = -3",
+        "y = 0",
+        "x = 3"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q044",
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "A random variable X takes values 1, 2, …, 14 with P(X = x) = kx. Then E(X) is:",
+      "options": [
+        "29⁄3",
+        "15⁄2",
+        "1",
+        "32⁄3"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q045",
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "In a group, 44 study Algebra, 44 study Trigonometry and 41 study Calculus. The corresponding pairwise intersections are 28, 22 and 22, while 11 study all three. How many study exactly one of the three subjects?",
+      "options": [
+        "29",
+        "39",
+        "18",
+        "50"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q046",
+      "subject": "Mathematics",
+      "chapter": "Limits and Continuity",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "lim[x→0] [√(1 + 4x) − √(1 − 5x)]⁄x equals:",
+      "options": [
+        "9⁄2",
+        "−1⁄2",
+        "9",
+        "10"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q047",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "A chord of a circle of radius 5 is at a distance 2 from its centre. Its length is:",
+      "options": [
+        "√21",
+        "2√29",
+        "2√21",
+        "6"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q048",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "A circle of the family S₁ + λS₂ = 0, where S₁: x² + y² = 0 and S₂: x² + y² + 10x + 10y + 2 = 0, passes through the origin. Its centre’s x-coordinate is:",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q049",
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "For A = [[3, 3, 1], [-4, 4, 4], [-1, 5, 5]], a matrix B is obtained by multiplying the first row by 3 and then adding -1 times the new first row to the second row. det(B) is:",
+      "options": [
+        "−32",
+        "−96",
+        "32",
+        "96"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q050",
+      "subject": "Mathematics",
+      "chapter": "Trigonometric Ratios and Identities",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The value of 8 sin 38° sin 22° sin 98° is:",
+      "options": [
+        "sin 114°",
+        "4 sin 114°",
+        "2 sin 114°",
+        "2 cos 114°"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q051",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "A chord of a circle of radius 29 is at a distance 6 from its centre. Its length is:",
+      "options": [
+        "√805",
+        "2√805",
+        "2√877",
+        "46"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q052",
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "Two fair 8-faced dice numbered 1 to 8 are thrown. Given that their sum is at least 13, the probability that both show the same number is:",
+      "options": [
+        "1⁄8",
+        "1⁄5",
+        "1⁄32",
+        "5⁄32"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q053",
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The term independent of x in (x⁵ + x⁻³)²⁴ is:",
+      "options": [
+        "1961256",
+        "735471",
+        "31380096",
+        "1307504"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q054",
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The value of ∫[0 to 1] x¹⁷ ln(x³) dx is:",
+      "options": [
+        "−1⁄108",
+        "1⁄108",
+        "−1⁄6",
+        "−1⁄324"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q055",
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The value of ∑[k=1 to 21] 1⁄[(5+k)(5+k+1)] is:",
+      "options": [
+        "11⁄81",
+        "1⁄6",
+        "21⁄130",
+        "7⁄54"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q056",
+      "subject": "Mathematics",
+      "chapter": "Inequalities",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "For x > 0, the minimum value of 625x + 169⁄x is:",
+      "options": [
+        "325",
+        "650",
+        "794",
+        "76"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q057",
+      "subject": "Mathematics",
+      "chapter": "Ellipse",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "For the ellipse x²⁄18769 + y²⁄11025 = 1, the distance of either directrix from the centre is:",
+      "options": [
+        "18769⁄88",
+        "137⁄88",
+        "7744⁄137",
+        "18769⁄105"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q058",
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "A force F = (5, 7, 2) moves a particle from P(-1, 2, 3) to Q(-1, -4, -5). The work done is:",
+      "options": [
+        "−43",
+        "15",
+        "−58",
+        "58"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q059",
+      "subject": "Mathematics",
+      "chapter": "Trigonometric Ratios and Identities",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If tan θ = 2⁄29 and θ is acute, then tan 2θ is:",
+      "options": [
+        "116⁄845",
+        "58⁄837",
+        "−116⁄837",
+        "116⁄837"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q060",
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The lines 7x + 2y = -6 and 2x + 6y = 20 intersect at P. The value of 5xₚ + 1yₚ is:",
+      "options": [
+        "2",
+        "−6",
+        "−14",
+        "−5"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q061",
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "A force F = (1, 4, 2) moves a particle from P(-3, 3, 0) to Q(3, -3, 5). The work done is:",
+      "options": [
+        "−8",
+        "1",
+        "9",
+        "8"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q062",
+      "subject": "Mathematics",
+      "chapter": "Limits and Continuity",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "For f(x) = (x² − 64)⁄(x − 8) + 10 when x ≠ 8, and f(8) = k, continuity at x = 8 requires k =:",
+      "options": [
+        "18",
+        "6",
+        "74",
+        "26"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q063",
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If f′(x) = (x − (-4))(x − (-3)), then f is increasing on:",
+      "options": [
+        "(−∞, -4) ∪ (-3, ∞)",
+        "(-4, -3)",
+        "(−∞, -3)",
+        "(-4, ∞)"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q064",
+      "subject": "Mathematics",
+      "chapter": "Parabola",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "A focal chord of y² = 40x has one endpoint corresponding to parameter t = 5⁄3. Its length is:",
+      "options": [
+        "512⁄45",
+        "2312⁄45",
+        "136⁄3",
+        "40"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q065",
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "Using the digits 0, 1, 4, 5, 6, 8, 9 without repetition, how many 5-digit numbers divisible by 8 can be formed?",
+      "options": [
+        "330",
+        "335",
+        "325",
+        "340"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q066",
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "Let A = [[3, 1], [−1, 0]]. The (1,1) entry of A⁸ is:",
+      "options": [
+        "−987",
+        "2584",
+        "987",
+        "−2584"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q067",
+      "subject": "Mathematics",
+      "chapter": "Circles",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "A circle of the family S₁ + λS₂ = 0, where S₁: x² + y² − 8x − 8y − 6 = 0 and S₂: x² + y² + 2y + 1 = 0, passes through the origin. Its centre’s x-coordinate is:",
+      "options": [
+        "−2⁄7",
+        "4⁄7",
+        "−4⁄7",
+        "11⁄7"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q068",
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "Let f(x) = 2x + 0 and g(x) = 2x − 3. Then f(g(0)) − g(f(0)) equals:",
+      "options": [
+        "−9",
+        "3",
+        "−3",
+        "−2"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q069",
+      "subject": "Mathematics",
+      "chapter": "Logarithms",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If log2(x − 10) + log2(x − 25) = log2(76), then the admissible real value of x is:",
+      "options": [
+        "29",
+        "6",
+        "28",
+        "30"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q070",
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If f′(x) = (x − (-1))(x − (4)), then f is increasing on:",
+      "options": [
+        "(-1, 4)",
+        "(−∞, 4)",
+        "(-1, ∞)",
+        "(−∞, -1) ∪ (4, ∞)"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q071",
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The scalar coefficient of the projection of a = (7, -2, 1) on b = (-1, -10, 4) is:",
+      "options": [
+        "17⁄54",
+        "−17⁄117",
+        "134⁄117",
+        "17⁄117"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q072",
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The coefficient of x⁵ in (1 + 2x)¹⁰(1 − 5x) is:",
+      "options": [
+        "24864",
+        "8064",
+        "−8736",
+        "−4368"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q073",
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "In an arithmetic progression, the 7th term is 14 and the 9th term is 77. The sum of its first 25 terms is:",
+      "options": [
+        "2275⁄2",
+        "−4375",
+        "10213⁄2",
+        "5075"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q074",
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "Box I is selected with probability 1⁄2 and Box II otherwise. Box I contains 9 red and 5 blue balls; Box II contains 3 red and 9 blue balls. Given that a drawn ball is red, the probability that Box I was selected is:",
+      "options": [
+        "18⁄25",
+        "1⁄2",
+        "9⁄14",
+        "18⁄7"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q075",
+      "subject": "Mathematics",
+      "chapter": "Parabola",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "For the parabola y² = 40x, the tangent at parameter t = -1 meets the x-axis at x equal to:",
+      "options": [
+        "10",
+        "−10",
+        "−20",
+        "−9"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q076",
+      "subject": "Mathematics",
+      "chapter": "Heights and Distances",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "From two points on the same side of a vertical tower and in line with its foot, separated by 26 m, the nearer point observes an angle of elevation of 60° and the farther point 30°. The height of the tower is:",
+      "options": [
+        "13√3",
+        "26√3",
+        "13",
+        "13√2"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q077",
+      "subject": "Mathematics",
+      "chapter": "Heights and Distances",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "From two points on the same side of a vertical tower and in line with its foot, separated by 62 m, the nearer point observes an angle of elevation of 60° and the farther point 30°. The height of the tower is:",
+      "options": [
+        "62√3",
+        "31",
+        "31√2",
+        "31√3"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q078",
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The cosine of the acute angle between the planes 9x + y − 5z = 0 and −9x − 5y = 0 is:",
+      "options": [
+        "7396⁄11342",
+        "√11342⁄86",
+        "86⁄11342",
+        "86⁄√11342"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q079",
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "Let f(x) = 4x − 6 and g(x) = 2x + 5. Then f(g(-1)) − g(f(-1)) equals:",
+      "options": [
+        "−9",
+        "−13",
+        "21",
+        "−21"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q080",
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "Let A = [[1, 1], [−1, 0]]. The (1,2) entry of A⁵ is:",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "−1"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q081",
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The value of ∑[k=1 to 27] 1⁄[(5+k)(5+k+1)] is:",
+      "options": [
+        "14⁄99",
+        "1⁄6",
+        "3⁄22",
+        "27⁄160"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q082",
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers and Quadratic Equations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If α and β are the roots of x² + 3x + 5 = 0, then 1⁄(α + 5) + 1⁄(β + 5) equals:",
+      "options": [
+        "−1⁄5",
+        "−7⁄15",
+        "7⁄15",
+        "22⁄15"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q083",
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers and Quadratic Equations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If ω is a non-real cube root of unity, then 1 + ω⁷² + ω¹⁰⁹ equals:",
+      "options": [
+        "3 + ω",
+        "1 + ω",
+        "2 + ω",
+        "2 + 2ω"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q084",
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The vectors (-1, 1, -3), (1, 2, 0) and (1, 4, λ) are coplanar. Then λ is:",
+      "options": [
+        "2",
+        "−2",
+        "−1",
+        "−3"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q085",
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If X·[[-4, 1], [-4, -4]] = [[-28, -8], [0, 20]], then the (2,2) entry of X is:",
+      "options": [
+        "20",
+        "−4",
+        "4",
+        "16"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q086",
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "In a triangle, the circumradius is 32 and an angle is 90°. The side opposite this angle is:",
+      "options": [
+        "32",
+        "64",
+        "32√2",
+        "32√3"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q087",
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The value of ∫[0 to 1] x² ln(x²) dx is:",
+      "options": [
+        "−2⁄9",
+        "2⁄9",
+        "−2⁄3",
+        "−1⁄9"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q088",
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "From 10 men and 6 women, a committee of 4 is formed. In how many ways can it be formed if it must contain at least 2 women?",
+      "options": [
+        "1820",
+        "890",
+        "675",
+        "875"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q089",
+      "subject": "Mathematics",
+      "chapter": "Ellipse",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "For the ellipse x²⁄2500 + y²⁄196 = 1, the eccentricity is:",
+      "options": [
+        "7⁄25",
+        "24⁄7",
+        "24⁄25",
+        "25⁄24"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q090",
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "For f(x) = x³ + 21x², the difference between its local maximum and local minimum values is:",
+      "options": [
+        "14",
+        "1373",
+        "1372",
+        "1374"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q091",
+      "subject": "Mathematics",
+      "chapter": "Hyperbola",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The asymptotes of x²⁄9 − y²⁄196 = 1 are:",
+      "options": [
+        "y = ±3x⁄14",
+        "y = ±42x",
+        "y = ±14x⁄3",
+        "y = ±x⁄42"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q092",
+      "subject": "Mathematics",
+      "chapter": "Differentiation",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "For the curve x² + xy + y² = 1, the value of d²y⁄dx² at (-1, 1) is:",
+      "options": [
+        "−6",
+        "6",
+        "−12",
+        "−3"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q093",
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "A word consists of 4 distinct vowels and 11 distinct consonants. The number of arrangements in which all vowels remain together is:",
+      "options": [
+        "1307674368000",
+        "479001600",
+        "11496038400",
+        "958003200"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q094",
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "For the differential equation [d²y⁄dx²]⁷ + (dy⁄dx)² = 1, its order and degree are:",
+      "options": [
+        "order 7, degree 2",
+        "order 2, degree 1",
+        "order 2, degree 7",
+        "order 3, degree 7"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q095",
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The vectors (-2, -4, 3), (0, 5, -3) and (-3, 6, λ) are coplanar. Then λ is:",
+      "options": [
+        "27⁄10",
+        "−17⁄10",
+        "−27⁄10",
+        "−37⁄10"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q096",
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "An urn contains 7 red, 4 blue and 7 green balls. Three balls are drawn without replacement. The probability that exactly two have the same colour is:",
+      "options": [
+        "91⁄136",
+        "37⁄408",
+        "91⁄972",
+        "45⁄136"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q097",
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The acute angle between the pair of lines represented by -72x² + (1)xy + y² = 0 is:",
+      "options": [
+        "tan⁻¹(71⁄17)",
+        "45°",
+        "tan⁻¹(17⁄71)",
+        "90°"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q098",
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If A = [[-2, 1], [4, 3]], then the (2,2) entry of A⁻¹ is:",
+      "options": [
+        "1⁄10",
+        "1⁄5",
+        "2⁄5",
+        "−1⁄5"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q099",
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If a = (-7, 2, -6) and b = (-5, -7, 3), then |a × b|² is:",
+      "options": [
+        "9",
+        "7378",
+        "7387",
+        "172"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q100",
+      "subject": "Mathematics",
+      "chapter": "Binary Number System",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "In binary arithmetic, 110101010₂ − 100011000₂ equals:",
+      "options": [
+        "10010011₂",
+        "10010001₂",
+        "10010100₂",
+        "10010010₂"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q101",
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The matrix [[λ, 8, -3], [7, 3, -2], [-8, 8, -7]] is singular for λ equal to:",
+      "options": [
+        "−56",
+        "57",
+        "56",
+        "55"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q102",
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The value of ∫[0 to 1] x⁄(1 + 6x²)² dx is:",
+      "options": [
+        "2⁄49",
+        "1⁄14",
+        "1⁄6",
+        "1⁄7"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q103",
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "In a triangle, the circumradius is 59 and an angle is 60°. The side opposite this angle is:",
+      "options": [
+        "59",
+        "118",
+        "59√3",
+        "59√2"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q104",
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The tangent plane to the sphere (x − (4))² + (y − (0))² + (z − (2))² = 81 at (13, 0, 2) is:",
+      "options": [
+        "x = -5",
+        "y = 9",
+        "x = 13",
+        "z = 11"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q105",
+      "subject": "Mathematics",
+      "chapter": "Applications of Derivatives",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "For f(x) = x³ − 12x² − 252x, the difference between its local maximum and local minimum values is:",
+      "options": [
+        "2272",
+        "20",
+        "4084",
+        "4000"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q106",
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The lines 1x + 2y = 4 and 7x + 6y = 36 intersect at P. The value of 3xₚ + 2yₚ is:",
+      "options": [
+        "16",
+        "5",
+        "20",
+        "17"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q107",
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "In a geometric progression with positive common ratio, the 2nd term is 3 and the 7th term is 729. The sum of the first 7 terms is:",
+      "options": [
+        "732",
+        "1093",
+        "364",
+        "1092"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q108",
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers and Quadratic Equations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If α and β are the roots of x² − 4x + 3 = 0, then α⁸ + β⁸ is equal to:",
+      "options": [
+        "6562",
+        "10942",
+        "2188",
+        "−6562"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q109",
+      "subject": "Mathematics",
+      "chapter": "Trigonometric Ratios and Identities",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If tan θ = 1⁄16 and θ is acute, then tan 2θ is:",
+      "options": [
+        "32⁄257",
+        "32⁄255",
+        "16⁄255",
+        "−32⁄255"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q110",
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The cosine of the acute angle between the planes −x + 10y − 6z = 0 and −5x − y = 0 is:",
+      "options": [
+        "25⁄3562",
+        "√3562⁄5",
+        "5⁄√3562",
+        "5⁄3562"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q111",
+      "subject": "Mathematics",
+      "chapter": "Binomial Theorem",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The coefficient of x³ in (1 + 3x)⁸(1 − 5x) is:",
+      "options": [
+        "2772",
+        "252",
+        "1512",
+        "84"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q112",
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The mean of 48 observations was calculated as 70. Later, 16 was found to have been recorded instead of 21. The corrected mean is:",
+      "options": [
+        "3365⁄48",
+        "3355⁄48",
+        "75",
+        "70"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q113",
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If dy⁄dx = 7xy and y(0) ≠ 0, then y(13)⁄y(0) is:",
+      "options": [
+        "e^(1185⁄2)",
+        "e^(1183⁄2)",
+        "e^(1181⁄2)",
+        "e^(1183)"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q114",
+      "subject": "Mathematics",
+      "chapter": "Trigonometric Ratios and Identities",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The maximum value of 14 sin x + 19 cos x is:",
+      "options": [
+        "33",
+        "5",
+        "557",
+        "√557"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q115",
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "If a = (10, -3, 4) and b = (7, 2, -10), then |a × b|² is:",
+      "options": [
+        "576",
+        "19125",
+        "278",
+        "18549"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q116",
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The mean of 25 observations was calculated as 77. Later, 70 was found to have been recorded instead of 42. The corrected mean is:",
+      "options": [
+        "1953⁄25",
+        "49",
+        "1897⁄25",
+        "77"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q117",
+      "subject": "Mathematics",
+      "chapter": "Trigonometric Equations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The number of solutions of sin(8x) = 0 in 0 ≤ x ≤ 5π is:",
+      "options": [
+        "41",
+        "40",
+        "80",
+        "42"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q118",
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The value of ∫[0 to 4] dx⁄[(x + 3)(x + 6)] is:",
+      "options": [
+        "1⁄3 ln[42⁄30]",
+        "1⁄9 ln[42⁄30]",
+        "ln[30⁄42]",
+        "1⁄3 ln[7⁄10]"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q119",
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The general solution of dy⁄dx + 4y = 2e^(−4x) is:",
+      "options": [
+        "y = e^(4x)(2x + C)",
+        "y = e^(−4x)(2x + C)",
+        "y = 2e^(−4x) + C",
+        "y = 2x + Ce^(−4x)"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ADV-FULL-05-Q120",
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "difficulty": "NDA — Advanced",
+      "question": "The angles A, B and C of a triangle are in arithmetic progression and A:C = 1:5. The smallest angle is:",
+      "options": [
+        "60°",
+        "20°",
+        "100°",
+        "40°"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 2.5,
+        "incorrect": -0.833333,
+        "unattended": 0
+      }
+    }
+  ]
+}

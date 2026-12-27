@@ -1,0 +1,1025 @@
+{
+  "version": 1,
+  "id": "nda-gat-Chemistry-paper-07",
+  "title": "NDA GAT Chemistry — Advanced Paper 07",
+  "subject": "Chemistry",
+  "durationMinutes": 45,
+  "marking": {
+    "correct": 4,
+    "incorrect": -1.333333,
+    "unattended": 0
+  },
+  "settings": {
+    "lockAfterCheck": true
+  },
+  "paperPattern": {
+    "totalQuestions": 50,
+    "maximumMarks": 200,
+    "durationMinutes": 45,
+    "negativeMarking": "One-third of the marks assigned to a question",
+    "format": "Four-option, single-correct objective questions"
+  },
+  "contentNote": "Original NDA-oriented practice questions. These are not claimed to be verbatim UPSC previous-year questions.",
+  "questions": [
+    {
+      "id": "CHEMISTRY-P07-Q001",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 1 atm occupies 6 L. What volume will it occupy at 10 atm?",
+      "options": [
+        "1.2 L",
+        "0.3 L",
+        "0.9 L",
+        "0.6 L"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q002",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What mass of SO₂ corresponds to 3 mol?",
+      "options": [
+        "288 g",
+        "384 g",
+        "96 g",
+        "192 g"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q003",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "100 g of NaOH is dissolved to make 2 L of solution. Its molarity is:",
+      "options": [
+        "2.5 mol L⁻¹",
+        "1.25 mol L⁻¹",
+        "1.875 mol L⁻¹",
+        "0.625 mol L⁻¹"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q004",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 4 atm occupies 8 L. What volume will it occupy at 2 atm?",
+      "options": [
+        "16 L",
+        "24 L",
+        "32 L",
+        "8 L"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q005",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What mass of KCl corresponds to 0.2 mol?",
+      "options": [
+        "29.8 g",
+        "14.9 g",
+        "22.35 g",
+        "7.45 g"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q006",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "24.5 g of H₂SO₄ is dissolved to make 0.75 L of solution. Its molarity is:",
+      "options": [
+        "0.5 mol L⁻¹",
+        "0.1667 mol L⁻¹",
+        "0.3333 mol L⁻¹",
+        "0.6667 mol L⁻¹"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q007",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 1 atm occupies 10 L. What volume will it occupy at 4 atm?",
+      "options": [
+        "3.75 L",
+        "1.25 L",
+        "5 L",
+        "2.5 L"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q008",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "How many moles are present in 52 g of BaCl₂?",
+      "options": [
+        "0.5 mol",
+        "0.25 mol",
+        "0.375 mol",
+        "0.125 mol"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q009",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "20.8 g of BaCl₂ is dissolved to make 2 L of solution. Its molarity is:",
+      "options": [
+        "0.05 mol L⁻¹",
+        "0.1 mol L⁻¹",
+        "0.075 mol L⁻¹",
+        "0.025 mol L⁻¹"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q010",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 5 atm occupies 8 L. What volume will it occupy at 5 atm?",
+      "options": [
+        "4 L",
+        "8 L",
+        "16 L",
+        "12 L"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q011",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What mass of NaOH corresponds to 8 mol?",
+      "options": [
+        "160 g",
+        "640 g",
+        "480 g",
+        "320 g"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q012",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "170 g of AgNO₃ is dissolved to make 1 L of solution. Its molarity is:",
+      "options": [
+        "2 mol L⁻¹",
+        "1 mol L⁻¹",
+        "0.5 mol L⁻¹",
+        "1.5 mol L⁻¹"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q013",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 3 atm occupies 8 L. What volume will it occupy at 8 atm?",
+      "options": [
+        "3 L",
+        "6 L",
+        "1.5 L",
+        "4.5 L"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q014",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "How many moles are present in 104 g of BaCl₂?",
+      "options": [
+        "1 mol",
+        "0.25 mol",
+        "0.5 mol",
+        "0.75 mol"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q015",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "4 g of MgO is dissolved to make 0.2 L of solution. Its molarity is:",
+      "options": [
+        "0.5 mol L⁻¹",
+        "0.25 mol L⁻¹",
+        "1 mol L⁻¹",
+        "0.75 mol L⁻¹"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q016",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 4 atm occupies 8 L. What volume will it occupy at 4 atm?",
+      "options": [
+        "12 L",
+        "8 L",
+        "16 L",
+        "4 L"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q017",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "How many moles are present in 119.25 g of CuO?",
+      "options": [
+        "2.25 mol",
+        "1.5 mol",
+        "3 mol",
+        "0.75 mol"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q018",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "84 g of NaHCO₃ is dissolved to make 1.5 L of solution. Its molarity is:",
+      "options": [
+        "1.3333 mol L⁻¹",
+        "1 mol L⁻¹",
+        "0.3333 mol L⁻¹",
+        "0.6667 mol L⁻¹"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q019",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 2 atm occupies 2 L. What volume will it occupy at 1 atm?",
+      "options": [
+        "8 L",
+        "2 L",
+        "4 L",
+        "6 L"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q020",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What mass of NO₂ corresponds to 8 mol?",
+      "options": [
+        "184 g",
+        "736 g",
+        "368 g",
+        "552 g"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q021",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "4 g of NaOH is dissolved to make 1 L of solution. Its molarity is:",
+      "options": [
+        "0.1 mol L⁻¹",
+        "0.2 mol L⁻¹",
+        "0.15 mol L⁻¹",
+        "0.05 mol L⁻¹"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q022",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 4 atm occupies 2 L. What volume will it occupy at 8 atm?",
+      "options": [
+        "2 L",
+        "1 L",
+        "0.5 L",
+        "1.5 L"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q023",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "How many moles are present in 450 g of C₆H₁₂O₆?",
+      "options": [
+        "3.75 mol",
+        "1.25 mol",
+        "2.5 mol",
+        "5 mol"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q024",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "44 g of CO₂ is dissolved to make 2 L of solution. Its molarity is:",
+      "options": [
+        "1 mol L⁻¹",
+        "0.25 mol L⁻¹",
+        "0.5 mol L⁻¹",
+        "0.75 mol L⁻¹"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q025",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 3 atm occupies 4 L. What volume will it occupy at 1 atm?",
+      "options": [
+        "6 L",
+        "24 L",
+        "18 L",
+        "12 L"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q026",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What mass of Na₂CO₃ corresponds to 6 mol?",
+      "options": [
+        "636 g",
+        "954 g",
+        "1272 g",
+        "318 g"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q027",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "255 g of AgNO₃ is dissolved to make 0.1 L of solution. Its molarity is:",
+      "options": [
+        "30 mol L⁻¹",
+        "15 mol L⁻¹",
+        "22.5 mol L⁻¹",
+        "7.5 mol L⁻¹"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q028",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 3 atm occupies 4 L. What volume will it occupy at 2 atm?",
+      "options": [
+        "6 L",
+        "9 L",
+        "3 L",
+        "12 L"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q029",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What mass of CO₂ corresponds to 1.25 mol?",
+      "options": [
+        "110 g",
+        "27.5 g",
+        "55 g",
+        "82.5 g"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q030",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "66 g of CO₂ is dissolved to make 0.5 L of solution. Its molarity is:",
+      "options": [
+        "3 mol L⁻¹",
+        "1.5 mol L⁻¹",
+        "6 mol L⁻¹",
+        "4.5 mol L⁻¹"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q031",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 3 atm occupies 2 L. What volume will it occupy at 5 atm?",
+      "options": [
+        "1.8 L",
+        "2.4 L",
+        "1.2 L",
+        "0.6 L"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q032",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What mass of KCl corresponds to 2.25 mol?",
+      "options": [
+        "251.4375 g",
+        "167.625 g",
+        "83.8125 g",
+        "335.25 g"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q033",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "402.5 g of ZnSO₄ is dissolved to make 0.1 L of solution. Its molarity is:",
+      "options": [
+        "12.5 mol L⁻¹",
+        "25 mol L⁻¹",
+        "37.5 mol L⁻¹",
+        "50 mol L⁻¹"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q034",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 2 atm occupies 2 L. What volume will it occupy at 4 atm?",
+      "options": [
+        "0.5 L",
+        "1 L",
+        "1.5 L",
+        "2 L"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q035",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "How many moles are present in 322 g of ZnSO₄?",
+      "options": [
+        "3 mol",
+        "2 mol",
+        "1 mol",
+        "4 mol"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q036",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "28 g of KOH is dissolved to make 0.2 L of solution. Its molarity is:",
+      "options": [
+        "1.25 mol L⁻¹",
+        "5 mol L⁻¹",
+        "2.5 mol L⁻¹",
+        "3.75 mol L⁻¹"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q037",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 2 atm occupies 2 L. What volume will it occupy at 5 atm?",
+      "options": [
+        "1.2 L",
+        "0.4 L",
+        "1.6 L",
+        "0.8 L"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q038",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "How many moles are present in 40 g of MgO?",
+      "options": [
+        "0.5 mol",
+        "1.5 mol",
+        "2 mol",
+        "1 mol"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q039",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "416 g of BaCl₂ is dissolved to make 1.5 L of solution. Its molarity is:",
+      "options": [
+        "1.3333 mol L⁻¹",
+        "2 mol L⁻¹",
+        "0.6667 mol L⁻¹",
+        "2.6667 mol L⁻¹"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q040",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 2 atm occupies 10 L. What volume will it occupy at 1 atm?",
+      "options": [
+        "30 L",
+        "10 L",
+        "20 L",
+        "40 L"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q041",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What mass of CO₂ corresponds to 3.5 mol?",
+      "options": [
+        "231 g",
+        "77 g",
+        "154 g",
+        "308 g"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q042",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "510 g of AgNO₃ is dissolved to make 0.75 L of solution. Its molarity is:",
+      "options": [
+        "2 mol L⁻¹",
+        "8 mol L⁻¹",
+        "6 mol L⁻¹",
+        "4 mol L⁻¹"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q043",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 4 atm occupies 4 L. What volume will it occupy at 4 atm?",
+      "options": [
+        "2 L",
+        "6 L",
+        "4 L",
+        "8 L"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q044",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What mass of H₂O corresponds to 0.4 mol?",
+      "options": [
+        "7.2 g",
+        "10.8 g",
+        "14.4 g",
+        "3.6 g"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q045",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "120 g of Fe₂O₃ is dissolved to make 2 L of solution. Its molarity is:",
+      "options": [
+        "0.5625 mol L⁻¹",
+        "0.375 mol L⁻¹",
+        "0.75 mol L⁻¹",
+        "0.1875 mol L⁻¹"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q046",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 5 atm occupies 2 L. What volume will it occupy at 4 atm?",
+      "options": [
+        "2.5 L",
+        "3.75 L",
+        "5 L",
+        "1.25 L"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q047",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What mass of HCl corresponds to 4 mol?",
+      "options": [
+        "219 g",
+        "292 g",
+        "146 g",
+        "73 g"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q048",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "4 g of MgO is dissolved to make 0.1 L of solution. Its molarity is:",
+      "options": [
+        "0.5 mol L⁻¹",
+        "1 mol L⁻¹",
+        "1.5 mol L⁻¹",
+        "2 mol L⁻¹"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q049",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 4 atm occupies 10 L. What volume will it occupy at 2 atm?",
+      "options": [
+        "20 L",
+        "40 L",
+        "30 L",
+        "10 L"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P07-Q050",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Using standard school-level atomic masses, the molar mass of H₂O is:",
+      "options": [
+        "36 g mol⁻¹",
+        "9 g mol⁻¹",
+        "18 g mol⁻¹",
+        "27 g mol⁻¹"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    }
+  ]
+}

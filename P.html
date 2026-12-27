@@ -1,0 +1,153 @@
+
+    
+    <nav class="sidebar">
+        <h1>🔧 ToolBox</h1>
+        <button class="nav-btn active">🧮 Calculator</button>
+        <button class="nav-btn">✅ To-Do List</button>
+        <button class="nav-btn">🔐 Password Generator</button>
+        <button class="nav-btn">📏 Unit Converter</button>
+        <button class="nav-btn">🎨 Color Picker</button>
+    </nav>
+
+    
+    <main class="main-content">
+        
+        <section id="calculator" class="tool-section active">
+            <h2>🧮 Calculator</h2>
+            <div class="calculator">
+                <input type="text" class="calc-display" id="calcDisplay" readonly="" placeholder="0">
+                <button class="calc-btn">C</button>
+                <button class="calc-btn">⌫</button>
+                <button class="calc-btn operator">÷</button>
+                <button class="calc-btn operator">×</button>
+                <button class="calc-btn">7</button>
+                <button class="calc-btn">8</button>
+                <button class="calc-btn">9</button>
+                <button class="calc-btn operator">−</button>
+                <button class="calc-btn">4</button>
+                <button class="calc-btn">5</button>
+                <button class="calc-btn">6</button>
+                <button class="calc-btn operator">+</button>
+                <button class="calc-btn">1</button>
+                <button class="calc-btn">2</button>
+                <button class="calc-btn">3</button>
+                <button class="calc-btn">.</button>
+                <button class="calc-btn">0</button>
+                <button class="calc-btn equals">=</button>
+            </div>
+        </section>
+
+        
+        <section id="todo" class="tool-section">
+            <h2>✅ To-Do List</h2>
+            <div class="todo-input-container">
+                <input type="text" class="todo-input" id="todoInput" placeholder="Add a new task...">
+                <button class="btn">Add</button>
+            </div>
+            <ul class="todo-list" id="todoList"></ul>
+        </section>
+
+        
+        <section id="password" class="tool-section">
+            <h2>🔐 Password Generator</h2>
+            <div class="password-display" id="passwordDisplay">Click Generate to create password</div>
+            
+            <div class="options">
+                <label>Password Length: <span id="lengthValue">12</span></label>
+                <input type="range" class="length-slider" id="lengthSlider" min="6" max="32" value="12">
+                
+                <div class="option">
+                    <input type="checkbox" id="uppercase" checked="">
+                    <label for="uppercase">Uppercase Letters (A-Z)</label>
+                </div>
+                <div class="option">
+                    <input type="checkbox" id="lowercase" checked="">
+                    <label for="lowercase">Lowercase Letters (a-z)</label>
+                </div>
+                <div class="option">
+                    <input type="checkbox" id="numbers" checked="">
+                    <label for="numbers">Numbers (0-9)</label>
+                </div>
+                <div class="option">
+                    <input type="checkbox" id="symbols">
+                    <label for="symbols">Special Symbols (!@#$%^&amp;*)</label>
+                </div>
+            </div>
+            
+            <button class="btn" style="width: 100%; margin-bottom: 10px;">Generate Password</button>
+            <button class="btn copy-btn">Copy to Clipboard</button>
+        </section>
+
+        
+        <section id="converter" class="tool-section">
+            <h2>📏 Unit Converter</h2>
+            <div class="converter-grid">
+                <div class="converter-row">
+                    <input type="number" id="fromValue" placeholder="Enter value">
+                    <select id="fromUnit">
+                        <option value="m">Meters</option>
+                        <option value="km">Kilometers</option>
+                        <option value="cm">Centimeters</option>
+                        <option value="mm">Millimeters</option>
+                        <option value="mi">Miles</option>
+                        <option value="ft">Feet</option>
+                        <option value="in">Inches</option>
+                    </select>
+                    <button class="swap-btn">⇄</button>
+                    <select id="toUnit">
+                        <option value="ft">Feet</option>
+                        <option value="m">Meters</option>
+                        <option value="km">Kilometers</option>
+                        <option value="cm">Centimeters</option>
+                        <option value="mm">Millimeters</option>
+                        <option value="mi">Miles</option>
+                        <option value="in">Inches</option>
+                    </select>
+                    <input type="number" id="toValue" placeholder="Result" readonly="">
+                </div>
+            </div>
+            
+            <h3 style="margin-top: 30px; margin-bottom: 15px;">Weight Converter</h3>
+            <div class="converter-grid">
+                <div class="converter-row">
+                    <input type="number" id="weightFrom" placeholder="Enter weight">
+                    <select id="weightFromUnit">
+                        <option value="kg">Kilograms</option>
+                        <option value="g">Grams</option>
+                        <option value="lb">Pounds</option>
+                        <option value="oz">Ounces</option>
+                    </select>
+                    <button class="swap-btn">⇄</button>
+                    <select id="weightToUnit">
+                        <option value="lb">Pounds</option>
+                        <option value="kg">Kilograms</option>
+                        <option value="g">Grams</option>
+                        <option value="oz">Ounces</option>
+                    </select>
+                    <input type="number" id="weightTo" placeholder="Result" readonly="">
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="color" class="tool-section">
+            <h2>🎨 Color Picker</h2>
+            <div class="color-container">
+                <div class="color-display" id="colorDisplay" style="background: #667eea;"></div>
+                
+                <div class="color-inputs">
+                    <input type="color" id="colorPicker" value="#667eea">
+                </div>
+                
+                <div class="color-values">
+                    <input type="text" id="hexValue" value="#667eea" placeholder="HEX">
+                    <input type="text" id="rgbValue" value="102, 126, 234" placeholder="RGB" readonly="">
+                </div>
+                
+                <button class="btn copy-btn">Copy HEX Code</button>
+            </div>
+        </section>
+    </main>
+
+    
+

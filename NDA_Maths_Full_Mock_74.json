@@ -1,0 +1,2187 @@
+{
+  "version": 1,
+  "id": "nda-maths-full-mock-74-batch-08",
+  "title": "NDA Mathematics Full Mock Test 74 — Batch 08",
+  "subject": "Mathematics",
+  "durationMinutes": 150,
+  "marking": {
+    "correct": 2.5,
+    "incorrect": -0.833333,
+    "unattended": 0
+  },
+  "settings": {
+    "lockAfterCheck": true
+  },
+  "paperPattern": {
+    "totalQuestions": 120,
+    "maximumMarks": 300,
+    "mathematics": {
+      "questions": 120,
+      "maximumMarks": 300,
+      "minutes": 150
+    }
+  },
+  "contentNote": "Original parameter-controlled NDA-style questions based solely on the uploaded PDF topic coverage; no coaching-module wording is reproduced verbatim and no web or external question source is used.",
+  "questions": [
+    {
+      "id": 1,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "Among a group of cadets, 89 study Algebra, 96 study Trigonometry and 77 study both. How many study at least one of the two?",
+      "options": [
+        "185",
+        "108",
+        "31",
+        "109"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Two-set cardinality"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 2,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "A set S contains 11 distinct elements. Find 75 times the number of proper subsets of S.",
+      "options": [
+        "153600",
+        "76800",
+        "153525",
+        "153450"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Power set"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 3,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "Let f(x) = 6x − 5 and g(x) = 3x + 3. Find (f∘g)(3).",
+      "options": [
+        "42",
+        "73",
+        "64",
+        "67"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Composition of functions"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 4,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "For the one-one function f(x) = 3x, evaluate f⁻¹(228).",
+      "options": [
+        "76",
+        "228",
+        "77",
+        "75"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Inverse function"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 5,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "If |A| = 2 and |B| = 3, find 75 times the number of functions from A to B.",
+      "options": [
+        "600",
+        "675",
+        "4800",
+        "450"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Number of functions"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 6,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "The domain of the real-valued function h(x) = √(94 − x) is:",
+      "options": [
+        "x ≥ 94",
+        "x < 94",
+        "x ≤ 94",
+        "All real x"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Domain of a function"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 7,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "For finite sets A, B and C, |A|=32, |B|=27, |C|=24, |A∩B|=11, |B∩C|=8, |C∩A|=12 and |A∩B∩C|=5. Find |A∪B∪C|.",
+      "options": [
+        "52",
+        "62",
+        "47",
+        "57"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Three-set inclusion-exclusion"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 8,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Evaluate i^698.",
+      "options": [
+        "−1",
+        "1",
+        "i",
+        "−i"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Powers of i"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 9,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Find |z| for z = 608 + 1140i.",
+      "options": [
+        "1748",
+        "1292",
+        "532",
+        "1368"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Modulus"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 10,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "If z = 76 + 13i, find z·z̄.",
+      "options": [
+        "152",
+        "5607",
+        "5945",
+        "89"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Conjugate product"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 11,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "The roots of x² − 188x + 8885 = 0 are α and β. Find αβ.",
+      "options": [
+        "188",
+        "8787",
+        "8892",
+        "8885"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Quadratic with non-real roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 12,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Find the principal argument of z = −741 − 741i.",
+      "options": [
+        "−3π/4",
+        "π/4",
+        "3π/4",
+        "−π/4"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Principal argument"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 13,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "If α and β are roots of x² − 95x + 94 = 0, find α² + β².",
+      "options": [
+        "9025",
+        "8837",
+        "8932",
+        "93"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Relations between roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 14,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "For what value of k does x² − 158x + k = 0 have equal real roots?",
+      "options": [
+        "12482",
+        "158",
+        "6241",
+        "6320"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Equal roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 15,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "If log_2(x) = 2, find 75x.",
+      "options": [
+        "150",
+        "375",
+        "225",
+        "300"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Logarithmic equation"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 16,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "The solution of (x − 72)(x − 82) ≤ 0 is:",
+      "options": [
+        "[72, 82]",
+        "(−∞, 72) ∪ (82, ∞)",
+        "(82, ∞)",
+        "(−∞, 72)"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Quadratic inequality"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 17,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "Find the product of the real solutions of |x − 79| = 15.",
+      "options": [
+        "158",
+        "6016",
+        "225",
+        "6466"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Modulus equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 18,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "Find the minimum value of 4x² − 600x + 22489.",
+      "options": [
+        "−7",
+        "22489",
+        "−11",
+        "11"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Minimum of a quadratic"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 19,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Find the 25th term of the AP with first term 75 and common difference 9.",
+      "options": [
+        "300",
+        "216",
+        "282",
+        "291"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Nth term of AP"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 20,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Find the sum of the first 17 terms of the AP whose first term is 76 and common difference is 2.",
+      "options": [
+        "1564",
+        "1581",
+        "1547",
+        "1326"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Sum of AP"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 21,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "A GP has first term 75 and common ratio 2. Find its 6th term.",
+      "options": [
+        "4800",
+        "2400",
+        "32",
+        "2325"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Nth term of GP"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 22,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "What single arithmetic mean must be inserted between 77 and 87?",
+      "options": [
+        "5",
+        "83",
+        "82",
+        "164"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Arithmetic mean"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 23,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Evaluate ∑r² for r = 1 to 79.",
+      "options": [
+        "3160",
+        "167559",
+        "249640",
+        "167480"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Standard summations"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 24,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Evaluate 75·(7P3).",
+      "options": [
+        "15750",
+        "2625",
+        "450",
+        "5250"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Permutations"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 25,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Evaluate 75·(8C3).",
+      "options": [
+        "25200",
+        "4200",
+        "2625",
+        "2100"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Combinations"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 26,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "In how many ways can 5 distinct books be arranged in a row and then assigned one of 75 shelf labels?",
+      "options": [
+        "1875",
+        "1800",
+        "9000",
+        "120"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Linear arrangements"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 27,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "A committee of 3 is chosen from 13 cadets and given one of 75 badges. How many outcomes exclude one specified cadet?",
+      "options": [
+        "21450",
+        "4950",
+        "99000",
+        "16500"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Committee selection"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 28,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Find 75 times the coefficient of x^3 in (1 + 3x)^8.",
+      "options": [
+        "113400",
+        "1512",
+        "1020600",
+        "113475"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "General term"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 29,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Find 75 times the constant term in (x^2 + 1/x^1)^6.",
+      "options": [
+        "1500",
+        "1125",
+        "15",
+        "2251"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Constant term"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 30,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "Evaluate det([[−1, −1], [−4, 2]]).",
+      "options": [
+        "2",
+        "6",
+        "−6",
+        "1"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "2×2 determinant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 31,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If A = [[1, 1], [-3, 5]] and B = [[-2, 6], [-1, -4]], find the (1,2) entry of AB.",
+      "options": [
+        "−3",
+        "3",
+        "6",
+        "2"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Matrix multiplication"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 32,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "For A = diag(75, 9), find tr(A²).",
+      "options": [
+        "5706",
+        "7056",
+        "5544",
+        "84"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Trace"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 33,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If A is a 2×2 matrix with det(A) = 76, find det(3A).",
+      "options": [
+        "228",
+        "684",
+        "85",
+        "76"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Scaling a determinant"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 34,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If x + y = 69 and 6x − y = 463, find x.",
+      "options": [
+        "−7",
+        "69",
+        "76",
+        "77"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Linear equations"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 35,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "For a 3×3 matrix A with det(A) = 76, find det(adj A).",
+      "options": [
+        "76",
+        "438976",
+        "79",
+        "5776"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Adjoint"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 36,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "K is a real skew-symmetric matrix of order 77. What is tr(K)?",
+      "options": [
+        "0",
+        "77",
+        "1",
+        "Cannot be determined"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Skew-symmetric matrix"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 37,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "Let A = [[0, −1], [1, 0]]. Which matrix equals A^306?",
+      "options": [
+        "I",
+        "−I",
+        "A",
+        "−A"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Powers of a matrix"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 38,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "An upper-triangular 3×3 matrix has diagonal entries 75, −5 and −1. Find its determinant.",
+      "options": [
+        "69",
+        "−375",
+        "375",
+        "−376"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Triangular determinant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 39,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If det(A) = 76 for an invertible square matrix A, find det(A⁻¹).",
+      "options": [
+        "76",
+        "−76",
+        "−1/76",
+        "1/76"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Determinant of inverse"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 40,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For acute θ, tan θ = 20/21. Find 75 sec θ.",
+      "options": [
+        "725/7",
+        "1575/29",
+        "435/4",
+        "500/7"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Trigonometric ratios"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 41,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan A = 75/76 and tan B = 1/77, with A+B in the domain of tangent, find tan(A+B).",
+      "options": [
+        "5699/5927",
+        "5851/5777",
+        "76/153",
+        "−5851/5777"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Compound angles"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 42,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For acute θ with sin θ = 3/5 and cos θ = 4/5, find 75 sin 2θ.",
+      "options": [
+        "36",
+        "21",
+        "72",
+        "90"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Double-angle formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 43,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan θ = 75/76, find cos 2θ.",
+      "options": [
+        "11401/151",
+        "11400/11401",
+        "−151/11401",
+        "151/11401"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Double-angle formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 44,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Find the fundamental period of cos(76x).",
+      "options": [
+        "2π/76",
+        "π/76",
+        "2π/77",
+        "2π"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Periodicity"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 45,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "The maximum value of 1500 sin x + 1575 cos x is:",
+      "options": [
+        "3075",
+        "2175",
+        "75",
+        "4730625"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Maximum and minimum"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 46,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If sec θ + tan θ = 77, find sec θ − tan θ.",
+      "options": [
+        "77",
+        "−1/77",
+        "1/77",
+        "1/5929"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Secant-tangent identity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 47,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "From a point 153 m from the foot of a vertical tower, its angle of elevation is 45°. Find the tower height.",
+      "options": [
+        "306 m",
+        "153√3 m",
+        "153/2 m",
+        "153 m"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Heights and distances"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 48,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "In △ABC, side a = 456, sin A = √3/2 and sin B = 1/2. Find side b.",
+      "options": [
+        "152√3",
+        "456",
+        "456√3",
+        "456/2"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Sine rule"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 49,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "Two sides of a triangle are 77 and 81, and their included angle is 90°. Find the square of the third side.",
+      "options": [
+        "18727",
+        "12490",
+        "632",
+        "24964"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Cosine rule"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 50,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "Two sides of a triangle are 152 cm and 79 cm with included angle 90°. Find its area.",
+      "options": [
+        "12008 cm²",
+        "3002 cm²",
+        "6004 cm²",
+        "6156 cm²"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Area of triangle"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 51,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Convert 3π/81 radians to degrees.",
+      "options": [
+        "10/3°",
+        "243°",
+        "520/3°",
+        "20/3°"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Radian measure"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 52,
+      "subject": "Mathematics",
+      "chapter": "Inverse Trigonometric Functions",
+      "type": "Single correct",
+      "question": "Evaluate tan⁻¹(tan(27π/81)), where tan⁻¹ takes its principal value.",
+      "options": [
+        "27π/81",
+        "−27π/81",
+        "π − 27π/81",
+        "π + 27π/81"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Principal value"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 53,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For every θ where defined, evaluate 78·tan θ·cot θ.",
+      "options": [
+        "77",
+        "78",
+        "79",
+        "6084"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Basic identities"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 54,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Which expression is identically equal to 75(1 − cos 2θ)?",
+      "options": [
+        "75 sin²θ",
+        "150 cos²θ",
+        "150 sin²θ",
+        "75(sin θ − cos θ)"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Transformation formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 55,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan θ = 75/76 and tan 2θ is defined, find tan 2θ.",
+      "options": [
+        "75/38",
+        "5700/151",
+        "−11400/151",
+        "11400/151"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Tangent double angle"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 56,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "How many solutions does tan(76x) = 1 have in 0 ≤ x < 2π?",
+      "options": [
+        "152",
+        "76",
+        "153",
+        "151"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Trigonometric equations"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 57,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "For angles A, B and C of a triangle, evaluate 79[cos²A + cos²B + cos²C + 2cos A cos B cos C].",
+      "options": [
+        "0",
+        "79",
+        "158",
+        "6241"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Triangle identity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 58,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Find the magnitude of the projection of a 168 N force on a line making 60° with it.",
+      "options": [
+        "168 N",
+        "168√3/2 N",
+        "84 N",
+        "42 N"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Projection"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 59,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "How many solutions does sin(77x) = 0 have in the closed interval [0, 2π]?",
+      "options": [
+        "154",
+        "78",
+        "153",
+        "155"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Equation in an interval"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 60,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the distance between (75, 1) and (80, 13).",
+      "options": [
+        "13",
+        "17",
+        "169",
+        "7"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Distance formula"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 61,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the midpoint of (−8, 3) and (0, 19).",
+      "options": [
+        "(4, 8)",
+        "(−4, 11)",
+        "(−8, 22)",
+        "(11, −4)"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Midpoint"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 62,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Find the slope of the line joining (6, −3) and (14, −1).",
+      "options": [
+        "4",
+        "−1/4",
+        "1/4",
+        "3/8"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Slope"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 63,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Which equation represents the line of slope 7 through (76, −4)?",
+      "options": [
+        "y + 4 = −7(x − 76)",
+        "y − 4 = 7(x − 76)",
+        "x − 76 = 7(y + 4)",
+        "y + 4 = 7(x − 76)"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Equation of line"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 64,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "A line has slope 75/76. Find the slope of every line perpendicular to it.",
+      "options": [
+        "−76/75",
+        "75/76",
+        "−75/76",
+        "76/75"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Perpendicular lines"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 65,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Find the distance of the origin from the line 3x + 4y + 380 = 0.",
+      "options": [
+        "380",
+        "76",
+        "5",
+        "380/7"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Point-line distance"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 66,
+      "subject": "Mathematics",
+      "chapter": "Circle",
+      "type": "Single correct",
+      "question": "Find the radius of (x + 8)² + (y − 3)² = 64.",
+      "options": [
+        "64",
+        "11",
+        "8",
+        "16"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Standard equation"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 67,
+      "subject": "Mathematics",
+      "chapter": "Circle",
+      "type": "Single correct",
+      "question": "Find the tangent to x² + y² = 3515625 at (525, 1800).",
+      "options": [
+        "1800x + 525y = 3515625",
+        "525x + 1800y = 1875",
+        "525x − 1800y = 3515625",
+        "525x + 1800y = 3515625"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Tangent to circle"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 68,
+      "subject": "Mathematics",
+      "chapter": "Parabola",
+      "type": "Single correct",
+      "question": "Find the focus of x² = 304y.",
+      "options": [
+        "(0, 76)",
+        "(76, 0)",
+        "(0, 304)",
+        "(0, −76)"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Focus"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 69,
+      "subject": "Mathematics",
+      "chapter": "Ellipse",
+      "type": "Single correct",
+      "question": "Find the eccentricity of x²/1625625 + y²/1265625 = 1.",
+      "options": [
+        "1125/1275",
+        "600/1275",
+        "600/1125",
+        "1275/600"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Eccentricity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 70,
+      "subject": "Mathematics",
+      "chapter": "Hyperbola",
+      "type": "Single correct",
+      "question": "Find the asymptotes of x²/5929 − y²/5625 = 1.",
+      "options": [
+        "y = ±(77/75)x",
+        "y = ±5775x",
+        "y = ±(75/77)x",
+        "y = ±(5625/5929)x"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Asymptotes"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 71,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "The pair of lines (y − 75x)(y − 76x) = 0 encloses an acute angle θ. Find tan θ.",
+      "options": [
+        "−1/5701",
+        "151/5701",
+        "1/5699",
+        "1/5701"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Pair of lines"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 72,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the area of the triangle with vertices (0,0), (77,0) and (0,78).",
+      "options": [
+        "3003 square units",
+        "6006 square units",
+        "155 square units",
+        "3003/2 square units"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Area by coordinates"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 73,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the centroid of the triangle with vertices (74,−8), (80,−8) and (74,10).",
+      "options": [
+        "(77, −2)",
+        "(76, −2)",
+        "(76, −1)",
+        "(−2, 76)"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Centroid"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 74,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "The line x/77 + y/79 = 1 cuts a triangle from the coordinate axes. Find its area.",
+      "options": [
+        "6083",
+        "156",
+        "6083/2",
+        "6083/4"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Intercept form"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 75,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the distance between (3, −7, 10) and (7, −3, 17).",
+      "options": [
+        "15",
+        "81",
+        "1",
+        "9"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Distance in space"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 76,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Two direction cosines are −2/7 and 3/7. If the third is positive, find 75 times it.",
+      "options": [
+        "450/7",
+        "−450/7",
+        "375/7",
+        "75/7"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Direction cosines"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 77,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find (i + 6j + 7k)·(5i + 6j + 3k).",
+      "options": [
+        "28",
+        "62",
+        "−62",
+        "63"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Dot product"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 78,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find the angle between u = (75, 76, 1) and v = (76, -75, 0).",
+      "options": [
+        "0°",
+        "45°",
+        "90°",
+        "180°"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Orthogonal vectors"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 79,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find |(75i) × (76j)|.",
+      "options": [
+        "151",
+        "1",
+        "32490000",
+        "5700"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Cross product"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 80,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find the scalar triple product [75i, 3j, 4k].",
+      "options": [
+        "900",
+        "82",
+        "229",
+        "0"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Scalar triple product"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 81,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the x-intercept of the plane 6x + 2y + 5z = 474.",
+      "options": [
+        "474",
+        "79",
+        "237",
+        "474/5"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Plane equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 82,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the radius of (x + 2)² + (y + 7)² + (z − 5)² = 196.",
+      "options": [
+        "196",
+        "28",
+        "14",
+        "15"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Sphere"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 83,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→76) (x² − 5776)/(x − 76).",
+      "options": [
+        "76",
+        "5776",
+        "153",
+        "152"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Algebraic limit"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 84,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→0) sin(77x)/x.",
+      "options": [
+        "77",
+        "1",
+        "1/77",
+        "0"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Trigonometric limit"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 85,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→0) [(1+x)^78 − 1]/x.",
+      "options": [
+        "77",
+        "78",
+        "79",
+        "6084"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Standard limit"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 86,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "For f(x) = 4x + k when x < 8, and f(x) = 92 when x ≥ 8, find k so that f is continuous at x=8.",
+      "options": [
+        "124",
+        "64",
+        "60",
+        "84"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Continuity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 87,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If f(x) = 3x³ − x² + 5x, find f′(−1).",
+      "options": [
+        "19",
+        "−11",
+        "−16",
+        "16"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Polynomial derivative"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 88,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find d[ln(94x)]/dx at x=14.",
+      "options": [
+        "1/14",
+        "94/14",
+        "14",
+        "1/1316"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Logarithmic derivative"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 89,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If y = sin(79x), find y′ at x=0.",
+      "options": [
+        "1",
+        "79",
+        "−79",
+        "0"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Derivative of sine"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 90,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If y = e^(80x), find y′ at x=0.",
+      "options": [
+        "1",
+        "6400",
+        "80",
+        "0"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Exponential derivative"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 91,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "For x>0, let y = x^(75x). Find y′ at x=1.",
+      "options": [
+        "76",
+        "5625",
+        "1",
+        "75"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Logarithmic differentiation"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 92,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the slope of the tangent to y = x² + 10x at x=76.",
+      "options": [
+        "162",
+        "152",
+        "163",
+        "−162"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Tangent"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 93,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the slope of the normal to y = x² − 10x at x=77.",
+      "options": [
+        "1/144",
+        "−1/144",
+        "144",
+        "−144"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Normal"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 94,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the maximum value of −3(x + 5)² + 91.",
+      "options": [
+        "88",
+        "94",
+        "91",
+        "−5"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Maxima and minima"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 95,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "The function f(x)=x²−152x is strictly increasing on:",
+      "options": [
+        "(−∞, 76)",
+        "(−∞, −76)",
+        "(−∞, ∞)",
+        "(76, ∞)"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Monotonicity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 96,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫75x^4 dx.",
+      "options": [
+        "75x^5/5 + C",
+        "75x^3/3 + C",
+        "300x^3 + C",
+        "75x^5 + C"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Power rule"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 97,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫(76/x) dx.",
+      "options": [
+        "ln|76x| + C",
+        "76 ln|x| + C",
+        "76/x² + C",
+        "x^76/76 + C"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Logarithmic integral"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 98,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫cos(77x) dx.",
+      "options": [
+        "77sin(77x) + C",
+        "−sin(77x)/77 + C",
+        "sin(77x)/77 + C",
+        "cos(77x)/77 + C"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Trigonometric integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 99,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫sec²(78x) dx.",
+      "options": [
+        "78tan(78x) + C",
+        "sec(78x)/78 + C",
+        "−cot(78x)/78 + C",
+        "tan(78x)/78 + C"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Standard integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 100,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫e^(79x) dx.",
+      "options": [
+        "e^(79x)/79 + C",
+        "79e^(79x) + C",
+        "e^(79x) + C",
+        "e^(x/79) + C"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Exponential integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 101,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^152 x dx.",
+      "options": [
+        "23104",
+        "11552",
+        "152",
+        "11704"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Definite integral"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 102,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^π sin(149x) dx.",
+      "options": [
+        "0",
+        "1/149",
+        "2/149",
+        "2π/149"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Definite trigonometric integral"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 103,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫_−76^76 (81x^7 − 76x) dx.",
+      "options": [
+        "152",
+        "81",
+        "−76",
+        "0"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Symmetry of integrals"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 104,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^77 78 dx.",
+      "options": [
+        "6006",
+        "155",
+        "5929",
+        "6084"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Integral of a constant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 105,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Find the area bounded by y=5x, the x-axis, x=0 and x=76.",
+      "options": [
+        "28880",
+        "14440",
+        "380",
+        "2888"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Area under a curve"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 106,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "If dy/dx=1y and y(0)=75, find y(2).",
+      "options": [
+        "75e^3",
+        "76e^2",
+        "75e^2",
+        "77"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Exponential growth equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 107,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "Find the general solution of dy/dx = 150x^1.",
+      "options": [
+        "y = 150x^2 + C",
+        "y = 75x^1 + C",
+        "y = 150x^0 + C",
+        "y = 75x^2 + C"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Variable-separable equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 108,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "Find the order and degree of 75(d^4y/dx^4)^4 + d^3y/dx^3 = 0.",
+      "options": [
+        "4, 4",
+        "4, 1",
+        "3, 4",
+        "5, 4"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Order and degree"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 109,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the mean of 74, 79, 84, 89, 94.",
+      "options": [
+        "79",
+        "84",
+        "89",
+        "420"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Arithmetic mean"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 110,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the median of 79, 82, 86, 93, 96.",
+      "options": [
+        "82",
+        "93",
+        "86",
+        "85"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Median"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 111,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the mode of 76, 78, 79, 78, 81, 78, 79.",
+      "options": [
+        "79",
+        "76",
+        "81",
+        "78"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Mode"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 112,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the population variance of 68, 77, 86.",
+      "options": [
+        "54",
+        "81",
+        "27",
+        "162"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Variance"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 113,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "A data set has standard deviation 4. Every observation is transformed to 76x + 9. Find the new standard deviation.",
+      "options": [
+        "313",
+        "304",
+        "13",
+        "4"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Change of scale"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 114,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Two groups of 89 and 119 observations have means 43 and 61. Find their combined mean.",
+      "options": [
+        "52",
+        "11086/10591",
+        "5543/104",
+        "104"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Combined mean"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 115,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A fair die is thrown once. If X is its outcome, find P(X + 75 is divisible by 3).",
+      "options": [
+        "1/6",
+        "1/2",
+        "2/3",
+        "1/3"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Single die"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 116,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "Two fair dice are thrown. Find P(their sum is 10 and the second die shows at most 1).",
+      "options": [
+        "0",
+        "1/36",
+        "1/18",
+        "1/6"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Two dice"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 117,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A fair coin is tossed 13 times. Find the probability of exactly 4 heads.",
+      "options": [
+        "143/4096",
+        "715/8192",
+        "1287/8192",
+        "1/8192"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Binomial counting"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 118,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "One card is drawn from a standard 52-card deck. Find P(its rank is one of {10, J, Q, K, A, 2} and its suit is one of {spades, hearts, diamonds}).",
+      "options": [
+        "3/26",
+        "3/52",
+        "9/26",
+        "19/52"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Cards"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 119,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A bag has 79 red and 86 blue balls. Two are drawn without replacement. Find the probability that both are red.",
+      "options": [
+        "6241/27225",
+        "3397/13530",
+        "158/165",
+        "1027/4510"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Without replacement"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 120,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "If X ~ Bin(80, 3/5), find E(X).",
+      "options": [
+        "48",
+        "3/5",
+        "32",
+        "96/5"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Binomial distribution"
+      ],
+      "difficulty": "Moderate"
+    }
+  ]
+}

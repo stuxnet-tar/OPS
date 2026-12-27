@@ -1,0 +1,2187 @@
+{
+  "version": 1,
+  "id": "nda-maths-full-mock-95-batch-10",
+  "title": "NDA Mathematics Full Mock Test 95 — Batch 10",
+  "subject": "Mathematics",
+  "durationMinutes": 150,
+  "marking": {
+    "correct": 2.5,
+    "incorrect": -0.833333,
+    "unattended": 0
+  },
+  "settings": {
+    "lockAfterCheck": true
+  },
+  "paperPattern": {
+    "totalQuestions": 120,
+    "maximumMarks": 300,
+    "mathematics": {
+      "questions": 120,
+      "maximumMarks": 300,
+      "minutes": 150
+    }
+  },
+  "contentNote": "Original parameter-controlled NDA-style questions based solely on the uploaded PDF topic coverage; no coaching-module wording is reproduced verbatim and no web or external question source is used.",
+  "questions": [
+    {
+      "id": 1,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "Among a group of cadets, 116 study Algebra, 109 study Trigonometry and 98 study both. How many study at least one of the two?",
+      "options": [
+        "225",
+        "29",
+        "127",
+        "128"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Two-set cardinality"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 2,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "A set S contains 10 distinct elements. Find 96 times the number of proper subsets of S.",
+      "options": [
+        "98304",
+        "49152",
+        "98112",
+        "98208"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Power set"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 3,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "Let f(x) = 2x + 6 and g(x) = 5x + 5. Find (f∘g)(0).",
+      "options": [
+        "16",
+        "35",
+        "18",
+        "11"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Composition of functions"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 4,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "For the one-one function f(x) = 6x − 3, evaluate f⁻¹(579).",
+      "options": [
+        "579",
+        "97",
+        "98",
+        "96"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Inverse function"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 5,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "If |A| = 4 and |B| = 3, find 96 times the number of relations from A to B.",
+      "options": [
+        "7776",
+        "6144",
+        "393216",
+        "12288"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Number of relations"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 6,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "The domain of the real-valued function h(x) = √(115 − x) is:",
+      "options": [
+        "x ≥ 115",
+        "x < 115",
+        "All real x",
+        "x ≤ 115"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Domain of a function"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 7,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "For finite sets A, B and C, |A|=29, |B|=27, |C|=27, |A∩B|=9, |B∩C|=7, |C∩A|=10 and |A∩B∩C|=5. Find |A∪B∪C|.",
+      "options": [
+        "62",
+        "57",
+        "67",
+        "52"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Three-set inclusion-exclusion"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 8,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Evaluate i^783.",
+      "options": [
+        "1",
+        "−i",
+        "i",
+        "−1"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Powers of i"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 9,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Find |z| for z = 485 − 1164i.",
+      "options": [
+        "1649",
+        "679",
+        "1261",
+        "1358"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Modulus"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 10,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "If z = 97 + 12i, find z + z̄.",
+      "options": [
+        "97",
+        "24",
+        "9553",
+        "194"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Conjugate sum"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 11,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "The roots of x² − 230x + 13261 = 0 are α and β. Find αβ.",
+      "options": [
+        "13261",
+        "230",
+        "13189",
+        "13267"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Quadratic with non-real roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 12,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Find the principal argument of z = 951 − 951i.",
+      "options": [
+        "π/4",
+        "−π/4",
+        "3π/4",
+        "−3π/4"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Principal argument"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 13,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "If α and β are roots of x² − 116x + 115 = 0, find α² + β².",
+      "options": [
+        "13456",
+        "13342",
+        "13226",
+        "114"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Relations between roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 14,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "For what value of k does x² − 200x + k = 0 have equal real roots?",
+      "options": [
+        "20000",
+        "200",
+        "10100",
+        "10000"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Equal roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 15,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "If log_5(x) = 3, find 96x.",
+      "options": [
+        "12000",
+        "1440",
+        "23328",
+        "11520"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Logarithmic equation"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 16,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "The solution of (x − 96)(x − 110) < 0 is:",
+      "options": [
+        "(−∞, 96) ∪ (110, ∞)",
+        "(96, 110)",
+        "(110, ∞)",
+        "(−∞, 96)"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Quadratic inequality"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 17,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "Find the sum of the real solutions of |x − 103| = 14.",
+      "options": [
+        "28",
+        "103",
+        "206",
+        "10413"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Modulus equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 18,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "Find the minimum value of x² − 192x + 9215.",
+      "options": [
+        "0",
+        "9215",
+        "1",
+        "−1"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Minimum of a quadratic"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 19,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Find the 12th term of the AP with first term 96 and common difference 9.",
+      "options": [
+        "195",
+        "204",
+        "99",
+        "186"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Nth term of AP"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 20,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Find the sum of the first 10 terms of the AP whose first term is 97 and common difference is 3.",
+      "options": [
+        "1115",
+        "1105",
+        "1095",
+        "1000"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Sum of AP"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 21,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "A GP has first term 96 and common ratio 3. Find its 8th term.",
+      "options": [
+        "629856",
+        "2187",
+        "209952",
+        "209856"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Nth term of GP"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 22,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "What single arithmetic mean must be inserted between 98 and 120?",
+      "options": [
+        "11",
+        "110",
+        "218",
+        "109"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Arithmetic mean"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 23,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Evaluate ∑r² for r = 1 to 100.",
+      "options": [
+        "338350",
+        "5050",
+        "338450",
+        "505000"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Standard summations"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 24,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Evaluate 96·(7P2).",
+      "options": [
+        "2016",
+        "4032",
+        "192",
+        "4128"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Permutations"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 25,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Evaluate 96·(10C4).",
+      "options": [
+        "483840",
+        "12096",
+        "20160",
+        "11520"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Combinations"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 26,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "In how many ways can 7 distinct books be arranged in a row and then assigned one of 96 shelf labels?",
+      "options": [
+        "4704",
+        "69120",
+        "5040",
+        "483840"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Linear arrangements"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 27,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "A committee of 6 is chosen from 9 cadets and given one of 96 badges. How many outcomes include one specified cadet?",
+      "options": [
+        "5376",
+        "8064",
+        "2688",
+        "645120"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Committee selection"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 28,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Find 96 times the coefficient of x^2 in (1 + 3x)^7.",
+      "options": [
+        "189",
+        "18144",
+        "489888",
+        "18240"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "General term"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 29,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Find 96 times the constant term in (x^1 + 1/x^2)^9.",
+      "options": [
+        "3456",
+        "84",
+        "8064",
+        "16129"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Constant term"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 30,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "Evaluate det([[0, 0], [−3, 3]]).",
+      "options": [
+        "3",
+        "1",
+        "−1",
+        "0"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "2×2 determinant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 31,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If A = [[4, 0], [3, 0]] and B = [[-3, 3], [-2, 5]], find the (1,2) entry of AB.",
+      "options": [
+        "12",
+        "−12",
+        "7",
+        "13"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Matrix multiplication"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 32,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "For A = diag(96, 7), find tr(A²).",
+      "options": [
+        "10609",
+        "9265",
+        "9167",
+        "103"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Trace"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 33,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If A is a 2×2 matrix with det(A) = 97, find det(2A).",
+      "options": [
+        "194",
+        "101",
+        "388",
+        "97"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Scaling a determinant"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 34,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If x + y = 94 and 5x − y = 488, find x.",
+      "options": [
+        "−3",
+        "94",
+        "98",
+        "97"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Linear equations"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 35,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "For a 2×2 matrix A with det(A) = 97, find det(adj A).",
+      "options": [
+        "97",
+        "9409",
+        "99",
+        "98"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Adjoint"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 36,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "K is a real skew-symmetric matrix of order 98. What is tr(K)?",
+      "options": [
+        "98",
+        "0",
+        "1",
+        "Cannot be determined"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Skew-symmetric matrix"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 37,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "Let A = [[0, −1], [1, 0]]. Which matrix equals A^391?",
+      "options": [
+        "I",
+        "A",
+        "−A",
+        "−I"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Powers of a matrix"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 38,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "An upper-triangular 3×3 matrix has diagonal entries 96, 4 and 5. Find its determinant.",
+      "options": [
+        "105",
+        "−1920",
+        "389",
+        "1920"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Triangular determinant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 39,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If det(A) = 97 for an invertible square matrix A, find det(A⁻¹).",
+      "options": [
+        "1/97",
+        "97",
+        "−97",
+        "−1/97"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Determinant of inverse"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 40,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For acute θ, tan θ = 20/21. Find 96 sec θ.",
+      "options": [
+        "2016/29",
+        "928/7",
+        "696/5",
+        "640/7"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Trigonometric ratios"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 41,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan A = 96/97 and tan B = 1/98, with A+B in the domain of tangent, find tan(A+B).",
+      "options": [
+        "9311/9602",
+        "97/195",
+        "1901/1882",
+        "−1901/1882"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Compound angles"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 42,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For acute θ with sin θ = 3/5 and cos θ = 4/5, find 96 sin 2θ.",
+      "options": [
+        "1152/25",
+        "672/25",
+        "576/5",
+        "2304/25"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Double-angle formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 43,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan θ = 96/97, find cos 2θ.",
+      "options": [
+        "193/18625",
+        "18625/193",
+        "18624/18625",
+        "−193/18625"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Double-angle formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 44,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Find the fundamental period of sin(97x).",
+      "options": [
+        "π/97",
+        "2π/97",
+        "2π/98",
+        "2π"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Periodicity"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 45,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "The maximum value of 288 sin x + 384 cos x is:",
+      "options": [
+        "672",
+        "96",
+        "480",
+        "230400"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Maximum and minimum"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 46,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If sec θ + tan θ = 98, find sec θ − tan θ.",
+      "options": [
+        "98",
+        "−1/98",
+        "1/9604",
+        "1/98"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Secant-tangent identity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 47,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "From a point 195√3 m from the foot of a vertical tower, its angle of elevation is 30°. Find the tower height.",
+      "options": [
+        "195 m",
+        "390 m",
+        "195√3 m",
+        "195/2 m"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Heights and distances"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 48,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "In △ABC, side a = 582, sin A = 1/2 and sin B = √3/2. Find side b.",
+      "options": [
+        "582",
+        "582√3",
+        "291",
+        "291√3"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Sine rule"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 49,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "Two sides of a triangle are 98 and 102, and their included angle is 60°. Find the square of the third side.",
+      "options": [
+        "30004",
+        "800",
+        "10012",
+        "40000"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Cosine rule"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 50,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "Two sides of a triangle are 194 cm and 100 cm with included angle 30°. Find its area.",
+      "options": [
+        "19400 cm²",
+        "5044 cm²",
+        "294 cm²",
+        "4850 cm²"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Area of triangle"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 51,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Convert 3π/102 radians to degrees.",
+      "options": [
+        "90/17°",
+        "45/17°",
+        "306°",
+        "2970/17°"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Radian measure"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 52,
+      "subject": "Mathematics",
+      "chapter": "Inverse Trigonometric Functions",
+      "type": "Single correct",
+      "question": "Evaluate sin⁻¹(sin(34π/102)), where sin⁻¹ takes its principal value.",
+      "options": [
+        "−34π/102",
+        "34π/102",
+        "π − 34π/102",
+        "π + 34π/102"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Principal value"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 53,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For every θ where defined, evaluate 99·tan θ·cot θ.",
+      "options": [
+        "98",
+        "100",
+        "99",
+        "9801"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Basic identities"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 54,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Which expression is identically equal to 96(1 − cos 2θ)?",
+      "options": [
+        "96 sin²θ",
+        "192 cos²θ",
+        "96(sin θ − cos θ)",
+        "192 sin²θ"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Transformation formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 55,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan θ = 96/97 and tan 2θ is defined, find tan 2θ.",
+      "options": [
+        "18624/193",
+        "192/97",
+        "9312/193",
+        "−18624/193"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Tangent double angle"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 56,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "How many solutions does tan(97x) = 1 have in 0 ≤ x < 2π?",
+      "options": [
+        "97",
+        "194",
+        "195",
+        "193"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Trigonometric equations"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 57,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "For angles A, B and C of a triangle, evaluate 100[cos²A + cos²B + cos²C + 2cos A cos B cos C].",
+      "options": [
+        "0",
+        "200",
+        "100",
+        "10000"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Triangle identity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 58,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Find the magnitude of the projection of a 210 N force on a line making 60° with it.",
+      "options": [
+        "210 N",
+        "210√3/2 N",
+        "52 N",
+        "105 N"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Projection"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 59,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "How many solutions does sin(98x) = 0 have in the closed interval [0, 2π]?",
+      "options": [
+        "197",
+        "196",
+        "99",
+        "195"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Equation in an interval"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 60,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the distance between (96, −3) and (103, 21).",
+      "options": [
+        "31",
+        "25",
+        "625",
+        "17"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Distance formula"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 61,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the midpoint of (11, −8) and (17, 6).",
+      "options": [
+        "(3, 7)",
+        "(28, −2)",
+        "(14, −1)",
+        "(−1, 14)"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Midpoint"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 62,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Find the slope of the line joining (−3, −8) and (2, −1).",
+      "options": [
+        "5/7",
+        "−7/5",
+        "8/5",
+        "7/5"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Slope"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 63,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Which equation represents the line of slope 8 through (97, 6)?",
+      "options": [
+        "y − 6 = 8(x − 97)",
+        "y − 6 = −8(x − 97)",
+        "y + 6 = 8(x − 97)",
+        "x − 97 = 8(y − 6)"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Equation of line"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 64,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "A line has slope 96/97. Find the slope of every line perpendicular to it.",
+      "options": [
+        "96/97",
+        "−97/96",
+        "−96/97",
+        "97/96"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Perpendicular lines"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 65,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Find the distance of the origin from the line 5x + 12y + 1261 = 0.",
+      "options": [
+        "1261",
+        "13",
+        "97",
+        "1261/17"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Point-line distance"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 66,
+      "subject": "Mathematics",
+      "chapter": "Circle",
+      "type": "Single correct",
+      "question": "Find the radius of (x + 12)² + (y − 5)² = 16.",
+      "options": [
+        "16",
+        "17",
+        "8",
+        "4"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Standard equation"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 67,
+      "subject": "Mathematics",
+      "chapter": "Circle",
+      "type": "Single correct",
+      "question": "Find the tangent to x² + y² = 230400 at (−288, 384).",
+      "options": [
+        "−288x + 384y = 230400",
+        "384x + −288y = 230400",
+        "−288x + 384y = 480",
+        "−288x − 384y = 230400"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Tangent to circle"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 68,
+      "subject": "Mathematics",
+      "chapter": "Parabola",
+      "type": "Single correct",
+      "question": "Find the focus of y² = 388x.",
+      "options": [
+        "(388, 0)",
+        "(97, 0)",
+        "(0, 97)",
+        "(−97, 0)"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Focus"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 69,
+      "subject": "Mathematics",
+      "chapter": "Ellipse",
+      "type": "Single correct",
+      "question": "Find the eccentricity of x²/230400 + y²/147456 = 1.",
+      "options": [
+        "384/480",
+        "288/384",
+        "288/480",
+        "480/288"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Eccentricity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 70,
+      "subject": "Mathematics",
+      "chapter": "Hyperbola",
+      "type": "Single correct",
+      "question": "Find the asymptotes of x²/9604 − y²/9216 = 1.",
+      "options": [
+        "y = ±(98/96)x",
+        "y = ±9408x",
+        "y = ±(9216/9604)x",
+        "y = ±(96/98)x"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Asymptotes"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 71,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "The pair of lines (y − 96x)(y − 97x) = 0 encloses an acute angle θ. Find tan θ.",
+      "options": [
+        "1/9313",
+        "−1/9313",
+        "193/9313",
+        "1/9311"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Pair of lines"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 72,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the area of the triangle with vertices (0,0), (98,0) and (0,99).",
+      "options": [
+        "9702 square units",
+        "4851 square units",
+        "197 square units",
+        "4851/2 square units"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Area by coordinates"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 73,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the centroid of the triangle with vertices (95,0), (107,0) and (95,15).",
+      "options": [
+        "(100, 5)",
+        "(99, 6)",
+        "(99, 5)",
+        "(5, 99)"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Centroid"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 74,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "The line x/98 + y/100 = 1 cuts a triangle from the coordinate axes. Find its area.",
+      "options": [
+        "9800",
+        "198",
+        "2450",
+        "4900"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Intercept form"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 75,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the distance between (−6, −5, 8) and (0, 1, 15).",
+      "options": [
+        "11",
+        "19",
+        "121",
+        "5"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Distance in space"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 76,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Two direction cosines are 4/9 and 4/9. If the third is positive, find 96 times it.",
+      "options": [
+        "−224/3",
+        "224/3",
+        "256/3",
+        "64/3"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Direction cosines"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 77,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find (4i + 7j − 2k)·(2i + 7j).",
+      "options": [
+        "18",
+        "−57",
+        "57",
+        "61"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Dot product"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 78,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find the angle between u = (96, 97, 5) and v = (97, -96, 0).",
+      "options": [
+        "0°",
+        "45°",
+        "180°",
+        "90°"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Orthogonal vectors"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 79,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find |(96i) × (97j)|.",
+      "options": [
+        "9312",
+        "193",
+        "1",
+        "86713344"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Cross product"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 80,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find the scalar triple product [96i, 6j, 5k].",
+      "options": [
+        "107",
+        "2880",
+        "581",
+        "0"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Scalar triple product"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 81,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the x-intercept of the plane 9x + 5y + 3z = 900.",
+      "options": [
+        "900",
+        "180",
+        "100",
+        "300"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Plane equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 82,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the radius of (x + 6)² + (y − 0)² + (z + 7)² = 144.",
+      "options": [
+        "144",
+        "24",
+        "13",
+        "12"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Sphere"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 83,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→97) (x² − 9409)/(x − 97).",
+      "options": [
+        "194",
+        "97",
+        "9409",
+        "195"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Algebraic limit"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 84,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→0) sin(98x)/x.",
+      "options": [
+        "1",
+        "98",
+        "1/98",
+        "0"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Trigonometric limit"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 85,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→0) [(1+x)^99 − 1]/x.",
+      "options": [
+        "98",
+        "100",
+        "99",
+        "9801"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Standard limit"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 86,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "For f(x) = 6x + k when x < −2, and f(x) = 111 when x ≥ −2, find k so that f is continuous at x=−2.",
+      "options": [
+        "99",
+        "129",
+        "113",
+        "123"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Continuity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 87,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If f(x) = x³ − 4x² + 6x, find f′(6).",
+      "options": [
+        "66",
+        "67",
+        "10",
+        "−66"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Polynomial derivative"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 88,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find d[ln(115x)]/dx at x=5.",
+      "options": [
+        "115/5",
+        "1/5",
+        "5",
+        "1/575"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Logarithmic derivative"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 89,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If y = sin(100x), find y′ at x=0.",
+      "options": [
+        "1",
+        "−100",
+        "100",
+        "0"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Derivative of sine"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 90,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If y = e^(101x), find y′ at x=0.",
+      "options": [
+        "1",
+        "10201",
+        "0",
+        "101"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Exponential derivative"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 91,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "For x>0, let y = x^(96x). Find y′ at x=1.",
+      "options": [
+        "96",
+        "97",
+        "9216",
+        "1"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Logarithmic differentiation"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 92,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the slope of the tangent to y = x² + 3x at x=97.",
+      "options": [
+        "194",
+        "197",
+        "198",
+        "−197"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Tangent"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 93,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the slope of the normal to y = x² at x=98.",
+      "options": [
+        "1/196",
+        "196",
+        "−1/196",
+        "−196"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Normal"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 94,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the maximum value of −4(x − 7)² + 110.",
+      "options": [
+        "106",
+        "114",
+        "7",
+        "110"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Maxima and minima"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 95,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "The function f(x)=x²−194x is strictly increasing on:",
+      "options": [
+        "(97, ∞)",
+        "(−∞, 97)",
+        "(−∞, −97)",
+        "(−∞, ∞)"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Monotonicity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 96,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫96x^9 dx.",
+      "options": [
+        "96x^8/8 + C",
+        "96x^10/10 + C",
+        "864x^8 + C",
+        "96x^10 + C"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Power rule"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 97,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫(97/x) dx.",
+      "options": [
+        "ln|97x| + C",
+        "97/x² + C",
+        "97 ln|x| + C",
+        "x^97/97 + C"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Logarithmic integral"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 98,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫cos(98x) dx.",
+      "options": [
+        "98sin(98x) + C",
+        "−sin(98x)/98 + C",
+        "cos(98x)/98 + C",
+        "sin(98x)/98 + C"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Trigonometric integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 99,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫sec²(99x) dx.",
+      "options": [
+        "tan(99x)/99 + C",
+        "99tan(99x) + C",
+        "sec(99x)/99 + C",
+        "−cot(99x)/99 + C"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Standard integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 100,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫e^(100x) dx.",
+      "options": [
+        "100e^(100x) + C",
+        "e^(100x)/100 + C",
+        "e^(100x) + C",
+        "e^(x/100) + C"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Exponential integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 101,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^194 x dx.",
+      "options": [
+        "37636",
+        "194",
+        "18818",
+        "19012"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Definite integral"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 102,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^π sin(191x) dx.",
+      "options": [
+        "0",
+        "1/191",
+        "2π/191",
+        "2/191"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Definite trigonometric integral"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 103,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫_−97^97 (102x^9 − 97x) dx.",
+      "options": [
+        "0",
+        "194",
+        "102",
+        "−97"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Symmetry of integrals"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 104,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^98 99 dx.",
+      "options": [
+        "197",
+        "9702",
+        "9604",
+        "9801"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Integral of a constant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 105,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Find the area bounded by y=1x, the x-axis, x=0 and x=97.",
+      "options": [
+        "9409",
+        "97",
+        "9409/2",
+        "9603/2"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Area under a curve"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 106,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "If dy/dx=2y and y(0)=96, find y(2).",
+      "options": [
+        "96e^5",
+        "97e^4",
+        "100",
+        "96e^4"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Exponential growth equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 107,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "Find the general solution of dy/dx = 480x^4.",
+      "options": [
+        "y = 96x^5 + C",
+        "y = 480x^5 + C",
+        "y = 96x^4 + C",
+        "y = 1920x^3 + C"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Variable-separable equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 108,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "Find the order and degree of 96(d^4y/dx^4)^5 + d^3y/dx^3 = 0.",
+      "options": [
+        "5, 4",
+        "4, 5",
+        "4, 1",
+        "3, 5"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Order and degree"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 109,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the mean of 95, 100, 105, 110, 115.",
+      "options": [
+        "100",
+        "110",
+        "105",
+        "525"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Arithmetic mean"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 110,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the median of 99, 103, 107, 110, 120.",
+      "options": [
+        "103",
+        "110",
+        "106",
+        "107"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Median"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 111,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the mode of 97, 99, 100, 99, 102, 99, 100.",
+      "options": [
+        "99",
+        "100",
+        "97",
+        "102"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Mode"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 112,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the population variance of 74, 98, 122.",
+      "options": [
+        "576",
+        "384",
+        "192",
+        "1152"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Variance"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 113,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "A data set has standard deviation 7. Every observation is transformed to 97x + 8. Find the new standard deviation.",
+      "options": [
+        "687",
+        "15",
+        "679",
+        "7"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Change of scale"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 114,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Two groups of 108 and 124 observations have means 35 and 86. Find their combined mean.",
+      "options": [
+        "121/2",
+        "3611/3348",
+        "121",
+        "3611/58"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Combined mean"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 115,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A fair die is thrown once. If X is its outcome, find P(X + 96 is divisible by 3).",
+      "options": [
+        "1/3",
+        "1/6",
+        "1/2",
+        "2/3"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Single die"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 116,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "Two fair dice are thrown. Find P(their sum is 9 and the second die shows at most 3).",
+      "options": [
+        "1/18",
+        "1/36",
+        "1/12",
+        "0"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Two dice"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 117,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A fair coin is tossed 14 times. Find the probability of exactly 13 heads.",
+      "options": [
+        "91/16384",
+        "1/16384",
+        "7/8192",
+        "1/2"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Binomial counting"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 118,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "One card is drawn from a standard 52-card deck. Find P(its rank is one of {5, 6} and its suit is one of {clubs, spades}).",
+      "options": [
+        "1/26",
+        "5/52",
+        "3/26",
+        "1/13"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Cards"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 119,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A bag has 100 red and 103 blue balls. Two are drawn without replacement. Find the probability that both are red.",
+      "options": [
+        "4950/20503",
+        "10000/41209",
+        "5150/20503",
+        "200/203"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Without replacement"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 120,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "If X ~ Bin(101, 4/5), find E(X).",
+      "options": [
+        "4/5",
+        "404/5",
+        "101/5",
+        "404/25"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Binomial distribution"
+      ],
+      "difficulty": "Moderate"
+    }
+  ]
+}

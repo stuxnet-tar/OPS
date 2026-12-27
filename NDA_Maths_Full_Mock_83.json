@@ -1,0 +1,2187 @@
+{
+  "version": 1,
+  "id": "nda-maths-full-mock-83-batch-09",
+  "title": "NDA Mathematics Full Mock Test 83 — Batch 09",
+  "subject": "Mathematics",
+  "durationMinutes": 150,
+  "marking": {
+    "correct": 2.5,
+    "incorrect": -0.833333,
+    "unattended": 0
+  },
+  "settings": {
+    "lockAfterCheck": true
+  },
+  "paperPattern": {
+    "totalQuestions": 120,
+    "maximumMarks": 300,
+    "mathematics": {
+      "questions": 120,
+      "maximumMarks": 300,
+      "minutes": 150
+    }
+  },
+  "contentNote": "Original parameter-controlled NDA-style questions based solely on the uploaded PDF topic coverage; no coaching-module wording is reproduced verbatim and no web or external question source is used.",
+  "questions": [
+    {
+      "id": 1,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "Among a group of cadets, 106 study Algebra, 103 study Trigonometry and 86 study both. How many study at least one of the two?",
+      "options": [
+        "209",
+        "37",
+        "123",
+        "124"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Two-set cardinality"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 2,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "A set S contains 5 distinct elements. Find 84 times the number of proper subsets of S.",
+      "options": [
+        "2688",
+        "1344",
+        "2520",
+        "2604"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Power set"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 3,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "Let f(x) = 3x − 5 and g(x) = 6x − 3. Find (f∘g)(−4).",
+      "options": [
+        "−86",
+        "−105",
+        "−83",
+        "−92"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Composition of functions"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 4,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "For the one-one function f(x) = 4x − 8, evaluate f⁻¹(332).",
+      "options": [
+        "332",
+        "85",
+        "86",
+        "84"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Inverse function"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 5,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "If |A| = 4 and |B| = 2, find 84 times the number of relations from A to B.",
+      "options": [
+        "1344",
+        "5376",
+        "21504",
+        "21588"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Number of relations"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 6,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "The domain of the real-valued function h(x) = √(103 − x) is:",
+      "options": [
+        "x ≥ 103",
+        "x < 103",
+        "All real x",
+        "x ≤ 103"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Domain of a function"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 7,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "For finite sets A, B and C, |A|=21, |B|=31, |C|=32, |A∩B|=7, |B∩C|=12, |C∩A|=9 and |A∩B∩C|=5. Find |A∪B∪C|.",
+      "options": [
+        "61",
+        "56",
+        "66",
+        "51"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Three-set inclusion-exclusion"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 8,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Evaluate i^735.",
+      "options": [
+        "1",
+        "−i",
+        "i",
+        "−1"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Powers of i"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 9,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Find |z| for z = 595 − 2040i.",
+      "options": [
+        "2635",
+        "1445",
+        "2125",
+        "2210"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Modulus"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 10,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "If z = 85 + 8i, find z + z̄.",
+      "options": [
+        "85",
+        "16",
+        "7289",
+        "170"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Conjugate sum"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 11,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "The roots of x² − 206x + 10690 = 0 are α and β. Find αβ.",
+      "options": [
+        "10690",
+        "206",
+        "10528",
+        "10699"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Quadratic with non-real roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 12,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Find the principal argument of z = 831 − 831i.",
+      "options": [
+        "π/4",
+        "−π/4",
+        "3π/4",
+        "−3π/4"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Principal argument"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 13,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "If α and β are roots of x² − 112x + 927 = 0, find α² + β².",
+      "options": [
+        "12544",
+        "11618",
+        "10690",
+        "94"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Relations between roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 14,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "For what value of k does x² − 176x + k = 0 have equal real roots?",
+      "options": [
+        "15488",
+        "176",
+        "7832",
+        "7744"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Equal roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 15,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "If log_3(x) = 2, find 84x.",
+      "options": [
+        "756",
+        "504",
+        "672",
+        "840"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Logarithmic equation"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 16,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "The solution of (x − 83)(x − 92) < 0 is:",
+      "options": [
+        "(−∞, 83) ∪ (92, ∞)",
+        "(83, 92)",
+        "(92, ∞)",
+        "(−∞, 83)"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Quadratic inequality"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 17,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "Find the sum of the real solutions of |x − 88| = 10.",
+      "options": [
+        "20",
+        "88",
+        "176",
+        "7644"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Modulus equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 18,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "Find the minimum value of 3x² − 504x + 21167.",
+      "options": [
+        "2",
+        "21167",
+        "1",
+        "−1"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Minimum of a quadratic"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 19,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Find the 24th term of the AP with first term 84 and common difference 3.",
+      "options": [
+        "153",
+        "156",
+        "69",
+        "150"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Nth term of AP"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 20,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Find the sum of the first 19 terms of the AP whose first term is 85 and common difference is 7.",
+      "options": [
+        "2831",
+        "2812",
+        "2793",
+        "1748"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Sum of AP"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 21,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "A GP has first term 84 and common ratio 3. Find its 8th term.",
+      "options": [
+        "551124",
+        "2187",
+        "183708",
+        "183624"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Nth term of GP"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 22,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "What single arithmetic mean must be inserted between 86 and 102?",
+      "options": [
+        "8",
+        "95",
+        "188",
+        "94"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Arithmetic mean"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 23,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Evaluate ∑r² for r = 1 to 88.",
+      "options": [
+        "231044",
+        "3916",
+        "231132",
+        "344608"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Standard summations"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 24,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Evaluate 84·(9P4).",
+      "options": [
+        "10584",
+        "254016",
+        "2016",
+        "63504"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Permutations"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 25,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Evaluate 84·(8C3).",
+      "options": [
+        "28224",
+        "2940",
+        "4704",
+        "2352"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Combinations"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 26,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "In how many ways can 6 distinct books be arranged in a row and then assigned one of 84 shelf labels?",
+      "options": [
+        "3024",
+        "10080",
+        "720",
+        "60480"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Linear arrangements"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 27,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "A committee of 3 is chosen from 12 cadets and given one of 84 badges. How many outcomes include one specified cadet?",
+      "options": [
+        "4620",
+        "18480",
+        "13860",
+        "9240"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Committee selection"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 28,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Find 84 times the coefficient of x^3 in (2 + 4x)^5.",
+      "options": [
+        "53760",
+        "215040",
+        "2560",
+        "107520"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "General term"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 29,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Find 84 times the constant term in (x^2 + 1/x^1)^12.",
+      "options": [
+        "66528",
+        "495",
+        "41580",
+        "83161"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Constant term"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 30,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "Evaluate det([[1, 6], [5, −6]]).",
+      "options": [
+        "24",
+        "36",
+        "−5",
+        "−36"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "2×2 determinant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 31,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If A = [[3, 3], [6, 1]] and B = [[-3, 0], [0, 5]], find the (1,2) entry of AB.",
+      "options": [
+        "15",
+        "−9",
+        "18",
+        "10"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Matrix multiplication"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 32,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "For A = diag(84, 7), find tr(A²).",
+      "options": [
+        "8281",
+        "7105",
+        "7007",
+        "91"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Trace"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 33,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If A is a 2×2 matrix with det(A) = 85, find det(5A).",
+      "options": [
+        "425",
+        "110",
+        "2125",
+        "85"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Scaling a determinant"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 34,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If x + y = 95 and 3x − y = 245, find x.",
+      "options": [
+        "10",
+        "95",
+        "86",
+        "85"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Linear equations"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 35,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "For a 2×2 matrix A with det(A) = 85, find det(adj A).",
+      "options": [
+        "85",
+        "7225",
+        "87",
+        "86"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Adjoint"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 36,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "K is a real skew-symmetric matrix of order 86. What is tr(K)?",
+      "options": [
+        "86",
+        "0",
+        "1",
+        "Cannot be determined"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Skew-symmetric matrix"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 37,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "Let A = [[0, −1], [1, 0]]. Which matrix equals A^343?",
+      "options": [
+        "I",
+        "A",
+        "−A",
+        "−I"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Powers of a matrix"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 38,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "An upper-triangular 3×3 matrix has diagonal entries 84, 4 and −5. Find its determinant.",
+      "options": [
+        "83",
+        "1680",
+        "331",
+        "−1680"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Triangular determinant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 39,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If det(A) = 85 for an invertible square matrix A, find det(A⁻¹).",
+      "options": [
+        "1/85",
+        "85",
+        "−85",
+        "−1/85"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Determinant of inverse"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 40,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For acute θ, tan θ = 20/21. Find 84 sec θ.",
+      "options": [
+        "1764/29",
+        "116",
+        "609/5",
+        "80"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Trigonometric ratios"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 41,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan A = 84/85 and tan B = 1/86, with A+B in the domain of tangent, find tan(A+B).",
+      "options": [
+        "7139/7394",
+        "85/171",
+        "7309/7226",
+        "−7309/7226"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Compound angles"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 42,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For acute θ with sin θ = 5/13 and cos θ = 12/13, find 84 sin 2θ.",
+      "options": [
+        "5040/169",
+        "9996/169",
+        "840/13",
+        "10080/169"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Double-angle formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 43,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan θ = 84/85, find cos 2θ.",
+      "options": [
+        "169/14281",
+        "14281/169",
+        "14280/14281",
+        "−169/14281"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Double-angle formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 44,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Find the fundamental period of sin(85x).",
+      "options": [
+        "π/85",
+        "2π/85",
+        "2π/86",
+        "2π"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Periodicity"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 45,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "The maximum value of 588 sin x + 2016 cos x is:",
+      "options": [
+        "2604",
+        "1428",
+        "2100",
+        "4410000"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Maximum and minimum"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 46,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If sec θ + tan θ = 86, find sec θ − tan θ.",
+      "options": [
+        "86",
+        "−1/86",
+        "1/7396",
+        "1/86"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Secant-tangent identity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 47,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "From a point 171√3 m from the foot of a vertical tower, its angle of elevation is 30°. Find the tower height.",
+      "options": [
+        "171 m",
+        "342 m",
+        "171√3 m",
+        "171/2 m"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Heights and distances"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 48,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "In △ABC, side a = 510, sin A = 1/2 and sin B = √3/2. Find side b.",
+      "options": [
+        "510",
+        "510√3",
+        "255",
+        "255√3"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Sine rule"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 49,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "Two sides of a triangle are 86 and 90, and their included angle is 60°. Find the square of the third side.",
+      "options": [
+        "23236",
+        "704",
+        "7756",
+        "30976"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Cosine rule"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 50,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "Two sides of a triangle are 170 cm and 88 cm with included angle 30°. Find its area.",
+      "options": [
+        "14960 cm²",
+        "3910 cm²",
+        "258 cm²",
+        "3740 cm²"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Area of triangle"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 51,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Convert 3π/90 radians to degrees.",
+      "options": [
+        "6°",
+        "3°",
+        "270°",
+        "174°"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Radian measure"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 52,
+      "subject": "Mathematics",
+      "chapter": "Inverse Trigonometric Functions",
+      "type": "Single correct",
+      "question": "Evaluate sin⁻¹(sin(30π/90)), where sin⁻¹ takes its principal value.",
+      "options": [
+        "−30π/90",
+        "30π/90",
+        "π − 30π/90",
+        "π + 30π/90"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Principal value"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 53,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For every θ where defined, evaluate 87·tan θ·cot θ.",
+      "options": [
+        "86",
+        "88",
+        "87",
+        "7569"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Basic identities"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 54,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Which expression is identically equal to 84(1 − cos 2θ)?",
+      "options": [
+        "84 sin²θ",
+        "168 cos²θ",
+        "84(sin θ − cos θ)",
+        "168 sin²θ"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Transformation formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 55,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan θ = 84/85 and tan 2θ is defined, find tan 2θ.",
+      "options": [
+        "14280/169",
+        "168/85",
+        "7140/169",
+        "−14280/169"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Tangent double angle"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 56,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "How many solutions does tan(85x) = 1 have in 0 ≤ x < 2π?",
+      "options": [
+        "85",
+        "170",
+        "171",
+        "169"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Trigonometric equations"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 57,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "For angles A, B and C of a triangle, evaluate 88[cos²A + cos²B + cos²C + 2cos A cos B cos C].",
+      "options": [
+        "0",
+        "176",
+        "88",
+        "7744"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Triangle identity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 58,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Find the magnitude of the projection of a 186 N force on a line making 60° with it.",
+      "options": [
+        "186 N",
+        "186√3/2 N",
+        "46 N",
+        "93 N"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Projection"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 59,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "How many solutions does sin(86x) = 0 have in the closed interval [0, 2π]?",
+      "options": [
+        "173",
+        "172",
+        "87",
+        "171"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Equation in an interval"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 60,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the distance between (84, 0) and (92, 15).",
+      "options": [
+        "23",
+        "17",
+        "289",
+        "7"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Distance formula"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 61,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the midpoint of (−4, 2) and (0, 6).",
+      "options": [
+        "(2, 2)",
+        "(−4, 8)",
+        "(−2, 4)",
+        "(4, −2)"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Midpoint"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 62,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Find the slope of the line joining (−3, −2) and (2, 6).",
+      "options": [
+        "5/8",
+        "−8/5",
+        "9/5",
+        "8/5"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Slope"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 63,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Which equation represents the line of slope −7 through (85, −1)?",
+      "options": [
+        "y + 1 = −7(x − 85)",
+        "y + 1 = 7(x − 85)",
+        "y − 1 = −7(x − 85)",
+        "x − 85 = −7(y + 1)"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Equation of line"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 64,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "A line has slope 84/85. Find the slope of every line perpendicular to it.",
+      "options": [
+        "84/85",
+        "−85/84",
+        "−84/85",
+        "85/84"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Perpendicular lines"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 65,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Find the distance of the origin from the line 8x + 15y + 1445 = 0.",
+      "options": [
+        "1445",
+        "17",
+        "85",
+        "1445/23"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Point-line distance"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 66,
+      "subject": "Mathematics",
+      "chapter": "Circle",
+      "type": "Single correct",
+      "question": "Find the radius of (x − 7)² + (y + 8)² = 36.",
+      "options": [
+        "36",
+        "15",
+        "12",
+        "6"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Standard equation"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 67,
+      "subject": "Mathematics",
+      "chapter": "Circle",
+      "type": "Single correct",
+      "question": "Find the tangent to x² + y² = 176400 at (−252, 336).",
+      "options": [
+        "−252x + 336y = 176400",
+        "336x + −252y = 176400",
+        "−252x + 336y = 420",
+        "−252x − 336y = 176400"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Tangent to circle"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 68,
+      "subject": "Mathematics",
+      "chapter": "Parabola",
+      "type": "Single correct",
+      "question": "Find the focus of y² = 340x.",
+      "options": [
+        "(340, 0)",
+        "(85, 0)",
+        "(0, 85)",
+        "(−85, 0)"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Focus"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 69,
+      "subject": "Mathematics",
+      "chapter": "Ellipse",
+      "type": "Single correct",
+      "question": "Find the eccentricity of x²/176400 + y²/112896 = 1.",
+      "options": [
+        "336/420",
+        "252/336",
+        "252/420",
+        "420/252"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Eccentricity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 70,
+      "subject": "Mathematics",
+      "chapter": "Hyperbola",
+      "type": "Single correct",
+      "question": "Find the asymptotes of x²/7396 − y²/7056 = 1.",
+      "options": [
+        "y = ±(86/84)x",
+        "y = ±7224x",
+        "y = ±(7056/7396)x",
+        "y = ±(84/86)x"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Asymptotes"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 71,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "The pair of lines (y − 84x)(y − 85x) = 0 encloses an acute angle θ. Find tan θ.",
+      "options": [
+        "1/7141",
+        "−1/7141",
+        "169/7141",
+        "1/7139"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Pair of lines"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 72,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the area of the triangle with vertices (0,0), (86,0) and (0,87).",
+      "options": [
+        "7482 square units",
+        "3741 square units",
+        "173 square units",
+        "3741/2 square units"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Area by coordinates"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 73,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the centroid of the triangle with vertices (83,−8), (101,−8) and (83,1).",
+      "options": [
+        "(90, −5)",
+        "(89, −4)",
+        "(89, −5)",
+        "(−5, 89)"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Centroid"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 74,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "The line x/86 + y/88 = 1 cuts a triangle from the coordinate axes. Find its area.",
+      "options": [
+        "7568",
+        "174",
+        "1892",
+        "3784"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Intercept form"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 75,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the distance between (8, −5, 3) and (12, −1, 10).",
+      "options": [
+        "9",
+        "15",
+        "81",
+        "1"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Distance in space"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 76,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Two direction cosines are 1/3 and 2/3. If the third is positive, find 84 times it.",
+      "options": [
+        "−56",
+        "56",
+        "84",
+        "28"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Direction cosines"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 77,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find (3i − 3j − 2k)·(− 6i − 2j + 3k).",
+      "options": [
+        "−7",
+        "18",
+        "−18",
+        "−15"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Dot product"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 78,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find the angle between u = (84, 85, 1) and v = (85, -84, 0).",
+      "options": [
+        "0°",
+        "45°",
+        "180°",
+        "90°"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Orthogonal vectors"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 79,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find |(84i) × (85j)|.",
+      "options": [
+        "7140",
+        "169",
+        "1",
+        "50979600"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Cross product"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 80,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find the scalar triple product [84i, 3j, 7k].",
+      "options": [
+        "94",
+        "1764",
+        "259",
+        "0"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Scalar triple product"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 81,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the x-intercept of the plane 9x + 6y + 2z = 864.",
+      "options": [
+        "864",
+        "144",
+        "96",
+        "432"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Plane equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 82,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the radius of (x − 6)² + (y − 1)² + (z + 5)² = 64.",
+      "options": [
+        "64",
+        "16",
+        "12",
+        "8"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Sphere"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 83,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→85) (x² − 7225)/(x − 85).",
+      "options": [
+        "170",
+        "85",
+        "7225",
+        "171"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Algebraic limit"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 84,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→0) sin(86x)/x.",
+      "options": [
+        "1",
+        "86",
+        "1/86",
+        "0"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Trigonometric limit"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 85,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→0) [(1+x)^87 − 1]/x.",
+      "options": [
+        "86",
+        "88",
+        "87",
+        "7569"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Standard limit"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 86,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "For f(x) = 5x + k when x < 8, and f(x) = 100 when x ≥ 8, find k so that f is continuous at x=8.",
+      "options": [
+        "140",
+        "65",
+        "92",
+        "60"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Continuity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 87,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If f(x) = x³ − 4x² + 5x, find f′(−2).",
+      "options": [
+        "33",
+        "34",
+        "−14",
+        "−33"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Polynomial derivative"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 88,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find d[ln(103x)]/dx at x=4.",
+      "options": [
+        "103/4",
+        "1/4",
+        "4",
+        "1/412"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Logarithmic derivative"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 89,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If y = sin(88x), find y′ at x=0.",
+      "options": [
+        "1",
+        "−88",
+        "88",
+        "0"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Derivative of sine"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 90,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If y = e^(89x), find y′ at x=0.",
+      "options": [
+        "1",
+        "7921",
+        "0",
+        "89"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Exponential derivative"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 91,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "For x>0, let y = x^(84x). Find y′ at x=1.",
+      "options": [
+        "84",
+        "85",
+        "7056",
+        "1"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Logarithmic differentiation"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 92,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the slope of the tangent to y = x² − 11x at x=85.",
+      "options": [
+        "170",
+        "159",
+        "160",
+        "−159"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Tangent"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 93,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the slope of the normal to y = x² + 7x at x=86.",
+      "options": [
+        "1/179",
+        "179",
+        "−1/179",
+        "−179"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Normal"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 94,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the maximum value of −1(x − 8)² + 108.",
+      "options": [
+        "107",
+        "109",
+        "8",
+        "108"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Maxima and minima"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 95,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "The function f(x)=x²−170x is strictly increasing on:",
+      "options": [
+        "(85, ∞)",
+        "(−∞, 85)",
+        "(−∞, −85)",
+        "(−∞, ∞)"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Monotonicity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 96,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫84x^5 dx.",
+      "options": [
+        "84x^4/4 + C",
+        "84x^6/6 + C",
+        "420x^4 + C",
+        "84x^6 + C"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Power rule"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 97,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫(85/x) dx.",
+      "options": [
+        "ln|85x| + C",
+        "85/x² + C",
+        "85 ln|x| + C",
+        "x^85/85 + C"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Logarithmic integral"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 98,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫cos(86x) dx.",
+      "options": [
+        "86sin(86x) + C",
+        "−sin(86x)/86 + C",
+        "cos(86x)/86 + C",
+        "sin(86x)/86 + C"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Trigonometric integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 99,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫sec²(87x) dx.",
+      "options": [
+        "tan(87x)/87 + C",
+        "87tan(87x) + C",
+        "sec(87x)/87 + C",
+        "−cot(87x)/87 + C"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Standard integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 100,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫e^(88x) dx.",
+      "options": [
+        "88e^(88x) + C",
+        "e^(88x)/88 + C",
+        "e^(88x) + C",
+        "e^(x/88) + C"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Exponential integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 101,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^170 x dx.",
+      "options": [
+        "28900",
+        "170",
+        "14450",
+        "14620"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Definite integral"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 102,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^π sin(167x) dx.",
+      "options": [
+        "0",
+        "1/167",
+        "2π/167",
+        "2/167"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Definite trigonometric integral"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 103,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫_−85^85 (90x^9 − 85x) dx.",
+      "options": [
+        "0",
+        "170",
+        "90",
+        "−85"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Symmetry of integrals"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 104,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^86 87 dx.",
+      "options": [
+        "173",
+        "7482",
+        "7396",
+        "7569"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Integral of a constant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 105,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Find the area bounded by y=4x, the x-axis, x=0 and x=85.",
+      "options": [
+        "28900",
+        "340",
+        "14450",
+        "7225/2"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Area under a curve"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 106,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "If dy/dx=3y and y(0)=84, find y(1).",
+      "options": [
+        "84e^4",
+        "85e^3",
+        "87",
+        "84e^3"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Exponential growth equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 107,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "Find the general solution of dy/dx = 504x^5.",
+      "options": [
+        "y = 84x^6 + C",
+        "y = 504x^6 + C",
+        "y = 84x^5 + C",
+        "y = 2520x^4 + C"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Variable-separable equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 108,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "Find the order and degree of 84(d^4y/dx^4)^5 + d^3y/dx^3 = 0.",
+      "options": [
+        "5, 4",
+        "4, 5",
+        "4, 1",
+        "3, 5"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Order and degree"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 109,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the mean of 79, 86, 93, 100, 107.",
+      "options": [
+        "86",
+        "100",
+        "93",
+        "465"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Arithmetic mean"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 110,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the median of 87, 91, 95, 101, 108.",
+      "options": [
+        "91",
+        "101",
+        "94",
+        "95"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Median"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 111,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the mode of 85, 87, 88, 87, 90, 87, 88.",
+      "options": [
+        "87",
+        "88",
+        "85",
+        "90"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Mode"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 112,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the population variance of 74, 86, 98.",
+      "options": [
+        "144",
+        "96",
+        "48",
+        "288"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Variance"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 113,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "A data set has standard deviation 4. Every observation is transformed to 85x + 7. Find the new standard deviation.",
+      "options": [
+        "347",
+        "11",
+        "340",
+        "4"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Change of scale"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 114,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Two groups of 108 and 112 observations have means 60 and 92. Find their combined mean.",
+      "options": [
+        "76",
+        "1049/756",
+        "152",
+        "4196/55"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Combined mean"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 115,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A fair die is thrown once. If X is its outcome, find P(X + 84 is divisible by 3).",
+      "options": [
+        "1/3",
+        "1/6",
+        "1/2",
+        "2/3"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Single die"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 116,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "Two fair dice are thrown. Find P(their sum is 8 and the second die shows at most 2).",
+      "options": [
+        "1/18",
+        "1/36",
+        "1/12",
+        "0"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Two dice"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 117,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A fair coin is tossed 14 times. Find the probability of exactly 1 heads.",
+      "options": [
+        "1/16384",
+        "91/16384",
+        "7/8192",
+        "1/2"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Binomial counting"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 118,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "One card is drawn from a standard 52-card deck. Find P(its rank is one of {6} and its suit is one of {clubs, spades, hearts, diamonds}).",
+      "options": [
+        "1/52",
+        "5/52",
+        "3/26",
+        "1/13"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Cards"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 119,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A bag has 88 red and 94 blue balls. Two are drawn without replacement. Find the probability that both are red.",
+      "options": [
+        "3828/16471",
+        "1936/8281",
+        "4136/16471",
+        "88/91"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Without replacement"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 120,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "If X ~ Bin(89, 4/5), find E(X).",
+      "options": [
+        "4/5",
+        "356/5",
+        "89/5",
+        "356/25"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Binomial distribution"
+      ],
+      "difficulty": "Moderate"
+    }
+  ]
+}

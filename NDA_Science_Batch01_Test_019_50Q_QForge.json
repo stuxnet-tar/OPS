@@ -1,0 +1,1067 @@
+{
+  "version": 1,
+  "id": "nda-science-variety-b01-test-019-2026",
+  "title": "NDA Science Variety Mock — Batch 01 Test 019",
+  "subject": "Science — Physics, Chemistry and Biology",
+  "durationMinutes": 50,
+  "marking": {
+    "correct": 4,
+    "incorrect": -1.333333,
+    "unattended": 0
+  },
+  "settings": {
+    "lockAfterCheck": true
+  },
+  "questions": [
+    {
+      "id": "NDA-SCI-B01-T019-Q01",
+      "subject": "Physics",
+      "chapter": "Units and Dimensions",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-01-M5",
+      "question": "During the cross-concept mixed-science exercise, apply the relevant principle. Which equation is dimensionally consistent?",
+      "options": [
+        "force = mass ÷ acceleration",
+        "power = work × time",
+        "distance = speed × time",
+        "pressure = force × area"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q02",
+      "subject": "Physics",
+      "chapter": "Kinematics",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-02-M1",
+      "question": "During the integrated science review, apply the relevant principle. The slope of a velocity–time graph represents:",
+      "options": [
+        "displacement",
+        "momentum",
+        "power",
+        "acceleration"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q03",
+      "subject": "Physics",
+      "chapter": "Projectile Motion",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-03-M2",
+      "question": "During the laboratory-style experimental briefing, apply the relevant principle. For a fixed launch speed on level ground, projectile range is maximum at:",
+      "options": [
+        "45°",
+        "30°",
+        "60°",
+        "90°"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q04",
+      "subject": "Physics",
+      "chapter": "Newton's Laws and Friction",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-04-M3",
+      "question": "During the applied reasoning check, apply the relevant principle. Action and reaction forces:",
+      "options": [
+        "cancel because they act on the same body",
+        "act on different bodies and are equal and opposite",
+        "exist only when bodies move",
+        "have different magnitudes"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q05",
+      "subject": "Physics",
+      "chapter": "Momentum and Impulse",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-05-M4",
+      "question": "During the data-led mixed-science exercise, apply the relevant principle. A gun recoils when a bullet is fired primarily due to conservation of:",
+      "options": [
+        "temperature",
+        "electric charge",
+        "linear momentum",
+        "angular displacement"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q06",
+      "subject": "Physics",
+      "chapter": "Work, Energy and Power",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-06-M5",
+      "question": "During the comparative concept audit, apply the relevant principle. For an object falling freely without air resistance, the decrease in gravitational potential energy equals the:",
+      "options": [
+        "loss of mass",
+        "increase in electric charge",
+        "decrease in momentum to zero",
+        "increase in kinetic energy"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q07",
+      "subject": "Physics",
+      "chapter": "Circular Motion and Gravitation",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-07-M1",
+      "question": "A body moves in a circle at 9 m/s with radius 6 m. Centripetal acceleration is:",
+      "options": [
+        "13.5 m/s²",
+        "1.5 m/s²",
+        "54 m/s²",
+        "0.074 m/s²"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q08",
+      "subject": "Physics",
+      "chapter": "Properties of Matter",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-08-M2",
+      "question": "During the field-oriented reasoning check, apply the relevant principle. A normal force of 120 N acts over 6 m². Pressure is:",
+      "options": [
+        "720 Pa",
+        "20 Pa",
+        "0.05 Pa",
+        "126 Pa"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q09",
+      "subject": "Physics",
+      "chapter": "Heat and Thermal Physics",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-09-M3",
+      "question": "During the preliminary science review, apply the relevant principle. Metals generally conduct heat well because they contain:",
+      "options": [
+        "only fixed ions with no energy transfer",
+        "vacuum pores",
+        "mobile electrons",
+        "no particles"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q10",
+      "subject": "Physics",
+      "chapter": "Thermodynamics and Gases",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-10-M4",
+      "question": "During the case-based concept audit, apply the relevant principle. For an ideal gas in an isothermal process, the change in internal energy is:",
+      "options": [
+        "always positive",
+        "always negative",
+        "equal to pressure",
+        "zero"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q11",
+      "subject": "Physics",
+      "chapter": "Oscillations and Waves",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-11-M5",
+      "question": "During the cross-concept experimental briefing, apply the relevant principle. Two points one wavelength apart on a travelling sinusoidal wave are:",
+      "options": [
+        "in the same phase",
+        "180° out of phase",
+        "90° out of phase",
+        "unrelated in phase"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q12",
+      "subject": "Physics",
+      "chapter": "Sound",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-12-M1",
+      "question": "During the integrated reasoning check, apply the relevant principle. Sound generally travels fastest in:",
+      "options": [
+        "gases",
+        "solids",
+        "vacuum",
+        "all media at the same speed"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q13",
+      "subject": "Physics",
+      "chapter": "Optics",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-13-M2",
+      "question": "During the laboratory-style science review, apply the relevant principle. Refractive index of a medium equals:",
+      "options": [
+        "speed in medium divided by speed in vacuum",
+        "wavelength times frequency only in vacuum",
+        "speed of light in vacuum divided by speed in the medium",
+        "angle of incidence plus refraction"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q14",
+      "subject": "Physics",
+      "chapter": "Electricity",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-14-M3",
+      "question": "Two identical 5 Ω resistors in parallel have equivalent resistance:",
+      "options": [
+        "10 Ω",
+        "5 Ω",
+        "25 Ω",
+        "2.5 Ω"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q15",
+      "subject": "Physics",
+      "chapter": "Magnetism and Electromagnetic Induction",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-15-M4",
+      "question": "During the data-led experimental briefing, apply the relevant principle. An ideal transformer has N₁=100, N₂=90, V₁=220 V. Secondary voltage is:",
+      "options": [
+        "198 V",
+        "244.444 V",
+        "310 V",
+        "19800 V"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q16",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-16-M5",
+      "question": "During the comparative mixed-science exercise, apply the relevant principle. Nuclear fusion releases energy by combining:",
+      "options": [
+        "heavy nuclei only by splitting",
+        "light nuclei into heavier nuclei",
+        "electrons with photons",
+        "atoms without changing nuclei"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q17",
+      "subject": "Physics",
+      "chapter": "Electronics and Communication",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-17-M1",
+      "question": "During the analytical science review, apply the relevant principle. A p–n junction diode conducts strongly when it is:",
+      "options": [
+        "reverse biased below breakdown",
+        "unconnected",
+        "forward biased",
+        "cooled to any temperature regardless of bias"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q18",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept and Matter",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-18-M2",
+      "question": "During the field-oriented concept audit, apply the relevant principle. What mass is present in 4 mol of water, H₂O (molar mass 18 g/mol)?",
+      "options": [
+        "4.5 g",
+        "4 g",
+        "144 g",
+        "72 g"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q19",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-19-M3",
+      "question": "During the preliminary reasoning check, apply the relevant principle. An orbital can hold a maximum of:",
+      "options": [
+        "2 electrons with opposite spins",
+        "8 electrons",
+        "1 proton and 1 neutron",
+        "18 electrons"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q20",
+      "subject": "Chemistry",
+      "chapter": "Periodic Classification",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-20-M4",
+      "question": "During the case-based mixed-science exercise, apply the relevant principle. Elements in the same main group generally have similar:",
+      "options": [
+        "mass numbers",
+        "valence-electron configurations",
+        "numbers of occupied shells",
+        "neutron counts"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q21",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-21-M5",
+      "question": "During the cross-concept science review, apply the relevant principle. Solid sodium chloride does not conduct well, but molten sodium chloride does because molten salt has:",
+      "options": [
+        "free neutrons",
+        "no charges",
+        "mobile ions",
+        "only fixed molecules"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q22",
+      "subject": "Chemistry",
+      "chapter": "States of Matter and Gas Laws",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-22-M1",
+      "question": "During the integrated concept audit, apply the relevant principle. At constant temperature, 3 L of gas at 2 atm is compressed to 4 atm. Final volume is:",
+      "options": [
+        "6 L",
+        "3 L",
+        "1.333 L",
+        "1.5 L"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q23",
+      "subject": "Chemistry",
+      "chapter": "Solutions and Colloids",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-23-M2",
+      "question": "A solution has 4 mol solute in 2 L. Molarity is:",
+      "options": [
+        "2 mol/L",
+        "8 mol/L",
+        "0.5 mol/L",
+        "6 mol/L"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q24",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-24-M3",
+      "question": "During the applied mixed-science exercise, apply the relevant principle. Complete neutralisation of a strong acid by a strong base principally forms:",
+      "options": [
+        "only hydrogen gas",
+        "salt and water",
+        "a metal and oxygen",
+        "ammonia only"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q25",
+      "subject": "Chemistry",
+      "chapter": "Redox and Electrochemistry",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-25-M4",
+      "question": "During the data-led science review, apply the relevant principle. A galvanic cell converts:",
+      "options": [
+        "electrical energy only into heat with no reaction",
+        "nuclear energy into mass",
+        "chemical energy into electrical energy",
+        "light into sound"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q26",
+      "subject": "Chemistry",
+      "chapter": "Kinetics and Equilibrium",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-26-M5",
+      "question": "During the comparative experimental briefing, apply the relevant principle. Adding a reactant to a system at equilibrium generally shifts equilibrium to:",
+      "options": [
+        "produce more of the added reactant only",
+        "stop both reactions",
+        "remove the catalyst",
+        "consume some of the added reactant"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q27",
+      "subject": "Chemistry",
+      "chapter": "Metals and Metallurgy",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-27-M1",
+      "question": "During the analytical reasoning check, apply the relevant principle. A metal above hydrogen in the reactivity series generally reacts with dilute acid to release:",
+      "options": [
+        "hydrogen gas",
+        "chlorine gas",
+        "nitrogen gas",
+        "carbon dioxide only"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q28",
+      "subject": "Chemistry",
+      "chapter": "Non-metals and Common Compounds",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-28-M2",
+      "question": "During the field-oriented mixed-science exercise, apply the relevant principle. Concentrated sulfuric acid is widely used as a dehydrating agent because it has strong affinity for:",
+      "options": [
+        "neutrons",
+        "water",
+        "noble gases",
+        "metals only"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q29",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry Basics",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-29-M3",
+      "question": "During the preliminary concept audit, apply the relevant principle. Compounds with the same molecular formula but different structures are:",
+      "options": [
+        "isotopes",
+        "allotropes only",
+        "structural isomers",
+        "ions of one atom"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q30",
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-30-M4",
+      "question": "During the case-based experimental briefing, apply the relevant principle. An unsaturated hydrocarbon contains at least one:",
+      "options": [
+        "ionic bond",
+        "metal atom",
+        "carboxyl group necessarily",
+        "carbon–carbon multiple bond"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q31",
+      "subject": "Chemistry",
+      "chapter": "Functional Groups",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-31-M5",
+      "question": "During the cross-concept reasoning check, apply the relevant principle. Amines are organic derivatives conceptually related to:",
+      "options": [
+        "ammonia",
+        "water only",
+        "carbon dioxide",
+        "sodium chloride"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q32",
+      "subject": "Chemistry",
+      "chapter": "Polymers and Materials",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-32-M1",
+      "question": "During the integrated mixed-science exercise, apply the relevant principle. Polyethene forms by addition polymerisation of:",
+      "options": [
+        "ethanol",
+        "ethene",
+        "ethanoic acid",
+        "benzene only"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q33",
+      "subject": "Chemistry",
+      "chapter": "Environmental and Everyday Chemistry",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-33-M2",
+      "question": "During the laboratory-style concept audit, apply the relevant principle. Acid rain is associated mainly with atmospheric oxides of:",
+      "options": [
+        "sodium and potassium",
+        "helium and neon",
+        "sulfur and nitrogen",
+        "gold and silver"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q34",
+      "subject": "Biology",
+      "chapter": "Cell Biology",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-34-M3",
+      "question": "During the applied experimental briefing, apply the relevant principle. Which cell structure is most directly responsible for storage and control of genetic information?",
+      "options": [
+        "mitochondrion",
+        "ribosome",
+        "lysosome",
+        "nucleus"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q35",
+      "subject": "Biology",
+      "chapter": "Biomolecules and Enzymes",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-35-M4",
+      "question": "During the data-led reasoning check, apply the relevant principle. Which biomolecule is most closely associated with nucleotides?",
+      "options": [
+        "DNA",
+        "proteins",
+        "starch",
+        "lipids"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q36",
+      "subject": "Biology",
+      "chapter": "Cell Division and Genetics",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-36-M5",
+      "question": "During the comparative science review, apply the relevant principle. Genes are located on:",
+      "options": [
+        "cell walls only",
+        "chromosomes",
+        "blood plasma",
+        "stomach enzymes"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q37",
+      "subject": "Biology",
+      "chapter": "Classification",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-37-M1",
+      "question": "During the analytical concept audit, apply the relevant principle. Which major group is best described as prokaryotic cells without a membrane-bound nucleus?",
+      "options": [
+        "Fungi",
+        "Protists",
+        "Bacteria",
+        "Plants"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q38",
+      "subject": "Biology",
+      "chapter": "Plant Transport",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-38-M2",
+      "question": "During the field-oriented experimental briefing, apply the relevant principle. Which plant structure or process is most directly associated with transport of sugars from sources to sinks?",
+      "options": [
+        "xylem",
+        "stomata",
+        "root hairs",
+        "phloem"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q39",
+      "subject": "Biology",
+      "chapter": "Photosynthesis and Respiration",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-39-M3",
+      "question": "During the preliminary mixed-science exercise, apply the relevant principle. During daylight, stomata directly allow entry of:",
+      "options": [
+        "carbon dioxide",
+        "glucose crystals",
+        "soil minerals as solids",
+        "chlorophyll"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q40",
+      "subject": "Biology",
+      "chapter": "Plant Reproduction",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-40-M4",
+      "question": "During the case-based science review, apply the relevant principle. Which term matches this description: new plants from stems, roots or leaves?",
+      "options": [
+        "pollination",
+        "vegetative propagation",
+        "fertilisation",
+        "seed"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q41",
+      "subject": "Biology",
+      "chapter": "Human Digestion and Nutrition",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-41-M5",
+      "question": "During the cross-concept concept audit, apply the relevant principle. Which digestive component increase surface area for nutrient absorption?",
+      "options": [
+        "salivary amylase",
+        "pepsin",
+        "villi",
+        "bile"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q42",
+      "subject": "Biology",
+      "chapter": "Respiration and Circulation",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-42-M1",
+      "question": "During the integrated experimental briefing, apply the relevant principle. Which structure or component most directly provide a large thin surface for gas exchange?",
+      "options": [
+        "haemoglobin",
+        "left ventricle",
+        "arteries",
+        "alveoli"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q43",
+      "subject": "Biology",
+      "chapter": "Excretion and Homeostasis",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-43-M2",
+      "question": "During the laboratory-style mixed-science exercise, apply the relevant principle. Which organ, structure or hormone most directly capillary network where ultrafiltration begins?",
+      "options": [
+        "glomerulus",
+        "nephron",
+        "ADH",
+        "liver"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q44",
+      "subject": "Biology",
+      "chapter": "Nervous and Endocrine Systems",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-44-M3",
+      "question": "During the applied science review, apply the relevant principle. Which structure or hormone most directly coordinates balance and fine muscular movement?",
+      "options": [
+        "neuron",
+        "cerebellum",
+        "reflex arc",
+        "insulin"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q45",
+      "subject": "Biology",
+      "chapter": "Human Reproduction",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-45-M4",
+      "question": "During the data-led concept audit, apply the relevant principle. Which term is most closely associated with exchange interface between maternal and fetal blood supplies?",
+      "options": [
+        "sperm",
+        "ovum",
+        "placenta",
+        "oviduct"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q46",
+      "subject": "Biology",
+      "chapter": "Health, Disease and Immunity",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-46-M5",
+      "question": "During the comparative reasoning check, apply the relevant principle. Which answer correctly matches the clue: bind specific antigens?",
+      "options": [
+        "vaccination",
+        "antibiotics",
+        "female Anopheles mosquito",
+        "antibodies"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q47",
+      "subject": "Biology",
+      "chapter": "Microbiology and Biotechnology",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-47-M1",
+      "question": "During the analytical mixed-science exercise, apply the relevant principle. Which process or biological tool converts sugars into ethanol and carbon dioxide?",
+      "options": [
+        "yeast fermentation",
+        "Rhizobium",
+        "plasmid",
+        "PCR"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q48",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-48-M2",
+      "question": "During the field-oriented science review, apply the relevant principle. Which ecological term breaks down dead matter and recycles nutrients?",
+      "options": [
+        "producer",
+        "decomposer",
+        "food web",
+        "biomagnification"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q49",
+      "subject": "Biology",
+      "chapter": "Evolution",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-49-M3",
+      "question": "During the preliminary experimental briefing, apply the relevant principle. Wings of birds and insects are analogous as wings because they have:",
+      "options": [
+        "identical bone patterns",
+        "the same embryonic origin",
+        "similar functions but different evolutionary origins",
+        "no role in movement"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T019-Q50",
+      "subject": "Biology",
+      "chapter": "Conservation Biology",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-50-M4",
+      "question": "During the case-based reasoning check, apply the relevant principle. Which conservation term spreads outside its native range and harms local ecosystems?",
+      "options": [
+        "in situ conservation",
+        "ex situ conservation",
+        "endangered species",
+        "invasive alien species"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    }
+  ]
+}

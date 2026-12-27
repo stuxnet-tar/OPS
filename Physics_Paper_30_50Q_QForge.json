@@ -1,0 +1,1025 @@
+{
+  "version": 1,
+  "id": "nda-gat-Physics-paper-30",
+  "title": "NDA GAT Physics — Advanced Paper 30",
+  "subject": "Physics",
+  "durationMinutes": 45,
+  "marking": {
+    "correct": 4,
+    "incorrect": -1.333333,
+    "unattended": 0
+  },
+  "settings": {
+    "lockAfterCheck": true
+  },
+  "paperPattern": {
+    "totalQuestions": 50,
+    "maximumMarks": 200,
+    "durationMinutes": 45,
+    "negativeMarking": "One-third of the marks assigned to a question",
+    "format": "Four-option, single-correct objective questions"
+  },
+  "contentNote": "Original NDA-oriented practice questions. These are not claimed to be verbatim UPSC previous-year questions.",
+  "questions": [
+    {
+      "id": "PHYSICS-P30-Q001",
+      "subject": "Physics",
+      "chapter": "Electricity",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A resistor of 8 Ω is connected across 6 V. The current is:",
+      "options": [
+        "1.125 A",
+        "0.75 A",
+        "0.375 A",
+        "1.5 A"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q002",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A wave has frequency 330 Hz and wavelength 1.0 m. Its speed is:",
+      "options": [
+        "660 m/s",
+        "165 m/s",
+        "495 m/s",
+        "330 m/s"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q003",
+      "subject": "Physics",
+      "chapter": "Properties of Matter",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A sample has mass 164 g and volume 75 cm³. Its density is:",
+      "options": [
+        "2.1867 g/cm³",
+        "1.0933 g/cm³",
+        "4.3733 g/cm³",
+        "3.28 g/cm³"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q004",
+      "subject": "Physics",
+      "chapter": "Pressure",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A normal force of 134 N acts on an area of 4 m². Pressure is:",
+      "options": [
+        "50.25 Pa",
+        "33.5 Pa",
+        "67 Pa",
+        "16.75 Pa"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q005",
+      "subject": "Physics",
+      "chapter": "Heat",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "How much heat is needed to raise 17 kg of a substance of specific heat 400 J kg⁻¹ K⁻¹ through 19 K?",
+      "options": [
+        "129200 J",
+        "193800 J",
+        "64600 J",
+        "258400 J"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q006",
+      "subject": "Physics",
+      "chapter": "Momentum",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A 14 kg object moves at 22 m/s. What is its linear momentum?",
+      "options": [
+        "616 kg·m/s",
+        "308 kg·m/s",
+        "462 kg·m/s",
+        "154 kg·m/s"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q007",
+      "subject": "Physics",
+      "chapter": "Kinematics",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A body moves uniformly at 22 m/s for 14 s. What distance does it cover?",
+      "options": [
+        "308 m",
+        "616 m",
+        "462 m",
+        "154 m"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q008",
+      "subject": "Physics",
+      "chapter": "Laws of Motion",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What net force is required to accelerate a 17 kg body at 6 m/s²?",
+      "options": [
+        "153 N",
+        "204 N",
+        "51 N",
+        "102 N"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q009",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Find the kinetic energy of a 4 kg body moving at 2 m/s.",
+      "options": [
+        "12 J",
+        "16 J",
+        "8 J",
+        "4 J"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q010",
+      "subject": "Physics",
+      "chapter": "Electricity",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A resistor of 4 Ω is connected across 48 V. The current is:",
+      "options": [
+        "12 A",
+        "6 A",
+        "24 A",
+        "18 A"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q011",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A wave has frequency 362 Hz and wavelength 0.4 m. Its speed is:",
+      "options": [
+        "289.6 m/s",
+        "144.8 m/s",
+        "72.4 m/s",
+        "217.2 m/s"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q012",
+      "subject": "Physics",
+      "chapter": "Properties of Matter",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A sample has mass 446 g and volume 66 cm³. Its density is:",
+      "options": [
+        "13.5152 g/cm³",
+        "3.3788 g/cm³",
+        "6.7576 g/cm³",
+        "10.1364 g/cm³"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q013",
+      "subject": "Physics",
+      "chapter": "Pressure",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A normal force of 538 N acts on an area of 1 m². Pressure is:",
+      "options": [
+        "269 Pa",
+        "807 Pa",
+        "1076 Pa",
+        "538 Pa"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q014",
+      "subject": "Physics",
+      "chapter": "Heat",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "How much heat is needed to raise 13 kg of a substance of specific heat 100 J kg⁻¹ K⁻¹ through 15 K?",
+      "options": [
+        "39000 J",
+        "19500 J",
+        "29250 J",
+        "9750 J"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q015",
+      "subject": "Physics",
+      "chapter": "Momentum",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A 19 kg object moves at 8 m/s. What is its linear momentum?",
+      "options": [
+        "304 kg·m/s",
+        "76 kg·m/s",
+        "228 kg·m/s",
+        "152 kg·m/s"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q016",
+      "subject": "Physics",
+      "chapter": "Kinematics",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A particle has initial velocity 0 m/s and constant acceleration 2 m/s² for 12 s. Find its final velocity.",
+      "options": [
+        "36 m/s",
+        "48 m/s",
+        "12 m/s",
+        "24 m/s"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q017",
+      "subject": "Physics",
+      "chapter": "Laws of Motion",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What net force is required to accelerate a 12 kg body at 7 m/s²?",
+      "options": [
+        "126 N",
+        "42 N",
+        "168 N",
+        "84 N"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q018",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A constant force of 35 N moves an object 4 m in its direction. Work done is:",
+      "options": [
+        "210 J",
+        "280 J",
+        "140 J",
+        "70 J"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q019",
+      "subject": "Physics",
+      "chapter": "Electricity",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Two resistors of 8 Ω and 7 Ω are connected in series. Equivalent resistance is:",
+      "options": [
+        "7.5 Ω",
+        "30 Ω",
+        "22.5 Ω",
+        "15 Ω"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q020",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A wave has frequency 364 Hz and wavelength 0.8 m. Its speed is:",
+      "options": [
+        "582.4 m/s",
+        "291.2 m/s",
+        "145.6 m/s",
+        "436.8 m/s"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q021",
+      "subject": "Physics",
+      "chapter": "Properties of Matter",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A sample has mass 458 g and volume 49 cm³. Its density is:",
+      "options": [
+        "4.6735 g/cm³",
+        "14.0204 g/cm³",
+        "9.3469 g/cm³",
+        "18.6939 g/cm³"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q022",
+      "subject": "Physics",
+      "chapter": "Pressure",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A normal force of 652 N acts on an area of 0.5 m². Pressure is:",
+      "options": [
+        "2608 Pa",
+        "1304 Pa",
+        "1956 Pa",
+        "652 Pa"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q023",
+      "subject": "Physics",
+      "chapter": "Heat",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "How much heat is needed to raise 6 kg of a substance of specific heat 900 J kg⁻¹ K⁻¹ through 5 K?",
+      "options": [
+        "27000 J",
+        "40500 J",
+        "54000 J",
+        "13500 J"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q024",
+      "subject": "Physics",
+      "chapter": "Momentum",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A 2 kg object moves at 12 m/s. What is its linear momentum?",
+      "options": [
+        "24 kg·m/s",
+        "48 kg·m/s",
+        "36 kg·m/s",
+        "12 kg·m/s"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q025",
+      "subject": "Physics",
+      "chapter": "Kinematics",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A body moves uniformly at 31 m/s for 45 s. What distance does it cover?",
+      "options": [
+        "1395 m",
+        "2092.5 m",
+        "697.5 m",
+        "2790 m"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q026",
+      "subject": "Physics",
+      "chapter": "Laws of Motion",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What net force is required to accelerate a 2 kg body at 9 m/s²?",
+      "options": [
+        "27 N",
+        "18 N",
+        "36 N",
+        "9 N"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q027",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Find the kinetic energy of a 6 kg body moving at 15 m/s.",
+      "options": [
+        "1350 J",
+        "1012.5 J",
+        "675 J",
+        "337.5 J"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q028",
+      "subject": "Physics",
+      "chapter": "Electricity",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Two resistors of 9 Ω and 2 Ω are connected in series. Equivalent resistance is:",
+      "options": [
+        "5.5 Ω",
+        "11 Ω",
+        "16.5 Ω",
+        "22 Ω"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q029",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A wave has frequency 292 Hz and wavelength 0.2 m. Its speed is:",
+      "options": [
+        "58.4 m/s",
+        "116.8 m/s",
+        "29.2 m/s",
+        "87.6 m/s"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q030",
+      "subject": "Physics",
+      "chapter": "Properties of Matter",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A sample has mass 371 g and volume 39 cm³. Its density is:",
+      "options": [
+        "14.2692 g/cm³",
+        "9.5128 g/cm³",
+        "19.0256 g/cm³",
+        "4.7564 g/cm³"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q031",
+      "subject": "Physics",
+      "chapter": "Pressure",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A normal force of 931 N acts on an area of 10 m². Pressure is:",
+      "options": [
+        "186.2 Pa",
+        "93.1 Pa",
+        "139.65 Pa",
+        "46.55 Pa"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q032",
+      "subject": "Physics",
+      "chapter": "Heat",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "How much heat is needed to raise 4 kg of a substance of specific heat 500 J kg⁻¹ K⁻¹ through 18 K?",
+      "options": [
+        "54000 J",
+        "18000 J",
+        "72000 J",
+        "36000 J"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q033",
+      "subject": "Physics",
+      "chapter": "Momentum",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A 15 kg object moves at 18 m/s. What is its linear momentum?",
+      "options": [
+        "270 kg·m/s",
+        "135 kg·m/s",
+        "540 kg·m/s",
+        "405 kg·m/s"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q034",
+      "subject": "Physics",
+      "chapter": "Kinematics",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A body moves uniformly at 24 m/s for 47 s. What distance does it cover?",
+      "options": [
+        "1692 m",
+        "2256 m",
+        "1128 m",
+        "564 m"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q035",
+      "subject": "Physics",
+      "chapter": "Laws of Motion",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What net force is required to accelerate a 18 kg body at 3 m/s²?",
+      "options": [
+        "108 N",
+        "54 N",
+        "27 N",
+        "81 N"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q036",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A constant force of 61 N moves an object 6 m in its direction. Work done is:",
+      "options": [
+        "183 J",
+        "732 J",
+        "366 J",
+        "549 J"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q037",
+      "subject": "Physics",
+      "chapter": "Electricity",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Two resistors of 15 Ω and 11 Ω are connected in series. Equivalent resistance is:",
+      "options": [
+        "39 Ω",
+        "13 Ω",
+        "52 Ω",
+        "26 Ω"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q038",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A wave has frequency 208 Hz and wavelength 1.2 m. Its speed is:",
+      "options": [
+        "124.8 m/s",
+        "499.2 m/s",
+        "374.4 m/s",
+        "249.6 m/s"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q039",
+      "subject": "Physics",
+      "chapter": "Properties of Matter",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A sample has mass 193 g and volume 70 cm³. Its density is:",
+      "options": [
+        "5.5143 g/cm³",
+        "2.7571 g/cm³",
+        "4.1357 g/cm³",
+        "1.3786 g/cm³"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q040",
+      "subject": "Physics",
+      "chapter": "Pressure",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A normal force of 933 N acts on an area of 1 m². Pressure is:",
+      "options": [
+        "1866 Pa",
+        "466.5 Pa",
+        "933 Pa",
+        "1399.5 Pa"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q041",
+      "subject": "Physics",
+      "chapter": "Momentum",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A 6 kg object moves at 9 m/s. What is its linear momentum?",
+      "options": [
+        "27 kg·m/s",
+        "108 kg·m/s",
+        "81 kg·m/s",
+        "54 kg·m/s"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q042",
+      "subject": "Physics",
+      "chapter": "Kinematics",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A body moves uniformly at 31 m/s for 40 s. What distance does it cover?",
+      "options": [
+        "1240 m",
+        "2480 m",
+        "1860 m",
+        "620 m"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q043",
+      "subject": "Physics",
+      "chapter": "Laws of Motion",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What net force is required to accelerate a 8 kg body at 4 m/s²?",
+      "options": [
+        "32 N",
+        "64 N",
+        "16 N",
+        "48 N"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q044",
+      "subject": "Physics",
+      "chapter": "Work and Energy",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A constant force of 44 N moves an object 14 m in its direction. Work done is:",
+      "options": [
+        "1232 J",
+        "308 J",
+        "924 J",
+        "616 J"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q045",
+      "subject": "Physics",
+      "chapter": "Electricity",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Two resistors of 18 Ω and 20 Ω are connected in series. Equivalent resistance is:",
+      "options": [
+        "19 Ω",
+        "76 Ω",
+        "38 Ω",
+        "57 Ω"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q046",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A wave has frequency 293 Hz and wavelength 0.5 m. Its speed is:",
+      "options": [
+        "293 m/s",
+        "73.25 m/s",
+        "219.75 m/s",
+        "146.5 m/s"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q047",
+      "subject": "Physics",
+      "chapter": "Properties of Matter",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A sample has mass 412 g and volume 74 cm³. Its density is:",
+      "options": [
+        "11.1351 g/cm³",
+        "2.7838 g/cm³",
+        "5.5676 g/cm³",
+        "8.3514 g/cm³"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q048",
+      "subject": "Physics",
+      "chapter": "Pressure",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A normal force of 643 N acts on an area of 2 m². Pressure is:",
+      "options": [
+        "482.25 Pa",
+        "643 Pa",
+        "321.5 Pa",
+        "160.75 Pa"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q049",
+      "subject": "Physics",
+      "chapter": "Momentum",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A 19 kg object moves at 14 m/s. What is its linear momentum?",
+      "options": [
+        "133 kg·m/s",
+        "399 kg·m/s",
+        "266 kg·m/s",
+        "532 kg·m/s"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "PHYSICS-P30-Q050",
+      "subject": "Physics",
+      "chapter": "Kinematics",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A body moves uniformly at 24 m/s for 36 s. What distance does it cover?",
+      "options": [
+        "1728 m",
+        "432 m",
+        "864 m",
+        "1296 m"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    }
+  ]
+}

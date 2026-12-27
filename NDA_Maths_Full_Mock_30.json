@@ -1,0 +1,2187 @@
+{
+  "version": 1,
+  "id": "nda-maths-full-mock-30-batch-03",
+  "title": "NDA Mathematics Full Mock Test 30 — Batch 03",
+  "subject": "Mathematics",
+  "durationMinutes": 150,
+  "marking": {
+    "correct": 2.5,
+    "incorrect": -0.833333,
+    "unattended": 0
+  },
+  "settings": {
+    "lockAfterCheck": true
+  },
+  "paperPattern": {
+    "totalQuestions": 120,
+    "maximumMarks": 300,
+    "mathematics": {
+      "questions": 120,
+      "maximumMarks": 300,
+      "minutes": 150
+    }
+  },
+  "contentNote": "Original parameter-controlled NDA-style questions based solely on the uploaded PDF topic coverage; no coaching-module wording is reproduced verbatim and no web or external question source is used.",
+  "questions": [
+    {
+      "id": 1,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "Among a group of cadets, 45 study Algebra, 47 study Trigonometry and 33 study both. How many study at least one of the two?",
+      "options": [
+        "92",
+        "59",
+        "26",
+        "60"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Two-set cardinality"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 2,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "A set S contains 8 distinct elements. Find 31 times the number of proper subsets of S.",
+      "options": [
+        "7936",
+        "3968",
+        "7905",
+        "7874"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Power set"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 3,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "Let f(x) = 3x and g(x) = 4x + 5. Find (f∘g)(6).",
+      "options": [
+        "77",
+        "90",
+        "83",
+        "87"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Composition of functions"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 4,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "For the one-one function f(x) = 5x + 7, evaluate f⁻¹(167).",
+      "options": [
+        "32",
+        "167",
+        "33",
+        "31"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Inverse function"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 5,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "If |A| = 2 and |B| = 3, find 31 times the number of functions from A to B.",
+      "options": [
+        "248",
+        "279",
+        "1984",
+        "186"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Number of functions"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 6,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "The domain of the real-valued function h(x) = √(50 − x) is:",
+      "options": [
+        "x ≥ 50",
+        "x < 50",
+        "x ≤ 50",
+        "All real x"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Domain of a function"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 7,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "For finite sets A, B and C, |A|=21, |B|=19, |C|=22, |A∩B|=7, |B∩C|=6, |C∩A|=5 and |A∩B∩C|=3. Find |A∪B∪C|.",
+      "options": [
+        "44",
+        "50",
+        "41",
+        "47"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Three-set inclusion-exclusion"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 8,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Evaluate i^522.",
+      "options": [
+        "−1",
+        "1",
+        "i",
+        "−i"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Powers of i"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 9,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Find |z| for z = 640 + 672i.",
+      "options": [
+        "1312",
+        "928",
+        "32",
+        "960"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Modulus"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 10,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "If z = 32 + 11i, find z·z̄.",
+      "options": [
+        "64",
+        "903",
+        "1145",
+        "43"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Conjugate product"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 11,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "The roots of x² − 100x + 2581 = 0 are α and β. Find αβ.",
+      "options": [
+        "100",
+        "2419",
+        "2590",
+        "2581"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Quadratic with non-real roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 12,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Find the principal argument of z = −301 − 301i.",
+      "options": [
+        "−3π/4",
+        "π/4",
+        "3π/4",
+        "−π/4"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Principal argument"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 13,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "If α and β are roots of x² − 48x − 100 = 0, find α² + β².",
+      "options": [
+        "2304",
+        "2504",
+        "2605",
+        "52"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Relations between roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 14,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "For what value of k does x² − 70x + k = 0 have equal real roots?",
+      "options": [
+        "2450",
+        "70",
+        "1225",
+        "1260"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Equal roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 15,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "If log_2(x) = 4, find 31x.",
+      "options": [
+        "248",
+        "434",
+        "527",
+        "496"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Logarithmic equation"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 16,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "The solution of (x − 32)(x − 45) ≤ 0 is:",
+      "options": [
+        "[32, 45]",
+        "(−∞, 32) ∪ (45, ∞)",
+        "(45, ∞)",
+        "(−∞, 32)"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Quadratic inequality"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 17,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "Find the product of the real solutions of |x − 33| = 7.",
+      "options": [
+        "66",
+        "1040",
+        "49",
+        "1138"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Modulus equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 18,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "Find the minimum value of x² − 62x + 955.",
+      "options": [
+        "−5",
+        "955",
+        "−6",
+        "6"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Minimum of a quadratic"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 19,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Find the 17th term of the AP with first term 31 and common difference 4.",
+      "options": [
+        "99",
+        "64",
+        "91",
+        "95"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Nth term of AP"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 20,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Find the sum of the first 9 terms of the AP whose first term is 32 and common difference is 7.",
+      "options": [
+        "540",
+        "549",
+        "531",
+        "351"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Sum of AP"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 21,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "A GP has first term 31 and common ratio 3. Find its 6th term.",
+      "options": [
+        "22599",
+        "7533",
+        "243",
+        "7502"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Nth term of GP"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 22,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "What single arithmetic mean must be inserted between 33 and 55?",
+      "options": [
+        "11",
+        "45",
+        "44",
+        "88"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Arithmetic mean"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 23,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Evaluate ∑r² for r = 1 to 35.",
+      "options": [
+        "630",
+        "14945",
+        "22050",
+        "14910"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Standard summations"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 24,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Evaluate 31·(6P3).",
+      "options": [
+        "3720",
+        "620",
+        "186",
+        "1240"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Permutations"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 25,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Evaluate 31·(11C5).",
+      "options": [
+        "1718640",
+        "14322",
+        "7812",
+        "10230"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Combinations"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 26,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "In how many ways can 7 distinct books be arranged in a row and then assigned one of 31 shelf labels?",
+      "options": [
+        "1519",
+        "22320",
+        "156240",
+        "5040"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Linear arrangements"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 27,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "A committee of 6 is chosen from 12 cadets and given one of 31 badges. How many outcomes exclude one specified cadet?",
+      "options": [
+        "28644",
+        "10311840",
+        "14353",
+        "14322"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Committee selection"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 28,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Find 31 times the coefficient of x^3 in (3 + 4x)^7.",
+      "options": [
+        "5624640",
+        "69440",
+        "181440",
+        "7499520"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "General term"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 29,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Find 31 times the constant term in (x^2 + 1/x^1)^6.",
+      "options": [
+        "620",
+        "465",
+        "15",
+        "931"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Constant term"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 30,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "Evaluate det([[3, −7], [−4, 6]]).",
+      "options": [
+        "46",
+        "10",
+        "−10",
+        "9"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "2×2 determinant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 31,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If A = [[-2, -1], [-3, 0]] and B = [[-2, 6], [3, -4]], find the (1,2) entry of AB.",
+      "options": [
+        "1",
+        "−9",
+        "−4",
+        "−8"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Matrix multiplication"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 32,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "For A = diag(31, −3), find tr(A²).",
+      "options": [
+        "970",
+        "784",
+        "952",
+        "34"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Trace"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 33,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If A is a 3×3 matrix with det(A) = 32, find det(5A).",
+      "options": [
+        "160",
+        "4000",
+        "800",
+        "157"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Scaling a determinant"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 34,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If x + y = 31 and 6x − y = 193, find x.",
+      "options": [
+        "−1",
+        "31",
+        "32",
+        "33"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Linear equations"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 35,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "For a 3×3 matrix A with det(A) = 32, find det(adj A).",
+      "options": [
+        "32",
+        "32768",
+        "35",
+        "1024"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Adjoint"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 36,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "K is a real skew-symmetric matrix of order 33. What is tr(K)?",
+      "options": [
+        "0",
+        "33",
+        "1",
+        "Cannot be determined"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Skew-symmetric matrix"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 37,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "Let A = [[0, −1], [1, 0]]. Which matrix equals A^130?",
+      "options": [
+        "I",
+        "−I",
+        "A",
+        "−A"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Powers of a matrix"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 38,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "An upper-triangular 3×3 matrix has diagonal entries 31, −6 and 2. Find its determinant.",
+      "options": [
+        "27",
+        "372",
+        "−372",
+        "−184"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Triangular determinant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 39,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If det(A) = 32 for an invertible square matrix A, find det(A⁻¹).",
+      "options": [
+        "32",
+        "−32",
+        "−1/32",
+        "1/32"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Determinant of inverse"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 40,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For acute θ, tan θ = 5/12. Find 31 sin θ.",
+      "options": [
+        "155/13",
+        "372/13",
+        "155/12",
+        "403/5"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Trigonometric ratios"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 41,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan A = 31/32 and tan B = 1/33, with A+B in the domain of tangent, find tan(A+B).",
+      "options": [
+        "991/1087",
+        "211/205",
+        "32/65",
+        "−211/205"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Compound angles"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 42,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For acute θ with sin θ = 5/13 and cos θ = 12/13, find 31 sin 2θ.",
+      "options": [
+        "1860/169",
+        "3689/169",
+        "3720/169",
+        "310/13"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Double-angle formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 43,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan θ = 31/32, find cos 2θ.",
+      "options": [
+        "1985/63",
+        "1984/1985",
+        "−63/1985",
+        "63/1985"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Double-angle formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 44,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Find the fundamental period of cos(32x).",
+      "options": [
+        "2π/32",
+        "π/32",
+        "2π/33",
+        "2π"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Periodicity"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 45,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "The maximum value of 93 sin x + 124 cos x is:",
+      "options": [
+        "217",
+        "155",
+        "31",
+        "24025"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Maximum and minimum"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 46,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If sec θ + tan θ = 33, find sec θ − tan θ.",
+      "options": [
+        "33",
+        "−1/33",
+        "1/33",
+        "1/1089"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Secant-tangent identity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 47,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "From a point 65 m from the foot of a vertical tower, its angle of elevation is 45°. Find the tower height.",
+      "options": [
+        "130 m",
+        "65√3 m",
+        "65/2 m",
+        "65 m"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Heights and distances"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 48,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "In △ABC, side a = 192, sin A = √3/2 and sin B = 1/2. Find side b.",
+      "options": [
+        "64√3",
+        "192",
+        "192√3",
+        "192/2"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Sine rule"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 49,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "Two sides of a triangle are 33 and 37, and their included angle is 90°. Find the square of the third side.",
+      "options": [
+        "3679",
+        "2458",
+        "280",
+        "4900"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Cosine rule"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 50,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "Two sides of a triangle are 64 cm and 35 cm with included angle 90°. Find its area.",
+      "options": [
+        "2240 cm²",
+        "560 cm²",
+        "1120 cm²",
+        "1184 cm²"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Area of triangle"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 51,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Convert 1π/37 radians to degrees.",
+      "options": [
+        "90/37°",
+        "37°",
+        "6480/37°",
+        "180/37°"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Radian measure"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 52,
+      "subject": "Mathematics",
+      "chapter": "Inverse Trigonometric Functions",
+      "type": "Single correct",
+      "question": "Evaluate tan⁻¹(tan(12π/37)), where tan⁻¹ takes its principal value.",
+      "options": [
+        "12π/37",
+        "−12π/37",
+        "π − 12π/37",
+        "π + 12π/37"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Principal value"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 53,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For every θ where defined, evaluate 34·tan θ·cot θ.",
+      "options": [
+        "33",
+        "34",
+        "35",
+        "1156"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Basic identities"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 54,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Which expression is identically equal to 31(1 − cos 2θ)?",
+      "options": [
+        "31 sin²θ",
+        "62 cos²θ",
+        "62 sin²θ",
+        "31(sin θ − cos θ)"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Transformation formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 55,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan θ = 31/32 and tan 2θ is defined, find tan 2θ.",
+      "options": [
+        "31/16",
+        "992/63",
+        "−1984/63",
+        "1984/63"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Tangent double angle"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 56,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "How many solutions does tan(32x) = 1 have in 0 ≤ x < 2π?",
+      "options": [
+        "64",
+        "32",
+        "65",
+        "63"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Trigonometric equations"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 57,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "For angles A, B and C of a triangle, evaluate 35[cos²A + cos²B + cos²C + 2cos A cos B cos C].",
+      "options": [
+        "0",
+        "35",
+        "70",
+        "1225"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Triangle identity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 58,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Find the magnitude of the projection of a 80 N force on a line making 60° with it.",
+      "options": [
+        "80 N",
+        "80√3/2 N",
+        "40 N",
+        "20 N"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Projection"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 59,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "How many solutions does sin(33x) = 0 have in the closed interval [0, 2π]?",
+      "options": [
+        "66",
+        "34",
+        "65",
+        "67"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Equation in an interval"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 60,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the distance between (31, 6) and (34, 10).",
+      "options": [
+        "5",
+        "7",
+        "25",
+        "1"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Distance formula"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 61,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the midpoint of (−14, −15) and (−6, −5).",
+      "options": [
+        "(4, 5)",
+        "(−10, −10)",
+        "(−20, −20)",
+        "(−6, −10)"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Midpoint"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 62,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Find the slope of the line joining (6, 6) and (12, 11).",
+      "options": [
+        "6/5",
+        "−5/6",
+        "5/6",
+        "1"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Slope"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 63,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Which equation represents the line of slope −5 through (32, 1)?",
+      "options": [
+        "y − 1 = 5(x − 32)",
+        "y + 1 = −5(x − 32)",
+        "x − 32 = −5(y − 1)",
+        "y − 1 = −5(x − 32)"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Equation of line"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 64,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "A line has slope 31/32. Find the slope of every line perpendicular to it.",
+      "options": [
+        "−32/31",
+        "31/32",
+        "−31/32",
+        "32/31"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Perpendicular lines"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 65,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Find the distance of the origin from the line 3x + 4y + 160 = 0.",
+      "options": [
+        "160",
+        "32",
+        "5",
+        "160/7"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Point-line distance"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 66,
+      "subject": "Mathematics",
+      "chapter": "Circle",
+      "type": "Single correct",
+      "question": "Find the radius of (x − 5)² + (y − 7)² = 289.",
+      "options": [
+        "289",
+        "12",
+        "17",
+        "34"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Standard equation"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 67,
+      "subject": "Mathematics",
+      "chapter": "Circle",
+      "type": "Single correct",
+      "question": "Find the tangent to x² + y² = 600625 at (217, 744).",
+      "options": [
+        "744x + 217y = 600625",
+        "217x + 744y = 775",
+        "217x − 744y = 600625",
+        "217x + 744y = 600625"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Tangent to circle"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 68,
+      "subject": "Mathematics",
+      "chapter": "Parabola",
+      "type": "Single correct",
+      "question": "Find the focus of x² = 128y.",
+      "options": [
+        "(0, 32)",
+        "(32, 0)",
+        "(0, 128)",
+        "(0, −32)"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Focus"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 69,
+      "subject": "Mathematics",
+      "chapter": "Ellipse",
+      "type": "Single correct",
+      "question": "Find the eccentricity of x²/277729 + y²/216225 = 1.",
+      "options": [
+        "465/527",
+        "248/527",
+        "248/465",
+        "527/248"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Eccentricity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 70,
+      "subject": "Mathematics",
+      "chapter": "Hyperbola",
+      "type": "Single correct",
+      "question": "Find the asymptotes of x²/1089 − y²/961 = 1.",
+      "options": [
+        "y = ±(33/31)x",
+        "y = ±1023x",
+        "y = ±(31/33)x",
+        "y = ±(961/1089)x"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Asymptotes"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 71,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "The pair of lines (y − 31x)(y − 32x) = 0 encloses an acute angle θ. Find tan θ.",
+      "options": [
+        "−1/993",
+        "21/331",
+        "1/991",
+        "1/993"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Pair of lines"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 72,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the area of the triangle with vertices (0,0), (33,0) and (0,34).",
+      "options": [
+        "561 square units",
+        "1122 square units",
+        "67 square units",
+        "561/2 square units"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Area by coordinates"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 73,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the centroid of the triangle with vertices (30,8), (39,8) and (30,17).",
+      "options": [
+        "(34, 11)",
+        "(33, 11)",
+        "(33, 12)",
+        "(11, 33)"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Centroid"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 74,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "The line x/33 + y/35 = 1 cuts a triangle from the coordinate axes. Find its area.",
+      "options": [
+        "1155",
+        "68",
+        "1155/2",
+        "1155/4"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Intercept form"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 75,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the distance between (1, −10, −8) and (5, −6, −1).",
+      "options": [
+        "15",
+        "81",
+        "1",
+        "9"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Distance in space"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 76,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Two direction cosines are −1/3 and 2/3. If the third is positive, find 31 times it.",
+      "options": [
+        "62/3",
+        "−62/3",
+        "31",
+        "31/3"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Direction cosines"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 77,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find (− 4i + 4j + 5k)·(5j + 2k).",
+      "options": [
+        "12",
+        "30",
+        "−30",
+        "26"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Dot product"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 78,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find the angle between u = (31, 32, 3) and v = (32, -31, 0).",
+      "options": [
+        "0°",
+        "45°",
+        "90°",
+        "180°"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Orthogonal vectors"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 79,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find |(31i) × (32j)|.",
+      "options": [
+        "63",
+        "1",
+        "984064",
+        "992"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Cross product"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 80,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find the scalar triple product [31i, 7j, 2k].",
+      "options": [
+        "434",
+        "40",
+        "219",
+        "0"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Scalar triple product"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 81,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the x-intercept of the plane 5x + 7y + 4z = 210.",
+      "options": [
+        "210",
+        "42",
+        "30",
+        "105/2"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Plane equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 82,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the radius of (x − 5)² + (y − 7)² + (z − 2)² = 36.",
+      "options": [
+        "36",
+        "12",
+        "6",
+        "14"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Sphere"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 83,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→32) (x² − 1024)/(x − 32).",
+      "options": [
+        "32",
+        "1024",
+        "65",
+        "64"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Algebraic limit"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 84,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→0) sin(33x)/x.",
+      "options": [
+        "33",
+        "1",
+        "1/33",
+        "0"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Trigonometric limit"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 85,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→0) [(1+x)^34 − 1]/x.",
+      "options": [
+        "33",
+        "34",
+        "35",
+        "1156"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Standard limit"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 86,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "For f(x) = 7x + k when x < 5, and f(x) = 36 when x ≥ 5, find k so that f is continuous at x=5.",
+      "options": [
+        "71",
+        "8",
+        "1",
+        "31"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Continuity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 87,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If f(x) = 5x³ − 6x² − 7x, find f′(3).",
+      "options": [
+        "97",
+        "33",
+        "−92",
+        "92"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Polynomial derivative"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 88,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find d[ln(50x)]/dx at x=14.",
+      "options": [
+        "1/14",
+        "50/14",
+        "14",
+        "1/700"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Logarithmic derivative"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 89,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If y = sin(35x), find y′ at x=0.",
+      "options": [
+        "1",
+        "35",
+        "−35",
+        "0"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Derivative of sine"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 90,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If y = e^(36x), find y′ at x=0.",
+      "options": [
+        "1",
+        "1296",
+        "36",
+        "0"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Exponential derivative"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 91,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "For x>0, let y = x^(31x). Find y′ at x=1.",
+      "options": [
+        "32",
+        "961",
+        "1",
+        "31"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Logarithmic differentiation"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 92,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the slope of the tangent to y = x² − 10x at x=32.",
+      "options": [
+        "54",
+        "64",
+        "55",
+        "−54"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Tangent"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 93,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the slope of the normal to y = x² − 2x at x=33.",
+      "options": [
+        "1/64",
+        "−1/64",
+        "64",
+        "−64"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Normal"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 94,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the maximum value of −4(x + 9)² + 54.",
+      "options": [
+        "50",
+        "58",
+        "54",
+        "−9"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Maxima and minima"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 95,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "The function f(x)=x²−64x is strictly increasing on:",
+      "options": [
+        "(−∞, 32)",
+        "(−∞, −32)",
+        "(−∞, ∞)",
+        "(32, ∞)"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Monotonicity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 96,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫31x^8 dx.",
+      "options": [
+        "31x^9/9 + C",
+        "31x^7/7 + C",
+        "248x^7 + C",
+        "31x^9 + C"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Power rule"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 97,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫(32/x) dx.",
+      "options": [
+        "ln|32x| + C",
+        "32 ln|x| + C",
+        "32/x² + C",
+        "x^32/32 + C"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Logarithmic integral"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 98,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫cos(33x) dx.",
+      "options": [
+        "33sin(33x) + C",
+        "−sin(33x)/33 + C",
+        "sin(33x)/33 + C",
+        "cos(33x)/33 + C"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Trigonometric integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 99,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫sec²(34x) dx.",
+      "options": [
+        "34tan(34x) + C",
+        "sec(34x)/34 + C",
+        "−cot(34x)/34 + C",
+        "tan(34x)/34 + C"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Standard integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 100,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫e^(35x) dx.",
+      "options": [
+        "e^(35x)/35 + C",
+        "35e^(35x) + C",
+        "e^(35x) + C",
+        "e^(x/35) + C"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Exponential integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 101,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^64 x dx.",
+      "options": [
+        "4096",
+        "2048",
+        "64",
+        "2112"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Definite integral"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 102,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^π sin(61x) dx.",
+      "options": [
+        "0",
+        "1/61",
+        "2/61",
+        "2π/61"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Definite trigonometric integral"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 103,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫_−32^32 (37x^7 − 32x) dx.",
+      "options": [
+        "64",
+        "37",
+        "−32",
+        "0"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Symmetry of integrals"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 104,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^33 34 dx.",
+      "options": [
+        "1122",
+        "67",
+        "1089",
+        "1156"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Integral of a constant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 105,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Find the area bounded by y=1x, the x-axis, x=0 and x=32.",
+      "options": [
+        "1024",
+        "512",
+        "32",
+        "544"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Area under a curve"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 106,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "If dy/dx=1y and y(0)=31, find y(2).",
+      "options": [
+        "31e^3",
+        "32e^2",
+        "31e^2",
+        "33"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Exponential growth equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 107,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "Find the general solution of dy/dx = 124x^3.",
+      "options": [
+        "y = 124x^4 + C",
+        "y = 31x^3 + C",
+        "y = 372x^2 + C",
+        "y = 31x^4 + C"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Variable-separable equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 108,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "Find the order and degree of 31(d^2y/dx^2)^4 + d^1y/dx^1 = 0.",
+      "options": [
+        "2, 4",
+        "4, 2",
+        "2, 1",
+        "1, 4"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Order and degree"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 109,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the mean of 34, 37, 40, 43, 46.",
+      "options": [
+        "37",
+        "40",
+        "43",
+        "200"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Arithmetic mean"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 110,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the median of 35, 40, 42, 45, 50.",
+      "options": [
+        "40",
+        "45",
+        "42",
+        "41"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Median"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 111,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the mode of 32, 34, 35, 34, 37, 34, 35.",
+      "options": [
+        "35",
+        "32",
+        "37",
+        "34"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Mode"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 112,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the population variance of 12, 33, 54.",
+      "options": [
+        "294",
+        "441",
+        "147",
+        "882"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Variance"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 113,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "A data set has standard deviation 5. Every observation is transformed to 32x + 9. Find the new standard deviation.",
+      "options": [
+        "169",
+        "160",
+        "14",
+        "5"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Change of scale"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 114,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Two groups of 42 and 75 observations have means 42 and 95. Find their combined mean.",
+      "options": [
+        "137/2",
+        "2963/1050",
+        "2963/39",
+        "137"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Combined mean"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 115,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A fair die is thrown once. If X is its outcome, find P(X + 31 is divisible by 3).",
+      "options": [
+        "1/6",
+        "1/2",
+        "2/3",
+        "1/3"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Single die"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 116,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "Two fair dice are thrown. Find P(their sum is 10 and the first die shows at most 3).",
+      "options": [
+        "0",
+        "1/36",
+        "1/18",
+        "1/6"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Two dice"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 117,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A fair coin is tossed 8 times. Find the probability of exactly 5 heads.",
+      "options": [
+        "35/128",
+        "7/32",
+        "7/64",
+        "1/256"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Binomial counting"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 118,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "One card is drawn from a standard 52-card deck. Find P(its rank is one of {5, 6, 7} and its suit is one of {diamonds}).",
+      "options": [
+        "1/52",
+        "1/13",
+        "3/52",
+        "5/52"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Cards"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 119,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A bag has 35 red and 38 blue balls. Two are drawn without replacement. Find the probability that both are red.",
+      "options": [
+        "1225/5329",
+        "665/2628",
+        "70/73",
+        "595/2628"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Without replacement"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 120,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "If X ~ Bin(36, 3/5), find E(X).",
+      "options": [
+        "108/5",
+        "3/5",
+        "72/5",
+        "216/25"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Binomial distribution"
+      ],
+      "difficulty": "Moderate"
+    }
+  ]
+}

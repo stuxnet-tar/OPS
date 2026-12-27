@@ -1,0 +1,2187 @@
+{
+  "version": 1,
+  "id": "nda-maths-full-mock-49-batch-05",
+  "title": "NDA Mathematics Full Mock Test 49 — Batch 05",
+  "subject": "Mathematics",
+  "durationMinutes": 150,
+  "marking": {
+    "correct": 2.5,
+    "incorrect": -0.833333,
+    "unattended": 0
+  },
+  "settings": {
+    "lockAfterCheck": true
+  },
+  "paperPattern": {
+    "totalQuestions": 120,
+    "maximumMarks": 300,
+    "mathematics": {
+      "questions": 120,
+      "maximumMarks": 300,
+      "minutes": 150
+    }
+  },
+  "contentNote": "Original parameter-controlled NDA-style questions based solely on the uploaded PDF topic coverage; no coaching-module wording is reproduced verbatim and no web or external question source is used.",
+  "questions": [
+    {
+      "id": 1,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "Among a group of cadets, 72 study Algebra, 63 study Trigonometry and 52 study both. How many study at least one of the two?",
+      "options": [
+        "83",
+        "135",
+        "31",
+        "84"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Two-set cardinality"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 2,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "A set S contains 7 distinct elements. Find 50 times the number of proper subsets of S.",
+      "options": [
+        "6400",
+        "6350",
+        "3200",
+        "6300"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Power set"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 3,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "Let f(x) = 6x + 4 and g(x) = 5x. Find (f∘g)(−1).",
+      "options": [
+        "−10",
+        "−20",
+        "−26",
+        "−31"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Composition of functions"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 4,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "For the one-one function f(x) = 5x − 5, evaluate f⁻¹(250).",
+      "options": [
+        "250",
+        "52",
+        "50",
+        "51"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Inverse function"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 5,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "If |A| = 3 and |B| = 2, find 50 times the number of relations from A to B.",
+      "options": [
+        "3200",
+        "400",
+        "450",
+        "1600"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Number of relations"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 6,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "The domain of the real-valued function h(x) = √(69 − x) is:",
+      "options": [
+        "x ≥ 69",
+        "x ≤ 69",
+        "x < 69",
+        "All real x"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Domain of a function"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 7,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "For finite sets A, B and C, |A|=31, |B|=24, |C|=28, |A∩B|=8, |B∩C|=7, |C∩A|=9 and |A∩B∩C|=3. Find |A∪B∪C|.",
+      "options": [
+        "59",
+        "65",
+        "62",
+        "56"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Three-set inclusion-exclusion"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 8,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Evaluate i^597.",
+      "options": [
+        "1",
+        "−1",
+        "−i",
+        "i"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Powers of i"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 9,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Find |z| for z = 255 − 612i.",
+      "options": [
+        "663",
+        "867",
+        "357",
+        "714"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Modulus"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 10,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "If z = 51 + 10i, find z + z̄.",
+      "options": [
+        "51",
+        "102",
+        "20",
+        "2701"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Conjugate sum"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 11,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "The roots of x² − 138x + 4770 = 0 are α and β. Find αβ.",
+      "options": [
+        "138",
+        "4752",
+        "4770",
+        "4773"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Quadratic with non-real roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 12,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Find the principal argument of z = −491 + 491i.",
+      "options": [
+        "π/4",
+        "−3π/4",
+        "−π/4",
+        "3π/4"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Principal argument"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 13,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "If α and β are roots of x² − 76x + 483 = 0, find α² + β².",
+      "options": [
+        "4810",
+        "5776",
+        "5294",
+        "62"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Relations between roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 14,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "For what value of k does x² − 108x + k = 0 have equal real roots?",
+      "options": [
+        "5832",
+        "2916",
+        "108",
+        "2970"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Equal roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 15,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "If log_4(x) = 3, find 50x.",
+      "options": [
+        "600",
+        "4050",
+        "3200",
+        "3000"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Logarithmic equation"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 16,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "The solution of (x − 52)(x − 68) < 0 is:",
+      "options": [
+        "(−∞, 52) ∪ (68, ∞)",
+        "(68, ∞)",
+        "(−∞, 52)",
+        "(52, 68)"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Quadratic inequality"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 17,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "Find the sum of the real solutions of |x − 51| = 7.",
+      "options": [
+        "102",
+        "14",
+        "51",
+        "2552"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Modulus equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 18,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "Find the minimum value of 4x² − 400x + 9981.",
+      "options": [
+        "−15",
+        "−19",
+        "9981",
+        "19"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Minimum of a quadratic"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 19,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Find the 12th term of the AP with first term 50 and common difference 6.",
+      "options": [
+        "122",
+        "66",
+        "116",
+        "110"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Nth term of AP"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 20,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Find the sum of the first 17 terms of the AP whose first term is 51 and common difference is 5.",
+      "options": [
+        "1564",
+        "1530",
+        "952",
+        "1547"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Sum of AP"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 21,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "A GP has first term 50 and common ratio 2. Find its 5th term.",
+      "options": [
+        "800",
+        "1600",
+        "16",
+        "750"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Nth term of GP"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 22,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "What single arithmetic mean must be inserted between 52 and 58?",
+      "options": [
+        "3",
+        "55",
+        "56",
+        "110"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Arithmetic mean"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 23,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Evaluate ∑r² for r = 1 to 54.",
+      "options": [
+        "1485",
+        "54009",
+        "53955",
+        "80190"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Standard summations"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 24,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Evaluate 50·(7P4).",
+      "options": [
+        "1750",
+        "1200",
+        "10500",
+        "42000"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Permutations"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 25,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Evaluate 50·(14C2).",
+      "options": [
+        "4550",
+        "9100",
+        "3900",
+        "700"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Combinations"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 26,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "In how many ways can 8 distinct books be arranged in a row and then assigned one of 50 shelf labels?",
+      "options": [
+        "3200",
+        "2016000",
+        "252000",
+        "40320"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Linear arrangements"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 27,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "A committee of 3 is chosen from 16 cadets and given one of 50 badges. How many outcomes include one specified cadet?",
+      "options": [
+        "28000",
+        "22750",
+        "5250",
+        "10500"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Committee selection"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 28,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Find 50 times the coefficient of x^3 in (2 + 4x)^9.",
+      "options": [
+        "268800",
+        "344064",
+        "137625600",
+        "17203200"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "General term"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 29,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Find 50 times the constant term in (x^2 + 1/x^3)^20.",
+      "options": [
+        "6298500",
+        "3876000",
+        "125970",
+        "12597001"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Constant term"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 30,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "Evaluate det([[−6, 1], [−6, 1]]).",
+      "options": [
+        "−12",
+        "0",
+        "−5",
+        "1"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "2×2 determinant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 31,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If A = [[6, 4], [-2, 0]] and B = [[0, 2], [-4, 3]], find the (1,2) entry of AB.",
+      "options": [
+        "−16",
+        "28",
+        "24",
+        "21"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Matrix multiplication"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 32,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "For A = diag(50, 8), find tr(A²).",
+      "options": [
+        "3364",
+        "2436",
+        "58",
+        "2564"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Trace"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 33,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If A is a 2×2 matrix with det(A) = 51, find det(3A).",
+      "options": [
+        "459",
+        "153",
+        "60",
+        "51"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Scaling a determinant"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 34,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If x + y = 46 and 2x − y = 107, find x.",
+      "options": [
+        "−5",
+        "51",
+        "46",
+        "52"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Linear equations"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 35,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "For a 2×2 matrix A with det(A) = 51, find det(adj A).",
+      "options": [
+        "2601",
+        "53",
+        "51",
+        "52"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Adjoint"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 36,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "K is a real skew-symmetric matrix of order 52. What is tr(K)?",
+      "options": [
+        "52",
+        "1",
+        "Cannot be determined",
+        "0"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Skew-symmetric matrix"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 37,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "Let A = [[0, −1], [1, 0]]. Which matrix equals A^205?",
+      "options": [
+        "A",
+        "I",
+        "−I",
+        "−A"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Powers of a matrix"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 38,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "An upper-triangular 3×3 matrix has diagonal entries 50, −2 and −4. Find its determinant.",
+      "options": [
+        "44",
+        "400",
+        "−400",
+        "−104"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Triangular determinant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 39,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If det(A) = 51 for an invertible square matrix A, find det(A⁻¹).",
+      "options": [
+        "51",
+        "−51",
+        "1/51",
+        "−1/51"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Determinant of inverse"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 40,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For acute θ, tan θ = 8/15. Find 50 cos θ.",
+      "options": [
+        "400/17",
+        "80/3",
+        "170/3",
+        "750/17"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Trigonometric ratios"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 41,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan A = 50/51 and tan B = 1/52, with A+B in the domain of tangent, find tan(A+B).",
+      "options": [
+        "2651/2602",
+        "2549/2702",
+        "51/103",
+        "−2651/2602"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Compound angles"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 42,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For acute θ with sin θ = 7/25 and cos θ = 24/25, find 50 sin 2θ.",
+      "options": [
+        "336/25",
+        "672/25",
+        "1054/25",
+        "28"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Double-angle formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 43,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan θ = 50/51, find cos 2θ.",
+      "options": [
+        "5101/101",
+        "5100/5101",
+        "101/5101",
+        "−101/5101"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Double-angle formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 44,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Find the fundamental period of sin(51x).",
+      "options": [
+        "π/51",
+        "2π/52",
+        "2π",
+        "2π/51"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Periodicity"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 45,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "The maximum value of 150 sin x + 200 cos x is:",
+      "options": [
+        "250",
+        "350",
+        "50",
+        "62500"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Maximum and minimum"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 46,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If sec θ + tan θ = 52, find sec θ − tan θ.",
+      "options": [
+        "52",
+        "1/52",
+        "−1/52",
+        "1/2704"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Secant-tangent identity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 47,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "From a point 103√3 m from the foot of a vertical tower, its angle of elevation is 30°. Find the tower height.",
+      "options": [
+        "206 m",
+        "103√3 m",
+        "103 m",
+        "103/2 m"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Heights and distances"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 48,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "In △ABC, side a = 306, sin A = 1/2 and sin B = √3/2. Find side b.",
+      "options": [
+        "306",
+        "153",
+        "153√3",
+        "306√3"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Sine rule"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 49,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "Two sides of a triangle are 52 and 56, and their included angle is 60°. Find the square of the third side.",
+      "options": [
+        "2928",
+        "8752",
+        "432",
+        "11664"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Cosine rule"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 50,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "Two sides of a triangle are 102 cm and 54 cm with included angle 30°. Find its area.",
+      "options": [
+        "5508 cm²",
+        "1377 cm²",
+        "1479 cm²",
+        "156 cm²"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Area of triangle"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 51,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Convert 2π/56 radians to degrees.",
+      "options": [
+        "45/14°",
+        "112°",
+        "45/7°",
+        "1215/7°"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Radian measure"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 52,
+      "subject": "Mathematics",
+      "chapter": "Inverse Trigonometric Functions",
+      "type": "Single correct",
+      "question": "Evaluate sin⁻¹(sin(18π/56)), where sin⁻¹ takes its principal value.",
+      "options": [
+        "−18π/56",
+        "π − 18π/56",
+        "π + 18π/56",
+        "18π/56"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Principal value"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 53,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For every θ where defined, evaluate 53·tan θ·cot θ.",
+      "options": [
+        "53",
+        "52",
+        "54",
+        "2809"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Basic identities"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 54,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Which expression is identically equal to 50(1 − cos 2θ)?",
+      "options": [
+        "50 sin²θ",
+        "100 sin²θ",
+        "100 cos²θ",
+        "50(sin θ − cos θ)"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Transformation formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 55,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan θ = 50/51 and tan 2θ is defined, find tan 2θ.",
+      "options": [
+        "100/51",
+        "2550/101",
+        "5100/101",
+        "−5100/101"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Tangent double angle"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 56,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "How many solutions does tan(51x) = 1 have in 0 ≤ x < 2π?",
+      "options": [
+        "51",
+        "103",
+        "101",
+        "102"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Trigonometric equations"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 57,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "For angles A, B and C of a triangle, evaluate 54[cos²A + cos²B + cos²C + 2cos A cos B cos C].",
+      "options": [
+        "54",
+        "0",
+        "108",
+        "2916"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Triangle identity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 58,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Find the magnitude of the projection of a 118 N force on a line making 60° with it.",
+      "options": [
+        "118 N",
+        "59 N",
+        "118√3/2 N",
+        "29 N"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Projection"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 59,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "How many solutions does sin(52x) = 0 have in the closed interval [0, 2π]?",
+      "options": [
+        "104",
+        "53",
+        "105",
+        "103"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Equation in an interval"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 60,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the distance between (50, 3) and (57, 27).",
+      "options": [
+        "31",
+        "625",
+        "17",
+        "25"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Distance formula"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 61,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the midpoint of (−2, −4) and (4, 10).",
+      "options": [
+        "(1, 3)",
+        "(3, 7)",
+        "(2, 6)",
+        "(3, 1)"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Midpoint"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 62,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Find the slope of the line joining (−1, 1) and (7, 4).",
+      "options": [
+        "8/3",
+        "3/8",
+        "−3/8",
+        "1/2"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Slope"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 63,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Which equation represents the line of slope 2 through (51, −8)?",
+      "options": [
+        "y + 8 = −2(x − 51)",
+        "y − 8 = 2(x − 51)",
+        "y + 8 = 2(x − 51)",
+        "x − 51 = 2(y + 8)"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Equation of line"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 64,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "A line has slope 50/51. Find the slope of every line perpendicular to it.",
+      "options": [
+        "50/51",
+        "−50/51",
+        "51/50",
+        "−51/50"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Perpendicular lines"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 65,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Find the distance of the origin from the line 8x + 15y + 867 = 0.",
+      "options": [
+        "51",
+        "867",
+        "17",
+        "867/23"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Point-line distance"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 66,
+      "subject": "Mathematics",
+      "chapter": "Circle",
+      "type": "Single correct",
+      "question": "Find the radius of (x + 11)² + (y − 3)² = 25.",
+      "options": [
+        "25",
+        "5",
+        "14",
+        "10"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Standard equation"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 67,
+      "subject": "Mathematics",
+      "chapter": "Circle",
+      "type": "Single correct",
+      "question": "Find the tangent to x² + y² = 422500 at (−250, 600).",
+      "options": [
+        "600x + −250y = 422500",
+        "−250x + 600y = 650",
+        "−250x + 600y = 422500",
+        "−250x − 600y = 422500"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Tangent to circle"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 68,
+      "subject": "Mathematics",
+      "chapter": "Parabola",
+      "type": "Single correct",
+      "question": "Find the focus of y² = 204x.",
+      "options": [
+        "(204, 0)",
+        "(0, 51)",
+        "(−51, 0)",
+        "(51, 0)"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Focus"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 69,
+      "subject": "Mathematics",
+      "chapter": "Ellipse",
+      "type": "Single correct",
+      "question": "Find the eccentricity of x²/1562500 + y²/1440000 = 1.",
+      "options": [
+        "350/1250",
+        "1200/1250",
+        "350/1200",
+        "1250/350"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Eccentricity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 70,
+      "subject": "Mathematics",
+      "chapter": "Hyperbola",
+      "type": "Single correct",
+      "question": "Find the asymptotes of x²/2704 − y²/2500 = 1.",
+      "options": [
+        "y = ±(52/50)x",
+        "y = ±(50/52)x",
+        "y = ±2600x",
+        "y = ±(2500/2704)x"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Asymptotes"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 71,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "The pair of lines (y − 50x)(y − 51x) = 0 encloses an acute angle θ. Find tan θ.",
+      "options": [
+        "−1/2551",
+        "101/2551",
+        "1/2551",
+        "1/2549"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Pair of lines"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 72,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the area of the triangle with vertices (0,0), (52,0) and (0,53).",
+      "options": [
+        "2756 square units",
+        "105 square units",
+        "689 square units",
+        "1378 square units"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Area by coordinates"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 73,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the centroid of the triangle with vertices (49,−1), (55,−1) and (49,5).",
+      "options": [
+        "(51, 1)",
+        "(52, 1)",
+        "(51, 2)",
+        "(1, 51)"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Centroid"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 74,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "The line x/52 + y/54 = 1 cuts a triangle from the coordinate axes. Find its area.",
+      "options": [
+        "2808",
+        "1404",
+        "106",
+        "702"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Intercept form"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 75,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the distance between (0, −2, 3) and (4, 2, 10).",
+      "options": [
+        "15",
+        "81",
+        "9",
+        "1"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Distance in space"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 76,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Two direction cosines are 1/3 and −2/3. If the third is positive, find 50 times it.",
+      "options": [
+        "−100/3",
+        "50",
+        "50/3",
+        "100/3"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Direction cosines"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 77,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find (7i − 3j + 2k)·(− 6i + 2j − 3k).",
+      "options": [
+        "−54",
+        "−1",
+        "54",
+        "−47"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Dot product"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 78,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find the angle between u = (50, 51, 0) and v = (51, -50, 0).",
+      "options": [
+        "0°",
+        "90°",
+        "45°",
+        "180°"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Orthogonal vectors"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 79,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find |(50i) × (51j)|.",
+      "options": [
+        "101",
+        "1",
+        "2550",
+        "6502500"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Cross product"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 80,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find the scalar triple product [50i, 2j, 6k].",
+      "options": [
+        "58",
+        "106",
+        "0",
+        "600"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Scalar triple product"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 81,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the x-intercept of the plane 2x + 2y + 6z = 124.",
+      "options": [
+        "62",
+        "124",
+        "62/3",
+        "63"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Plane equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 82,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the radius of (x − 1)² + (y − 8)² + (z − 3)² = 9.",
+      "options": [
+        "9",
+        "3",
+        "6",
+        "12"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Sphere"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 83,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→51) (x² − 2601)/(x − 51).",
+      "options": [
+        "51",
+        "2601",
+        "102",
+        "103"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Algebraic limit"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 84,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→0) sin(52x)/x.",
+      "options": [
+        "1",
+        "1/52",
+        "0",
+        "52"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Trigonometric limit"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 85,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→0) [(1+x)^53 − 1]/x.",
+      "options": [
+        "53",
+        "52",
+        "54",
+        "2809"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Standard limit"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 86,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "For f(x) = 7x + k when x < 0, and f(x) = 62 when x ≥ 0, find k so that f is continuous at x=0.",
+      "options": [
+        "69",
+        "62",
+        "63",
+        "61"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Continuity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 87,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If f(x) = 4x³ + 3x² − 7x, find f′(3).",
+      "options": [
+        "123",
+        "42",
+        "119",
+        "−119"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Polynomial derivative"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 88,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find d[ln(69x)]/dx at x=11.",
+      "options": [
+        "69/11",
+        "11",
+        "1/759",
+        "1/11"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Logarithmic derivative"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 89,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If y = sin(54x), find y′ at x=0.",
+      "options": [
+        "54",
+        "1",
+        "−54",
+        "0"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Derivative of sine"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 90,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If y = e^(55x), find y′ at x=0.",
+      "options": [
+        "1",
+        "55",
+        "3025",
+        "0"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Exponential derivative"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 91,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "For x>0, let y = x^(50x). Find y′ at x=1.",
+      "options": [
+        "51",
+        "2500",
+        "50",
+        "1"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Logarithmic differentiation"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 92,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the slope of the tangent to y = x² + x at x=51.",
+      "options": [
+        "102",
+        "104",
+        "−103",
+        "103"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Tangent"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 93,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the slope of the normal to y = x² − 3x at x=52.",
+      "options": [
+        "−1/101",
+        "1/101",
+        "101",
+        "−101"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Normal"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 94,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the maximum value of −3(x + 12)² + 66.",
+      "options": [
+        "63",
+        "66",
+        "69",
+        "−12"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Maxima and minima"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 95,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "The function f(x)=x²−102x is strictly increasing on:",
+      "options": [
+        "(−∞, 51)",
+        "(−∞, −51)",
+        "(51, ∞)",
+        "(−∞, ∞)"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Monotonicity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 96,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫50x^3 dx.",
+      "options": [
+        "50x^2/2 + C",
+        "150x^2 + C",
+        "50x^4 + C",
+        "50x^4/4 + C"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Power rule"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 97,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫(51/x) dx.",
+      "options": [
+        "51 ln|x| + C",
+        "ln|51x| + C",
+        "51/x² + C",
+        "x^51/51 + C"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Logarithmic integral"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 98,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫cos(52x) dx.",
+      "options": [
+        "52sin(52x) + C",
+        "sin(52x)/52 + C",
+        "−sin(52x)/52 + C",
+        "cos(52x)/52 + C"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Trigonometric integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 99,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫sec²(53x) dx.",
+      "options": [
+        "53tan(53x) + C",
+        "sec(53x)/53 + C",
+        "tan(53x)/53 + C",
+        "−cot(53x)/53 + C"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Standard integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 100,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫e^(54x) dx.",
+      "options": [
+        "54e^(54x) + C",
+        "e^(54x) + C",
+        "e^(x/54) + C",
+        "e^(54x)/54 + C"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Exponential integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 101,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^102 x dx.",
+      "options": [
+        "5202",
+        "10404",
+        "102",
+        "5304"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Definite integral"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 102,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^π sin(99x) dx.",
+      "options": [
+        "0",
+        "2/99",
+        "1/99",
+        "2π/99"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Definite trigonometric integral"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 103,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫_−51^51 (56x^5 − 51x) dx.",
+      "options": [
+        "102",
+        "56",
+        "0",
+        "−51"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Symmetry of integrals"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 104,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^52 53 dx.",
+      "options": [
+        "105",
+        "2704",
+        "2809",
+        "2756"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Integral of a constant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 105,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Find the area bounded by y=5x, the x-axis, x=0 and x=51.",
+      "options": [
+        "13005/2",
+        "13005",
+        "255",
+        "2601/2"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Area under a curve"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 106,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "If dy/dx=3y and y(0)=50, find y(3).",
+      "options": [
+        "50e^10",
+        "50e^9",
+        "51e^9",
+        "59"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Exponential growth equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 107,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "Find the general solution of dy/dx = 150x^2.",
+      "options": [
+        "y = 150x^3 + C",
+        "y = 50x^2 + C",
+        "y = 50x^3 + C",
+        "y = 300x^1 + C"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Variable-separable equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 108,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "Find the order and degree of 50(d^3y/dx^3)^3 + d^2y/dx^2 = 0.",
+      "options": [
+        "3, 1",
+        "2, 3",
+        "4, 3",
+        "3, 3"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Order and degree"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 109,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the mean of 57, 58, 59, 60, 61.",
+      "options": [
+        "59",
+        "58",
+        "60",
+        "295"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Arithmetic mean"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 110,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the median of 55, 58, 61, 68, 70.",
+      "options": [
+        "58",
+        "61",
+        "68",
+        "60"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Median"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 111,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the mode of 51, 53, 54, 53, 56, 53, 54.",
+      "options": [
+        "54",
+        "51",
+        "53",
+        "56"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Mode"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 112,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the population variance of 46, 52, 58.",
+      "options": [
+        "36",
+        "12",
+        "72",
+        "24"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Variance"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 113,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "A data set has standard deviation 6. Every observation is transformed to 51x + 6. Find the new standard deviation.",
+      "options": [
+        "306",
+        "312",
+        "12",
+        "6"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Change of scale"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 114,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Two groups of 68 and 75 observations have means 57 and 69. Find their combined mean.",
+      "options": [
+        "63",
+        "9051/143",
+        "3017/1700",
+        "126"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Combined mean"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 115,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A fair die is thrown once. If X is its outcome, find P(X + 50 is divisible by 3).",
+      "options": [
+        "1/6",
+        "1/2",
+        "1/3",
+        "2/3"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Single die"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 116,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "Two fair dice are thrown. Find P(their sum is 7 and the first die shows at most 5).",
+      "options": [
+        "1/6",
+        "7/36",
+        "1/9",
+        "5/36"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Two dice"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 117,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A fair coin is tossed 10 times. Find the probability of exactly 9 heads.",
+      "options": [
+        "5/512",
+        "45/1024",
+        "1/1024",
+        "1/2"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Binomial counting"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 118,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "One card is drawn from a standard 52-card deck. Find P(its rank is one of {J, Q, K, A} and its suit is one of {spades, hearts, diamonds, clubs}).",
+      "options": [
+        "1/13",
+        "4/13",
+        "17/52",
+        "9/26"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Cards"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 119,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A bag has 54 red and 61 blue balls. Two are drawn without replacement. Find the probability that both are red.",
+      "options": [
+        "2916/13225",
+        "549/2185",
+        "477/2185",
+        "108/115"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Without replacement"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 120,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "If X ~ Bin(55, 2/5), find E(X).",
+      "options": [
+        "2/5",
+        "33",
+        "66/5",
+        "22"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Binomial distribution"
+      ],
+      "difficulty": "Moderate"
+    }
+  ]
+}

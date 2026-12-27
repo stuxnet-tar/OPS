@@ -1,0 +1,2187 @@
+{
+  "version": 1,
+  "id": "nda-maths-full-mock-100-batch-10",
+  "title": "NDA Mathematics Full Mock Test 100 — Batch 10",
+  "subject": "Mathematics",
+  "durationMinutes": 150,
+  "marking": {
+    "correct": 2.5,
+    "incorrect": -0.833333,
+    "unattended": 0
+  },
+  "settings": {
+    "lockAfterCheck": true
+  },
+  "paperPattern": {
+    "totalQuestions": 120,
+    "maximumMarks": 300,
+    "mathematics": {
+      "questions": 120,
+      "maximumMarks": 300,
+      "minutes": 150
+    }
+  },
+  "contentNote": "Original parameter-controlled NDA-style questions based solely on the uploaded PDF topic coverage; no coaching-module wording is reproduced verbatim and no web or external question source is used.",
+  "questions": [
+    {
+      "id": 1,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "Among a group of cadets, 121 study Algebra, 112 study Trigonometry and 103 study both. How many study at least one of the two?",
+      "options": [
+        "233",
+        "27",
+        "131",
+        "130"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Two-set cardinality"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 2,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "A set S contains 9 distinct elements. Find 101 times the number of proper subsets of S.",
+      "options": [
+        "51611",
+        "51712",
+        "25856",
+        "51510"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Power set"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 3,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "Let f(x) = 4x + 5 and g(x) = 4x − 5. Find (f∘g)(0).",
+      "options": [
+        "15",
+        "−15",
+        "−11",
+        "−19"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Composition of functions"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 4,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "For the one-one function f(x) = 7x − 6, evaluate f⁻¹(708).",
+      "options": [
+        "708",
+        "103",
+        "102",
+        "101"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Inverse function"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 5,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "If |A| = 4 and |B| = 2, find 101 times the number of functions from A to B.",
+      "options": [
+        "25856",
+        "808",
+        "1717",
+        "1616"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Number of functions"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 6,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "The domain of the real-valued function h(x) = √(120 − x) is:",
+      "options": [
+        "x ≤ 120",
+        "x ≥ 120",
+        "x < 120",
+        "All real x"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Domain of a function"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 7,
+      "subject": "Mathematics",
+      "chapter": "Sets, Relations and Functions",
+      "type": "Single correct",
+      "question": "For finite sets A, B and C, |A|=22, |B|=30, |C|=27, |A∩B|=7, |B∩C|=11, |C∩A|=8 and |A∩B∩C|=5. Find |A∪B∪C|.",
+      "options": [
+        "53",
+        "58",
+        "63",
+        "48"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Three-set inclusion-exclusion"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 8,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Evaluate i^800.",
+      "options": [
+        "i",
+        "−1",
+        "1",
+        "−i"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Powers of i"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 9,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Find |z| for z = 714 + 2448i.",
+      "options": [
+        "3162",
+        "1734",
+        "2652",
+        "2550"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Modulus"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 10,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "If z = 102 + 4i, find z·z̄.",
+      "options": [
+        "10420",
+        "204",
+        "10388",
+        "106"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Conjugate product"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 11,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "The roots of x² − 240x + 14404 = 0 are α and β. Find αβ.",
+      "options": [
+        "240",
+        "14404",
+        "14396",
+        "14406"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Quadratic with non-real roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 12,
+      "subject": "Mathematics",
+      "chapter": "Complex Numbers",
+      "type": "Single correct",
+      "question": "Find the principal argument of z = 1001 + 1001i.",
+      "options": [
+        "3π/4",
+        "−3π/4",
+        "π/4",
+        "−π/4"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Principal argument"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 13,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "If α and β are roots of x² − 127x + 840 = 0, find α² + β².",
+      "options": [
+        "16129",
+        "15290",
+        "113",
+        "14449"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Relations between roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 14,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "For what value of k does x² − 210x + k = 0 have equal real roots?",
+      "options": [
+        "11025",
+        "22050",
+        "210",
+        "11130"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Equal roots"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 15,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "If log_6(x) = 3, find 101x.",
+      "options": [
+        "1818",
+        "21816",
+        "73629",
+        "21210"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Logarithmic equation"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 16,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "The solution of (x − 103)(x − 115) ≤ 0 is:",
+      "options": [
+        "(−∞, 103) ∪ (115, ∞)",
+        "(115, ∞)",
+        "[103, 115]",
+        "(−∞, 103)"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Quadratic inequality"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 17,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "Find the product of the real solutions of |x − 102| = 13.",
+      "options": [
+        "204",
+        "169",
+        "10573",
+        "10235"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Modulus equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 18,
+      "subject": "Mathematics",
+      "chapter": "Quadratic Equations and Inequalities",
+      "type": "Single correct",
+      "question": "Find the minimum value of 2x² − 404x + 20389.",
+      "options": [
+        "−13",
+        "−11",
+        "20389",
+        "13"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Minimum of a quadratic"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 19,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Find the 12th term of the AP with first term 101 and common difference 7.",
+      "options": [
+        "185",
+        "178",
+        "77",
+        "171"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Nth term of AP"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 20,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Find the sum of the first 20 terms of the AP whose first term is 102 and common difference is 3.",
+      "options": [
+        "2630",
+        "2590",
+        "2610",
+        "2100"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Sum of AP"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 21,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "A GP has first term 101 and common ratio 3. Find its 7th term.",
+      "options": [
+        "220887",
+        "729",
+        "73528",
+        "73629"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Nth term of GP"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 22,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "What single arithmetic mean must be inserted between 103 and 123?",
+      "options": [
+        "113",
+        "10",
+        "114",
+        "226"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Arithmetic mean"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 23,
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "type": "Single correct",
+      "question": "Evaluate ∑r² for r = 1 to 105.",
+      "options": [
+        "5565",
+        "391405",
+        "391510",
+        "584325"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Standard summations"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 24,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Evaluate 101·(8P4).",
+      "options": [
+        "7070",
+        "2424",
+        "169680",
+        "42420"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Permutations"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 25,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Evaluate 101·(15C3).",
+      "options": [
+        "275730",
+        "36764",
+        "10605",
+        "45955"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Combinations"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 26,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "In how many ways can 8 distinct books be arranged in a row and then assigned one of 101 shelf labels?",
+      "options": [
+        "4072320",
+        "6464",
+        "509040",
+        "40320"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Linear arrangements"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 27,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "A committee of 6 is chosen from 15 cadets and given one of 101 badges. How many outcomes exclude one specified cadet?",
+      "options": [
+        "505505",
+        "303303",
+        "202202",
+        "218378160"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Committee selection"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 28,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Find 101 times the coefficient of x^4 in (1 + 4x)^8.",
+      "options": [
+        "17920",
+        "1810021",
+        "1809920",
+        "1809819"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "General term"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 29,
+      "subject": "Mathematics",
+      "chapter": "Permutation, Combination and Binomial Theorem",
+      "type": "Single correct",
+      "question": "Find 101 times the constant term in (x^1 + 1/x^2)^9.",
+      "options": [
+        "3636",
+        "84",
+        "16969",
+        "8484"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Constant term"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 30,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "Evaluate det([[−2, 3], [7, −7]]).",
+      "options": [
+        "−7",
+        "35",
+        "7",
+        "−9"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "2×2 determinant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 31,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If A = [[6, -1], [-2, 5]] and B = [[-2, -2], [-1, 6]], find the (1,2) entry of AB.",
+      "options": [
+        "−11",
+        "−18",
+        "−19",
+        "−24"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Matrix multiplication"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 32,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "For A = diag(101, −4), find tr(A²).",
+      "options": [
+        "9409",
+        "10185",
+        "10217",
+        "105"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Trace"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 33,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If A is a 2×2 matrix with det(A) = 102, find det(5A).",
+      "options": [
+        "510",
+        "127",
+        "102",
+        "2550"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Scaling a determinant"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 34,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If x + y = 101 and 5x − y = 511, find x.",
+      "options": [
+        "102",
+        "−1",
+        "101",
+        "103"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Linear equations"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 35,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "For a 3×3 matrix A with det(A) = 102, find det(adj A).",
+      "options": [
+        "102",
+        "10404",
+        "1061208",
+        "105"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Adjoint"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 36,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "K is a real skew-symmetric matrix of order 103. What is tr(K)?",
+      "options": [
+        "103",
+        "1",
+        "0",
+        "Cannot be determined"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Skew-symmetric matrix"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 37,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "Let A = [[0, −1], [1, 0]]. Which matrix equals A^408?",
+      "options": [
+        "A",
+        "−I",
+        "−A",
+        "I"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Powers of a matrix"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 38,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "An upper-triangular 3×3 matrix has diagonal entries 101, 1 and 9. Find its determinant.",
+      "options": [
+        "909",
+        "111",
+        "−909",
+        "110"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Triangular determinant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 39,
+      "subject": "Mathematics",
+      "chapter": "Matrices and Determinants",
+      "type": "Single correct",
+      "question": "If det(A) = 102 for an invertible square matrix A, find det(A⁻¹).",
+      "options": [
+        "102",
+        "1/102",
+        "−102",
+        "−1/102"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Determinant of inverse"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 40,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For acute θ, tan θ = 7/24. Find 101 cos θ.",
+      "options": [
+        "707/25",
+        "707/24",
+        "2424/25",
+        "2525/24"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Trigonometric ratios"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 41,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan A = 101/102 and tan B = 1/103, with A+B in the domain of tangent, find tan(A+B).",
+      "options": [
+        "10301/10607",
+        "102/205",
+        "−2101/2081",
+        "2101/2081"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Compound angles"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 42,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For acute θ with sin θ = 20/29 and cos θ = 21/29, find 101 sin 2θ.",
+      "options": [
+        "84840/841",
+        "42420/841",
+        "4141/841",
+        "4040/29"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Double-angle formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 43,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan θ = 101/102, find cos 2θ.",
+      "options": [
+        "20605/203",
+        "203/20605",
+        "20604/20605",
+        "−203/20605"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Double-angle formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 44,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Find the fundamental period of cos(102x).",
+      "options": [
+        "π/102",
+        "2π/103",
+        "2π/102",
+        "2π"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Periodicity"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 45,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "The maximum value of 707 sin x + 2424 cos x is:",
+      "options": [
+        "3131",
+        "1717",
+        "6375625",
+        "2525"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Maximum and minimum"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 46,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If sec θ + tan θ = 103, find sec θ − tan θ.",
+      "options": [
+        "1/103",
+        "103",
+        "−1/103",
+        "1/10609"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Secant-tangent identity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 47,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "From a point 205 m from the foot of a vertical tower, its angle of elevation is 45°. Find the tower height.",
+      "options": [
+        "410 m",
+        "205 m",
+        "205√3 m",
+        "205/2 m"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Heights and distances"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 48,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "In △ABC, side a = 612, sin A = √3/2 and sin B = 1/2. Find side b.",
+      "options": [
+        "612",
+        "612√3",
+        "204√3",
+        "612/2"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Sine rule"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 49,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "Two sides of a triangle are 103 and 107, and their included angle is 90°. Find the square of the third side.",
+      "options": [
+        "33079",
+        "840",
+        "44100",
+        "22058"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Cosine rule"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 50,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "Two sides of a triangle are 204 cm and 105 cm with included angle 90°. Find its area.",
+      "options": [
+        "10710 cm²",
+        "21420 cm²",
+        "5355 cm²",
+        "10914 cm²"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Area of triangle"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 51,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Convert 2π/107 radians to degrees.",
+      "options": [
+        "180/107°",
+        "360/107°",
+        "214°",
+        "18900/107°"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Radian measure"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 52,
+      "subject": "Mathematics",
+      "chapter": "Inverse Trigonometric Functions",
+      "type": "Single correct",
+      "question": "Evaluate tan⁻¹(tan(35π/107)), where tan⁻¹ takes its principal value.",
+      "options": [
+        "−35π/107",
+        "π − 35π/107",
+        "35π/107",
+        "π + 35π/107"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Principal value"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 53,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "For every θ where defined, evaluate 104·tan θ·cot θ.",
+      "options": [
+        "103",
+        "105",
+        "10816",
+        "104"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Basic identities"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 54,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Which expression is identically equal to 101(1 − cos 2θ)?",
+      "options": [
+        "202 sin²θ",
+        "101 sin²θ",
+        "202 cos²θ",
+        "101(sin θ − cos θ)"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Transformation formula"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 55,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "If tan θ = 101/102 and tan 2θ is defined, find tan 2θ.",
+      "options": [
+        "101/51",
+        "20604/203",
+        "10302/203",
+        "−20604/203"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Tangent double angle"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 56,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "How many solutions does tan(102x) = 1 have in 0 ≤ x < 2π?",
+      "options": [
+        "102",
+        "205",
+        "204",
+        "203"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Trigonometric equations"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 57,
+      "subject": "Mathematics",
+      "chapter": "Properties of Triangles",
+      "type": "Single correct",
+      "question": "For angles A, B and C of a triangle, evaluate 105[cos²A + cos²B + cos²C + 2cos A cos B cos C].",
+      "options": [
+        "0",
+        "210",
+        "11025",
+        "105"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Triangle identity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 58,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "Find the magnitude of the projection of a 220 N force on a line making 60° with it.",
+      "options": [
+        "110 N",
+        "220 N",
+        "220√3/2 N",
+        "55 N"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Projection"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 59,
+      "subject": "Mathematics",
+      "chapter": "Trigonometry",
+      "type": "Single correct",
+      "question": "How many solutions does sin(103x) = 0 have in the closed interval [0, 2π]?",
+      "options": [
+        "206",
+        "207",
+        "104",
+        "205"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Equation in an interval"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 60,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the distance between (101, 3) and (106, 15).",
+      "options": [
+        "17",
+        "169",
+        "13",
+        "7"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Distance formula"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 61,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the midpoint of (8, −1) and (22, 5).",
+      "options": [
+        "(7, 3)",
+        "(30, 4)",
+        "(2, 15)",
+        "(15, 2)"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Midpoint"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 62,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Find the slope of the line joining (−8, 8) and (−2, 14).",
+      "options": [
+        "1",
+        "−1",
+        "7/6",
+        "2"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Slope"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 63,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Which equation represents the line of slope 7 through (102, 3)?",
+      "options": [
+        "y − 3 = −7(x − 102)",
+        "y − 3 = 7(x − 102)",
+        "y + 3 = 7(x − 102)",
+        "x − 102 = 7(y − 3)"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Equation of line"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 64,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "A line has slope 101/102. Find the slope of every line perpendicular to it.",
+      "options": [
+        "101/102",
+        "−101/102",
+        "−102/101",
+        "102/101"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Perpendicular lines"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 65,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "Find the distance of the origin from the line 5x + 12y + 1326 = 0.",
+      "options": [
+        "1326",
+        "13",
+        "78",
+        "102"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Point-line distance"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 66,
+      "subject": "Mathematics",
+      "chapter": "Circle",
+      "type": "Single correct",
+      "question": "Find the radius of (x + 7)² + (y + 10)² = 36.",
+      "options": [
+        "6",
+        "36",
+        "17",
+        "12"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Standard equation"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 67,
+      "subject": "Mathematics",
+      "chapter": "Circle",
+      "type": "Single correct",
+      "question": "Find the tangent to x² + y² = 2948089 at (808, 1515).",
+      "options": [
+        "1515x + 808y = 2948089",
+        "808x + 1515y = 2948089",
+        "808x + 1515y = 1717",
+        "808x − 1515y = 2948089"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Tangent to circle"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 68,
+      "subject": "Mathematics",
+      "chapter": "Parabola",
+      "type": "Single correct",
+      "question": "Find the focus of x² = 408y.",
+      "options": [
+        "(102, 0)",
+        "(0, 408)",
+        "(0, 102)",
+        "(0, −102)"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Focus"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 69,
+      "subject": "Mathematics",
+      "chapter": "Ellipse",
+      "type": "Single correct",
+      "question": "Find the eccentricity of x²/255025 + y²/163216 = 1.",
+      "options": [
+        "404/505",
+        "303/404",
+        "505/303",
+        "303/505"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Eccentricity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 70,
+      "subject": "Mathematics",
+      "chapter": "Hyperbola",
+      "type": "Single correct",
+      "question": "Find the asymptotes of x²/10609 − y²/10201 = 1.",
+      "options": [
+        "y = ±(101/103)x",
+        "y = ±(103/101)x",
+        "y = ±10403x",
+        "y = ±(10201/10609)x"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Asymptotes"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 71,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "The pair of lines (y − 101x)(y − 102x) = 0 encloses an acute angle θ. Find tan θ.",
+      "options": [
+        "−1/10303",
+        "1/10303",
+        "203/10303",
+        "1/10301"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Pair of lines"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 72,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the area of the triangle with vertices (0,0), (103,0) and (0,104).",
+      "options": [
+        "10712 square units",
+        "207 square units",
+        "5356 square units",
+        "2678 square units"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Area by coordinates"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 73,
+      "subject": "Mathematics",
+      "chapter": "Analytical Geometry of Two Dimensions",
+      "type": "Single correct",
+      "question": "Find the centroid of the triangle with vertices (100,−2), (118,−2) and (100,16).",
+      "options": [
+        "(107, 4)",
+        "(106, 5)",
+        "(4, 106)",
+        "(106, 4)"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Centroid"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 74,
+      "subject": "Mathematics",
+      "chapter": "Straight Lines",
+      "type": "Single correct",
+      "question": "The line x/103 + y/105 = 1 cuts a triangle from the coordinate axes. Find its area.",
+      "options": [
+        "10815/2",
+        "10815",
+        "208",
+        "10815/4"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Intercept form"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 75,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the distance between (−1, 3, 5) and (0, 5, 7).",
+      "options": [
+        "5",
+        "3",
+        "9",
+        "1"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Distance in space"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 76,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Two direction cosines are −2/7 and −3/7. If the third is positive, find 101 times it.",
+      "options": [
+        "−606/7",
+        "505/7",
+        "606/7",
+        "101/7"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Direction cosines"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 77,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find (− i + j + 3k)·(− 3i − 5j + 7k).",
+      "options": [
+        "2",
+        "−19",
+        "18",
+        "19"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Dot product"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 78,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find the angle between u = (101, 102, 2) and v = (102, -101, 0).",
+      "options": [
+        "90°",
+        "0°",
+        "45°",
+        "180°"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Orthogonal vectors"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 79,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find |(101i) × (102j)|.",
+      "options": [
+        "203",
+        "10302",
+        "1",
+        "106131204"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Cross product"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 80,
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "type": "Single correct",
+      "question": "Find the scalar triple product [101i, 2j, 5k].",
+      "options": [
+        "108",
+        "207",
+        "1010",
+        "0"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Scalar triple product"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 81,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the x-intercept of the plane 6x + 6y + 7z = 630.",
+      "options": [
+        "630",
+        "90",
+        "106",
+        "105"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Plane equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 82,
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "type": "Single correct",
+      "question": "Find the radius of (x − 1)² + (y + 5)² + (z + 5)² = 169.",
+      "options": [
+        "13",
+        "169",
+        "26",
+        "11"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Sphere"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 83,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→102) (x² − 10404)/(x − 102).",
+      "options": [
+        "102",
+        "204",
+        "10404",
+        "205"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Algebraic limit"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 84,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→0) sin(103x)/x.",
+      "options": [
+        "1",
+        "1/103",
+        "103",
+        "0"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Trigonometric limit"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 85,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Evaluate lim(x→0) [(1+x)^104 − 1]/x.",
+      "options": [
+        "103",
+        "105",
+        "10816",
+        "104"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Standard limit"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 86,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "For f(x) = 8x + k when x < 6, and f(x) = 108 when x ≥ 6, find k so that f is continuous at x=6.",
+      "options": [
+        "60",
+        "156",
+        "68",
+        "102"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Continuity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 87,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If f(x) = 5x³ − 5x² − 5x, find f′(3).",
+      "options": [
+        "105",
+        "100",
+        "35",
+        "−100"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Polynomial derivative"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 88,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find d[ln(120x)]/dx at x=3.",
+      "options": [
+        "120/3",
+        "3",
+        "1/3",
+        "1/360"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Logarithmic derivative"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 89,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If y = sin(105x), find y′ at x=0.",
+      "options": [
+        "1",
+        "−105",
+        "0",
+        "105"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Derivative of sine"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 90,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "If y = e^(106x), find y′ at x=0.",
+      "options": [
+        "106",
+        "1",
+        "11236",
+        "0"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Exponential derivative"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 91,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "For x>0, let y = x^(101x). Find y′ at x=1.",
+      "options": [
+        "102",
+        "101",
+        "10201",
+        "1"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Logarithmic differentiation"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 92,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the slope of the tangent to y = x² + 7x at x=102.",
+      "options": [
+        "204",
+        "212",
+        "211",
+        "−211"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Tangent"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 93,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the slope of the normal to y = x² − 4x at x=103.",
+      "options": [
+        "1/202",
+        "202",
+        "−202",
+        "−1/202"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Normal"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 94,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "Find the maximum value of −5(x + 8)² + 135.",
+      "options": [
+        "135",
+        "130",
+        "140",
+        "−8"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Maxima and minima"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 95,
+      "subject": "Mathematics",
+      "chapter": "Differential Calculus",
+      "type": "Single correct",
+      "question": "The function f(x)=x²−204x is strictly increasing on:",
+      "options": [
+        "(−∞, 102)",
+        "(102, ∞)",
+        "(−∞, −102)",
+        "(−∞, ∞)"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Monotonicity"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 96,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫101x^6 dx.",
+      "options": [
+        "101x^5/5 + C",
+        "606x^5 + C",
+        "101x^7/7 + C",
+        "101x^7 + C"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Power rule"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 97,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫(102/x) dx.",
+      "options": [
+        "ln|102x| + C",
+        "102/x² + C",
+        "x^102/102 + C",
+        "102 ln|x| + C"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Logarithmic integral"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 98,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫cos(103x) dx.",
+      "options": [
+        "sin(103x)/103 + C",
+        "103sin(103x) + C",
+        "−sin(103x)/103 + C",
+        "cos(103x)/103 + C"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Trigonometric integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 99,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫sec²(104x) dx.",
+      "options": [
+        "104tan(104x) + C",
+        "tan(104x)/104 + C",
+        "sec(104x)/104 + C",
+        "−cot(104x)/104 + C"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Standard integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 100,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫e^(105x) dx.",
+      "options": [
+        "105e^(105x) + C",
+        "e^(105x) + C",
+        "e^(105x)/105 + C",
+        "e^(x/105) + C"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Exponential integral"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 101,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^204 x dx.",
+      "options": [
+        "41616",
+        "204",
+        "21012",
+        "20808"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Definite integral"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 102,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^π sin(201x) dx.",
+      "options": [
+        "2/201",
+        "0",
+        "1/201",
+        "2π/201"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Definite trigonometric integral"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 103,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫_−102^102 (107x^3 − 102x) dx.",
+      "options": [
+        "204",
+        "0",
+        "107",
+        "−102"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Symmetry of integrals"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 104,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Evaluate ∫₀^103 104 dx.",
+      "options": [
+        "207",
+        "10609",
+        "10712",
+        "10816"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Integral of a constant"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 105,
+      "subject": "Mathematics",
+      "chapter": "Integral Calculus",
+      "type": "Single correct",
+      "question": "Find the area bounded by y=1x, the x-axis, x=0 and x=102.",
+      "options": [
+        "10404",
+        "102",
+        "5304",
+        "5202"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Area under a curve"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 106,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "If dy/dx=1y and y(0)=101, find y(2).",
+      "options": [
+        "101e^2",
+        "101e^3",
+        "102e^2",
+        "103"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Exponential growth equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 107,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "Find the general solution of dy/dx = 303x^2.",
+      "options": [
+        "y = 303x^3 + C",
+        "y = 101x^3 + C",
+        "y = 101x^2 + C",
+        "y = 606x^1 + C"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Variable-separable equation"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 108,
+      "subject": "Mathematics",
+      "chapter": "Differential Equations",
+      "type": "Single correct",
+      "question": "Find the order and degree of 101(d^3y/dx^3)^2 + d^2y/dx^2 = 0.",
+      "options": [
+        "2, 3",
+        "3, 1",
+        "3, 2",
+        "2, 2"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Order and degree"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 109,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the mean of 104, 107, 110, 113, 116.",
+      "options": [
+        "107",
+        "113",
+        "550",
+        "110"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Arithmetic mean"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 110,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the median of 107, 109, 112, 115, 124.",
+      "options": [
+        "112",
+        "109",
+        "115",
+        "111"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Median"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 111,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the mode of 102, 104, 105, 104, 107, 104, 105.",
+      "options": [
+        "105",
+        "104",
+        "102",
+        "107"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Mode"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 112,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Find the population variance of 88, 103, 118.",
+      "options": [
+        "225",
+        "75",
+        "150",
+        "450"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Variance"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 113,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "A data set has standard deviation 3. Every observation is transformed to 102x + 2. Find the new standard deviation.",
+      "options": [
+        "308",
+        "5",
+        "3",
+        "306"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Change of scale"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 114,
+      "subject": "Mathematics",
+      "chapter": "Statistics",
+      "type": "Single correct",
+      "question": "Two groups of 120 and 126 observations have means 44 and 81. Find their combined mean.",
+      "options": [
+        "2581/41",
+        "125/2",
+        "2581/2520",
+        "125"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Combined mean"
+      ],
+      "difficulty": "Hard"
+    },
+    {
+      "id": 115,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A fair die is thrown once. If X is its outcome, find P(X + 101 is divisible by 3).",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Single die"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 116,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "Two fair dice are thrown. Find P(their sum is 3 and the second die shows at most 4).",
+      "options": [
+        "1/12",
+        "1/9",
+        "1/18",
+        "1/36"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Two dice"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 117,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A fair coin is tossed 15 times. Find the probability of exactly 5 heads.",
+      "options": [
+        "1365/32768",
+        "5005/32768",
+        "1/32768",
+        "3003/32768"
+      ],
+      "answer": "D",
+      "syllabusTopics": [
+        "Binomial counting"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 118,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "One card is drawn from a standard 52-card deck. Find P(its rank is one of {10, J} and its suit is one of {hearts, diamonds, clubs}).",
+      "options": [
+        "3/26",
+        "1/26",
+        "3/52",
+        "7/52"
+      ],
+      "answer": "A",
+      "syllabusTopics": [
+        "Cards"
+      ],
+      "difficulty": "Easy"
+    },
+    {
+      "id": 119,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "A bag has 105 red and 108 blue balls. Two are drawn without replacement. Find the probability that both are red.",
+      "options": [
+        "1225/5041",
+        "910/3763",
+        "945/3763",
+        "70/71"
+      ],
+      "answer": "B",
+      "syllabusTopics": [
+        "Without replacement"
+      ],
+      "difficulty": "Moderate"
+    },
+    {
+      "id": 120,
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "type": "Single correct",
+      "question": "If X ~ Bin(106, 1/5), find E(X).",
+      "options": [
+        "1/5",
+        "424/5",
+        "106/5",
+        "424/25"
+      ],
+      "answer": "C",
+      "syllabusTopics": [
+        "Binomial distribution"
+      ],
+      "difficulty": "Moderate"
+    }
+  ]
+}

@@ -1,0 +1,1042 @@
+{
+  "version": 1,
+  "id": "nda-english-grammar-mock-05-50q-2026",
+  "title": "NDA English Grammar — Mock Test 05 (50 Questions)",
+  "subject": "English Grammar",
+  "durationMinutes": 45,
+  "marking": {
+    "correct": 4,
+    "incorrect": -1.333333,
+    "unattended": 0
+  },
+  "settings": {
+    "lockAfterCheck": true
+  },
+  "paperPattern": {
+    "totalQuestions": 50,
+    "maximumMarks": 200,
+    "durationMinutes": 45,
+    "negativeMarking": "One-third of the marks assigned to a question",
+    "format": "Four-option, single-correct objective questions"
+  },
+  "contentNote": "Original NDA-level grammar-only practice pack for QForge. No synonyms, antonyms, vocabulary section, passage, hints or solutions are included. Questions are not copied verbatim from an official UPSC paper.",
+  "coverage": {
+    "scope": "English grammar only",
+    "questionTypes": {
+      "Subject–Verb Agreement": 4,
+      "Tenses and Sequence of Tenses": 4,
+      "Prepositions and Fixed Usage": 4,
+      "Articles and Determiners": 3,
+      "Modal Verbs and Conditionals": 3,
+      "Pronouns, Modifiers and Comparison": 3,
+      "Active and Passive Voice": 4,
+      "Direct and Indirect Speech": 4,
+      "Error Detection": 7,
+      "Sentence Improvement": 6,
+      "Gerunds, Infinitives and Participles": 3,
+      "Conjunctions, Clauses, Question Tags and Transformations": 5
+    }
+  },
+  "questions": [
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q001",
+      "subject": "English Grammar",
+      "chapter": "Direct and Indirect Speech",
+      "type": "Narration transformation",
+      "difficulty": "NDA — Moderate",
+      "question": "Choose the correct indirect form: He said, “Alas! I have lost my wallet.”",
+      "options": [
+        "He exclaimed with joy that he lost my wallet.",
+        "He exclaimed with sorrow that he had lost his wallet.",
+        "He said alas that his wallet is lost.",
+        "He asked sadly where his wallet had lost."
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q002",
+      "subject": "English Grammar",
+      "chapter": "Conjunctions, Clauses and Transformations",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "He continued working ___ he was exhausted.",
+      "options": [
+        "because of",
+        "despite of",
+        "unless",
+        "although"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q003",
+      "subject": "English Grammar",
+      "chapter": "Conjunctions, Clauses and Transformations",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "The team left early ___ it could avoid the traffic.",
+      "options": [
+        "unless",
+        "because of",
+        "such that",
+        "so that"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q004",
+      "subject": "English Grammar",
+      "chapter": "Active and Passive Voice",
+      "type": "Voice transformation",
+      "difficulty": "NDA — Moderate",
+      "question": "Choose the correct active form of: “Was the application accepted by the office?”",
+      "options": [
+        "Did the office accept the application?",
+        "Was the office accept the application?",
+        "Has the office accepted the application yesterday?",
+        "Did the application accept the office?"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q005",
+      "subject": "English Grammar",
+      "chapter": "Modal Verbs and Conditionals",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "The road is blocked; we ___ take the alternative route.",
+      "options": [
+        "used to",
+        "might have been",
+        "will have to",
+        "would rather have"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q006",
+      "subject": "English Grammar",
+      "chapter": "Tenses and Sequence of Tenses",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "I will inform you as soon as the result ___.",
+      "options": [
+        "will be announced",
+        "is announced",
+        "announced yesterday",
+        "will announce"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q007",
+      "subject": "English Grammar",
+      "chapter": "Modal Verbs and Conditionals",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "She ___ be at home; I saw her at the library a minute ago.",
+      "options": [
+        "cannot",
+        "need",
+        "ought to",
+        "must"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q008",
+      "subject": "English Grammar",
+      "chapter": "Sentence Improvement",
+      "type": "Sentence improvement",
+      "difficulty": "NDA — Moderate",
+      "question": "Select the best replacement for “to rewrite” in the sentence: “He made me to rewrite the report.”",
+      "options": [
+        "rewrote",
+        "rewrite",
+        "No improvement",
+        "rewriting"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q009",
+      "subject": "English Grammar",
+      "chapter": "Conjunctions, Clauses and Transformations",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "Choose the correctly transformed sentence without changing the meaning: “He is too weak to lift the box.”",
+      "options": [
+        "He is very weak but he can lift the box.",
+        "He is so weak that he cannot lift the box.",
+        "He is weak enough to lift the box.",
+        "He is so weak to lifting the box."
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q010",
+      "subject": "English Grammar",
+      "chapter": "Error Detection",
+      "type": "Error spotting",
+      "difficulty": "NDA — Moderate",
+      "question": "Identify the part containing a grammatical error: “The meeting will begin after the chairman will arrive.”",
+      "options": [
+        "No error",
+        "The meeting will begin",
+        "after the chairman",
+        "will arrive"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q011",
+      "subject": "English Grammar",
+      "chapter": "Pronouns, Modifiers and Comparison",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "She speaks English ___ enough to address the audience.",
+      "options": [
+        "fluently",
+        "fluency",
+        "fluent",
+        "more fluent"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q012",
+      "subject": "English Grammar",
+      "chapter": "Modal Verbs and Conditionals",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "I wish I ___ the warning earlier.",
+      "options": [
+        "would heed yesterday",
+        "have heed",
+        "had heeded",
+        "heed"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q013",
+      "subject": "English Grammar",
+      "chapter": "Sentence Improvement",
+      "type": "Sentence improvement",
+      "difficulty": "NDA — Moderate",
+      "question": "Select the best replacement for “lead” in the sentence: “Neither of the two roads lead to the village.”",
+      "options": [
+        "leads",
+        "are leading",
+        "No improvement",
+        "have led"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q014",
+      "subject": "English Grammar",
+      "chapter": "Active and Passive Voice",
+      "type": "Voice transformation",
+      "difficulty": "NDA — Moderate",
+      "question": "Choose the correct passive form of: “The company offered her a scholarship.”",
+      "options": [
+        "A scholarship was offered her by the company without an auxiliary.",
+        "The company was offered a scholarship by her.",
+        "She was offered a scholarship by the company.",
+        "She offered a scholarship by the company."
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q015",
+      "subject": "English Grammar",
+      "chapter": "Pronouns, Modifiers and Comparison",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "The child can dress ___ without help.",
+      "options": [
+        "him",
+        "himself",
+        "he",
+        "his"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q016",
+      "subject": "English Grammar",
+      "chapter": "Subject–Verb Agreement",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "There ___ a serious flaw in the plan.",
+      "options": [
+        "were",
+        "is",
+        "are",
+        "have"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q017",
+      "subject": "English Grammar",
+      "chapter": "Conjunctions, Clauses and Transformations",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "___ the road was narrow, the driver maintained control.",
+      "options": [
+        "Despite",
+        "In spite",
+        "Because of",
+        "Although"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q018",
+      "subject": "English Grammar",
+      "chapter": "Error Detection",
+      "type": "Error spotting",
+      "difficulty": "NDA — Moderate",
+      "question": "Identify the part containing a grammatical error: “I am living here since 2021.”",
+      "options": [
+        "since 2021",
+        "No error",
+        "I am living",
+        "here"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q019",
+      "subject": "English Grammar",
+      "chapter": "Sentence Improvement",
+      "type": "Sentence improvement",
+      "difficulty": "NDA — Moderate",
+      "question": "Select the best replacement for “senior than” in the sentence: “He is senior than me.”",
+      "options": [
+        "senior from",
+        "No improvement",
+        "senior to",
+        "more senior than"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q020",
+      "subject": "English Grammar",
+      "chapter": "Error Detection",
+      "type": "Error spotting",
+      "difficulty": "NDA — Moderate",
+      "question": "Identify the part containing a grammatical error: “He requested me for help him with the luggage.”",
+      "options": [
+        "for help him",
+        "He requested me",
+        "No error",
+        "with the luggage"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q021",
+      "subject": "English Grammar",
+      "chapter": "Conjunctions, Clauses and Transformations",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "Choose the correctly transformed sentence without changing the meaning: “Very few metals are as useful as iron.”",
+      "options": [
+        "Iron is one of the most useful metals.",
+        "Iron is less useful than most metals.",
+        "All metals are more useful than iron.",
+        "Iron is the only useful metal."
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q022",
+      "subject": "English Grammar",
+      "chapter": "Direct and Indirect Speech",
+      "type": "Narration transformation",
+      "difficulty": "NDA — Moderate",
+      "question": "Choose the correct indirect form: She said, “I will return tomorrow.”",
+      "options": [
+        "She told that she would returned the previous day.",
+        "She said that she will return tomorrow.",
+        "She said that I would return the next day.",
+        "She said that she would return the next day."
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q023",
+      "subject": "English Grammar",
+      "chapter": "Prepositions and Fixed Usage",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "The two reports are identical ___ every respect.",
+      "options": [
+        "at",
+        "to",
+        "in",
+        "with"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q024",
+      "subject": "English Grammar",
+      "chapter": "Gerunds, Infinitives and Participles",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "She stopped ___ when the bell rang.",
+      "options": [
+        "to wrote",
+        "written",
+        "write",
+        "writing"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q025",
+      "subject": "English Grammar",
+      "chapter": "Direct and Indirect Speech",
+      "type": "Narration transformation",
+      "difficulty": "NDA — Moderate",
+      "question": "Choose the correct indirect form: Mother said to the child, “Do not touch the stove.”",
+      "options": [
+        "Mother asked the child not touching the stove.",
+        "Mother warned the child to not touched the stove.",
+        "Mother warned the child not to touch the stove.",
+        "Mother said that the child did not touch the stove."
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q026",
+      "subject": "English Grammar",
+      "chapter": "Gerunds, Infinitives and Participles",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "I remember ___ the main gate before I left.",
+      "options": [
+        "lock",
+        "to lock tomorrow",
+        "locking",
+        "locked to"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q027",
+      "subject": "English Grammar",
+      "chapter": "Tenses and Sequence of Tenses",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "After the officer ___ the order, the troops moved forward.",
+      "options": [
+        "was give",
+        "gives tomorrow",
+        "had given",
+        "has given"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q028",
+      "subject": "English Grammar",
+      "chapter": "Active and Passive Voice",
+      "type": "Voice transformation",
+      "difficulty": "NDA — Moderate",
+      "question": "Choose the correct passive form of: “They will have finished the work by Friday.”",
+      "options": [
+        "They will have been finished by the work.",
+        "The work will have finished by Friday.",
+        "The work will be finished yesterday.",
+        "The work will have been finished by Friday."
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q029",
+      "subject": "English Grammar",
+      "chapter": "Sentence Improvement",
+      "type": "Sentence improvement",
+      "difficulty": "NDA — Moderate",
+      "question": "Select the best replacement for “Despite of” in the sentence: “Despite of the rain, the match continued.”",
+      "options": [
+        "No improvement",
+        "Despite",
+        "In spite",
+        "Although of"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q030",
+      "subject": "English Grammar",
+      "chapter": "Gerunds, Infinitives and Participles",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "He is too tired ___ any farther.",
+      "options": [
+        "walked",
+        "to walk",
+        "walking",
+        "walk"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q031",
+      "subject": "English Grammar",
+      "chapter": "Articles and Determiners",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "The patient was taken to ___ nearest hospital for emergency treatment.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "no article"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q032",
+      "subject": "English Grammar",
+      "chapter": "Prepositions and Fixed Usage",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "The cadet was confident ___ clearing the obstacle.",
+      "options": [
+        "with",
+        "of",
+        "for",
+        "to"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q033",
+      "subject": "English Grammar",
+      "chapter": "Error Detection",
+      "type": "Error spotting",
+      "difficulty": "NDA — Moderate",
+      "question": "Identify the part containing a grammatical error: “She is married with a doctor.”",
+      "options": [
+        "She is married",
+        "a doctor",
+        "No error",
+        "with"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q034",
+      "subject": "English Grammar",
+      "chapter": "Error Detection",
+      "type": "Error spotting",
+      "difficulty": "NDA — Moderate",
+      "question": "Identify the part containing a grammatical error: “By next Monday, she completes the project.”",
+      "options": [
+        "No error",
+        "she completes",
+        "By next Monday",
+        "the project"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q035",
+      "subject": "English Grammar",
+      "chapter": "Tenses and Sequence of Tenses",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "This is the first time I ___ such a difficult route.",
+      "options": [
+        "have attempted",
+        "am attempt",
+        "attempted tomorrow",
+        "had attempted yesterday"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q036",
+      "subject": "English Grammar",
+      "chapter": "Error Detection",
+      "type": "Error spotting",
+      "difficulty": "NDA — Moderate",
+      "question": "Identify the part containing a grammatical error: “When we reached the station, the train already left.”",
+      "options": [
+        "already left",
+        "the train",
+        "When we reached the station",
+        "No error"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q037",
+      "subject": "English Grammar",
+      "chapter": "Sentence Improvement",
+      "type": "Sentence improvement",
+      "difficulty": "NDA — Moderate",
+      "question": "Select the best replacement for “by the bus” in the sentence: “She goes to school by the bus.”",
+      "options": [
+        "by bus",
+        "with a bus",
+        "on bus",
+        "No improvement"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q038",
+      "subject": "English Grammar",
+      "chapter": "Error Detection",
+      "type": "Error spotting",
+      "difficulty": "NDA — Moderate",
+      "question": "Identify the part containing a grammatical error: “He is knowing the answer.”",
+      "options": [
+        "now",
+        "the answer",
+        "He is knowing",
+        "No error"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q039",
+      "subject": "English Grammar",
+      "chapter": "Prepositions and Fixed Usage",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "The manager dealt ___ the complaint promptly.",
+      "options": [
+        "at",
+        "for",
+        "to",
+        "with"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q040",
+      "subject": "English Grammar",
+      "chapter": "Articles and Determiners",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "This is ___ most useful reference book in the library.",
+      "options": [
+        "an",
+        "a",
+        "no article",
+        "the"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q041",
+      "subject": "English Grammar",
+      "chapter": "Subject–Verb Agreement",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "The results of the medical tests ___ confidential.",
+      "options": [
+        "are",
+        "is",
+        "was",
+        "has"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q042",
+      "subject": "English Grammar",
+      "chapter": "Active and Passive Voice",
+      "type": "Voice transformation",
+      "difficulty": "NDA — Moderate",
+      "question": "Choose the correct passive form of: “Close the door.”",
+      "options": [
+        "Let the door be closed.",
+        "The door is close.",
+        "You are ordered closing the door.",
+        "Let the door closed."
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q043",
+      "subject": "English Grammar",
+      "chapter": "Articles and Determiners",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "___ candidate must carry an identity card.",
+      "options": [
+        "Every",
+        "Many",
+        "Few",
+        "Much"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q044",
+      "subject": "English Grammar",
+      "chapter": "Sentence Improvement",
+      "type": "Sentence improvement",
+      "difficulty": "NDA — Moderate",
+      "question": "Select the best replacement for “one another's” in the sentence: “The two friends helped one another's.”",
+      "options": [
+        "No improvement",
+        "theirself",
+        "each other's themselves",
+        "one another"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q045",
+      "subject": "English Grammar",
+      "chapter": "Pronouns, Modifiers and Comparison",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "Choose the correctly placed modifier in the sentence about crossing a road.",
+      "options": [
+        "While crossing the road, the cadet noticed the signal.",
+        "The signal, while crossing the road, was noticed by the cadet.",
+        "While crossing the road, there was a signal noticed.",
+        "While crossing the road, the signal was noticed by the cadet."
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q046",
+      "subject": "English Grammar",
+      "chapter": "Prepositions and Fixed Usage",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "The barrier prevented the crowd ___ entering the area.",
+      "options": [
+        "of",
+        "with",
+        "to",
+        "from"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q047",
+      "subject": "English Grammar",
+      "chapter": "Direct and Indirect Speech",
+      "type": "Narration transformation",
+      "difficulty": "NDA — Moderate",
+      "question": "Choose the correct indirect form: The cadet said, “I saw the aircraft yesterday.”",
+      "options": [
+        "The cadet told that he has seen the aircraft yesterday.",
+        "The cadet said that he had seen the aircraft the previous day.",
+        "The cadet said that he saw the aircraft tomorrow.",
+        "The cadet said that I had seen the aircraft the next day."
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q048",
+      "subject": "English Grammar",
+      "chapter": "Tenses and Sequence of Tenses",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "They ___ the new software for a month before replacing it.",
+      "options": [
+        "will testing",
+        "have tested tomorrow",
+        "had been testing",
+        "are tested"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q049",
+      "subject": "English Grammar",
+      "chapter": "Subject–Verb Agreement",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "He is one of those players who ___ under pressure.",
+      "options": [
+        "has performed well",
+        "perform well",
+        "is performing well",
+        "performs well"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-ENG-GRAMMAR-T05-Q050",
+      "subject": "English Grammar",
+      "chapter": "Subject–Verb Agreement",
+      "type": "Fill in the blank",
+      "difficulty": "NDA — Moderate",
+      "question": "The committee ___ divided in their opinions.",
+      "options": [
+        "has",
+        "are",
+        "is",
+        "was"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    }
+  ]
+}

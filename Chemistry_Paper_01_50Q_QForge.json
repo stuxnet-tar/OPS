@@ -1,0 +1,1025 @@
+{
+  "version": 1,
+  "id": "nda-gat-Chemistry-paper-01",
+  "title": "NDA GAT Chemistry — Advanced Paper 01",
+  "subject": "Chemistry",
+  "durationMinutes": 45,
+  "marking": {
+    "correct": 4,
+    "incorrect": -1.333333,
+    "unattended": 0
+  },
+  "settings": {
+    "lockAfterCheck": true
+  },
+  "paperPattern": {
+    "totalQuestions": 50,
+    "maximumMarks": 200,
+    "durationMinutes": 45,
+    "negativeMarking": "One-third of the marks assigned to a question",
+    "format": "Four-option, single-correct objective questions"
+  },
+  "contentNote": "Original NDA-oriented practice questions. These are not claimed to be verbatim UPSC previous-year questions.",
+  "questions": [
+    {
+      "id": "CHEMISTRY-P01-Q001",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What mass of C₆H₁₂O₆ corresponds to 2.5 mol?",
+      "options": [
+        "450 g",
+        "225 g",
+        "675 g",
+        "900 g"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q002",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "126 g of HNO₃ is dissolved to make 0.25 L of solution. Its molarity is:",
+      "options": [
+        "12 mol L⁻¹",
+        "8 mol L⁻¹",
+        "4 mol L⁻¹",
+        "16 mol L⁻¹"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q003",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 3 atm occupies 10 L. What volume will it occupy at 2 atm?",
+      "options": [
+        "30 L",
+        "22.5 L",
+        "7.5 L",
+        "15 L"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q004",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A solution has [H⁺] = 10⁻2 mol L⁻¹. Its pH is:",
+      "options": [
+        "2",
+        "1",
+        "12",
+        "3"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q005",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What is the atomic number of Oxygen?",
+      "options": [
+        "29",
+        "19",
+        "8",
+        "7"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q006",
+      "subject": "Chemistry",
+      "chapter": "Periodic Classification",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Which symbol represents Phosphorus?",
+      "options": [
+        "P",
+        "Fe",
+        "K",
+        "H"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q007",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "The usual valency of Calcium in basic school-level compounds is:",
+      "options": [
+        "6",
+        "7",
+        "3",
+        "2"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q008",
+      "subject": "Chemistry",
+      "chapter": "General Chemistry",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Which term is best described as “absorbs heat”?",
+      "options": [
+        "Endothermic reaction",
+        "Covalent bond",
+        "Isotope",
+        "Catalyst"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q009",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "How many moles are present in 79.5 g of CuO?",
+      "options": [
+        "1.5 mol",
+        "2 mol",
+        "0.5 mol",
+        "1 mol"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q010",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "8 g of CH₄ is dissolved to make 1 L of solution. Its molarity is:",
+      "options": [
+        "0.25 mol L⁻¹",
+        "1 mol L⁻¹",
+        "0.75 mol L⁻¹",
+        "0.5 mol L⁻¹"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q011",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 1 atm occupies 10 L. What volume will it occupy at 1 atm?",
+      "options": [
+        "10 L",
+        "20 L",
+        "5 L",
+        "15 L"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q012",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A solution has [H⁺] = 10⁻9 mol L⁻¹. Its pH is:",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "5"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q013",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What is the atomic number of Chlorine?",
+      "options": [
+        "12",
+        "16",
+        "17",
+        "47"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q014",
+      "subject": "Chemistry",
+      "chapter": "Periodic Classification",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Which symbol represents Silicon?",
+      "options": [
+        "Cl",
+        "N",
+        "Zn",
+        "Si"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q015",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "The usual valency of Carbon in basic school-level compounds is:",
+      "options": [
+        "1",
+        "5",
+        "4",
+        "2"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q016",
+      "subject": "Chemistry",
+      "chapter": "General Chemistry",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Which description correctly defines Reducing agent?",
+      "options": [
+        "donates electrons or removes oxygen",
+        "acid plus base forming salt and water",
+        "slow deterioration of metal by environment",
+        "releases heat"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q017",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What mass of ZnSO₄ corresponds to 6 mol?",
+      "options": [
+        "1932 g",
+        "483 g",
+        "966 g",
+        "1449 g"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q018",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "16 g of CH₄ is dissolved to make 1.5 L of solution. Its molarity is:",
+      "options": [
+        "0.3333 mol L⁻¹",
+        "1 mol L⁻¹",
+        "0.6667 mol L⁻¹",
+        "1.3333 mol L⁻¹"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q019",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 4 atm occupies 6 L. What volume will it occupy at 8 atm?",
+      "options": [
+        "1.5 L",
+        "6 L",
+        "3 L",
+        "4.5 L"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q020",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A solution has [H⁺] = 10⁻3 mol L⁻¹. Its pH is:",
+      "options": [
+        "3",
+        "11",
+        "4",
+        "2"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q021",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What is the atomic number of Phosphorus?",
+      "options": [
+        "12",
+        "29",
+        "15",
+        "6"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q022",
+      "subject": "Chemistry",
+      "chapter": "Periodic Classification",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Which symbol represents Sodium?",
+      "options": [
+        "N",
+        "Fe",
+        "Cu",
+        "Na"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q023",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "The usual valency of Magnesium in basic school-level compounds is:",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "6"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q024",
+      "subject": "Chemistry",
+      "chapter": "General Chemistry",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Which term is best described as “releases heat”?",
+      "options": [
+        "Catalyst",
+        "Rusting of iron",
+        "Ionic bond",
+        "Exothermic reaction"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q025",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "How many moles are present in 168 g of NaHCO₃?",
+      "options": [
+        "4 mol",
+        "3 mol",
+        "2 mol",
+        "1 mol"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q026",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "58.5 g of NaCl is dissolved to make 0.75 L of solution. Its molarity is:",
+      "options": [
+        "1.3333 mol L⁻¹",
+        "0.6667 mol L⁻¹",
+        "2.6667 mol L⁻¹",
+        "2 mol L⁻¹"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q027",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 2 atm occupies 6 L. What volume will it occupy at 10 atm?",
+      "options": [
+        "1.8 L",
+        "2.4 L",
+        "1.2 L",
+        "0.6 L"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q028",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A solution has [H⁺] = 10⁻7 mol L⁻¹. Its pH is:",
+      "options": [
+        "7",
+        "6",
+        "9",
+        "8"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q029",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What is the atomic number of Carbon?",
+      "options": [
+        "14",
+        "6",
+        "47",
+        "8"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q030",
+      "subject": "Chemistry",
+      "chapter": "Periodic Classification",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Which symbol represents Copper?",
+      "options": [
+        "Cu",
+        "Zn",
+        "H",
+        "K"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q031",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "The usual valency of Potassium in basic school-level compounds is:",
+      "options": [
+        "6",
+        "3",
+        "5",
+        "1"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q032",
+      "subject": "Chemistry",
+      "chapter": "General Chemistry",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Which description correctly defines Oxidising agent?",
+      "options": [
+        "combustion",
+        "same mass number but different atomic number",
+        "slow deterioration of metal by environment",
+        "accepts electrons or supplies oxygen"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q033",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "How many moles are present in 73 g of HCl?",
+      "options": [
+        "1 mol",
+        "4 mol",
+        "2 mol",
+        "3 mol"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q034",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "11.2 g of KOH is dissolved to make 0.2 L of solution. Its molarity is:",
+      "options": [
+        "0.5 mol L⁻¹",
+        "1 mol L⁻¹",
+        "1.5 mol L⁻¹",
+        "2 mol L⁻¹"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q035",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 1 atm occupies 6 L. What volume will it occupy at 8 atm?",
+      "options": [
+        "0.375 L",
+        "0.75 L",
+        "1.125 L",
+        "1.5 L"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q036",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A solution has [H⁺] = 10⁻1 mol L⁻¹. Its pH is:",
+      "options": [
+        "1",
+        "0",
+        "13",
+        "2"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q037",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What is the atomic number of Aluminium?",
+      "options": [
+        "13",
+        "30",
+        "19",
+        "6"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q038",
+      "subject": "Chemistry",
+      "chapter": "Periodic Classification",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Which symbol represents Magnesium?",
+      "options": [
+        "Al",
+        "Mg",
+        "H",
+        "C"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q039",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "The usual valency of Sodium in basic school-level compounds is:",
+      "options": [
+        "4",
+        "3",
+        "1",
+        "6"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q040",
+      "subject": "Chemistry",
+      "chapter": "General Chemistry",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Which term is best described as “alkaline hydrolysis of an ester”?",
+      "options": [
+        "Catalyst",
+        "Polymerisation",
+        "Saponification",
+        "Electrolysis of water"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q041",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What mass of KOH corresponds to 4.5 mol?",
+      "options": [
+        "126 g",
+        "252 g",
+        "378 g",
+        "504 g"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q042",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "11.7 g of NaCl is dissolved to make 0.75 L of solution. Its molarity is:",
+      "options": [
+        "0.1333 mol L⁻¹",
+        "0.4 mol L⁻¹",
+        "0.2667 mol L⁻¹",
+        "0.5333 mol L⁻¹"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q043",
+      "subject": "Chemistry",
+      "chapter": "Gas Laws",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "At constant temperature, a gas at 5 atm occupies 8 L. What volume will it occupy at 4 atm?",
+      "options": [
+        "5 L",
+        "20 L",
+        "10 L",
+        "15 L"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q044",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "A solution has [H⁺] = 10⁻11 mol L⁻¹. Its pH is:",
+      "options": [
+        "11",
+        "3",
+        "10",
+        "12"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q045",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What is the atomic number of Nitrogen?",
+      "options": [
+        "47",
+        "8",
+        "14",
+        "7"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q046",
+      "subject": "Chemistry",
+      "chapter": "Periodic Classification",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Which symbol represents Silver?",
+      "options": [
+        "Ag",
+        "H",
+        "N",
+        "Na"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q047",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "The usual valency of Silver in basic school-level compounds is:",
+      "options": [
+        "3",
+        "4",
+        "1",
+        "5"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q048",
+      "subject": "Chemistry",
+      "chapter": "General Chemistry",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "Which term is best described as “sharing of electron pairs”?",
+      "options": [
+        "Covalent bond",
+        "Polymerisation",
+        "Corrosion",
+        "Reducing agent"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q049",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "What mass of NaHCO₃ corresponds to 2.25 mol?",
+      "options": [
+        "283.5 g",
+        "189 g",
+        "378 g",
+        "94.5 g"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "CHEMISTRY-P01-Q050",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "type": "Single correct",
+      "difficulty": "Above NDA",
+      "question": "3.4 g of NH₃ is dissolved to make 1 L of solution. Its molarity is:",
+      "options": [
+        "0.3 mol L⁻¹",
+        "0.4 mol L⁻¹",
+        "0.1 mol L⁻¹",
+        "0.2 mol L⁻¹"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,1067 @@
+{
+  "version": 1,
+  "id": "nda-science-variety-b01-test-001-2026",
+  "title": "NDA Science Variety Mock — Batch 01 Test 001",
+  "subject": "Science — Physics, Chemistry and Biology",
+  "durationMinutes": 50,
+  "marking": {
+    "correct": 4,
+    "incorrect": -1.333333,
+    "unattended": 0
+  },
+  "settings": {
+    "lockAfterCheck": true
+  },
+  "questions": [
+    {
+      "id": "NDA-SCI-B01-T001-Q01",
+      "subject": "Physics",
+      "chapter": "Units and Dimensions",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-01-M2",
+      "question": "During the preliminary experimental briefing, apply the relevant principle. The dimensional formula of force is:",
+      "options": [
+        "[M L T⁻²]",
+        "[M L² T⁻²]",
+        "[M L⁻¹ T⁻²]",
+        "[M⁰ L T⁻¹]"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q02",
+      "subject": "Physics",
+      "chapter": "Kinematics",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-02-M3",
+      "question": "During the case-based reasoning check, apply the relevant principle. A particle starts at 3 m/s and accelerates uniformly at 2 m/s² for 4 s. Final speed is:",
+      "options": [
+        "24 m/s",
+        "11 m/s",
+        "8 m/s",
+        "9 m/s"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q03",
+      "subject": "Physics",
+      "chapter": "Projectile Motion",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-03-M4",
+      "question": "During the cross-concept mixed-science exercise, apply the relevant principle. A stone is dropped from 25 m. Taking g = 10 m/s², time to reach the ground is:",
+      "options": [
+        "5 s",
+        "2.5 s",
+        "2.236 s",
+        "1.581 s"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q04",
+      "subject": "Physics",
+      "chapter": "Newton's Laws and Friction",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-04-M5",
+      "question": "During the integrated science review, apply the relevant principle. A person in a lift accelerating upward has an apparent weight that is:",
+      "options": [
+        "less than the true weight",
+        "always zero",
+        "independent of acceleration",
+        "greater than the true weight"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q05",
+      "subject": "Physics",
+      "chapter": "Momentum and Impulse",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-05-M1",
+      "question": "Momentum of a 3 kg body moving at 4 m/s is:",
+      "options": [
+        "12 kg·m/s",
+        "7 kg·m/s",
+        "24 kg·m/s",
+        "1.333 kg·m/s"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q06",
+      "subject": "Physics",
+      "chapter": "Work, Energy and Power",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-06-M2",
+      "question": "Kinetic energy of a 3 kg body moving at 3 m/s is:",
+      "options": [
+        "9 J",
+        "13.5 J",
+        "27 J",
+        "4.5 J"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q07",
+      "subject": "Physics",
+      "chapter": "Circular Motion and Gravitation",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-07-M3",
+      "question": "During the data-led mixed-science exercise, apply the relevant principle. An astronaut in an orbiting spacecraft feels weightless because astronaut and spacecraft are:",
+      "options": [
+        "outside Earth's gravity",
+        "without mass",
+        "in continuous free fall together",
+        "held up by air pressure"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q08",
+      "subject": "Physics",
+      "chapter": "Properties of Matter",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-08-M4",
+      "question": "During the comparative concept audit, apply the relevant principle. A hydraulic press works mainly on:",
+      "options": [
+        "Ohm's law",
+        "Snell's law",
+        "Hooke's law",
+        "Pascal's law"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q09",
+      "subject": "Physics",
+      "chapter": "Heat and Thermal Physics",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-09-M5",
+      "question": "During the analytical experimental briefing, apply the relevant principle. Convert 15°C to kelvin approximately.",
+      "options": [
+        "288 K",
+        "258 K",
+        "15 K",
+        "47 K"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q10",
+      "subject": "Physics",
+      "chapter": "Thermodynamics and Gases",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-10-M1",
+      "question": "During the field-oriented reasoning check, apply the relevant principle. At constant temperature, a gas at 2 atm occupies 3 L. At 4 atm its volume is:",
+      "options": [
+        "6 L",
+        "1.5 L",
+        "3 L",
+        "1.333 L"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q11",
+      "subject": "Physics",
+      "chapter": "Oscillations and Waves",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-11-M2",
+      "question": "During the preliminary science review, apply the relevant principle. For small oscillations, increasing a simple pendulum's length makes its period:",
+      "options": [
+        "decrease",
+        "zero",
+        "increase",
+        "independent of length"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q12",
+      "subject": "Physics",
+      "chapter": "Sound",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-12-M3",
+      "question": "During the case-based concept audit, apply the relevant principle. Pitch is determined primarily by sound's:",
+      "options": [
+        "amplitude",
+        "speed alone",
+        "intensity only",
+        "frequency"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q13",
+      "subject": "Physics",
+      "chapter": "Optics",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-13-M4",
+      "question": "During the cross-concept experimental briefing, apply the relevant principle. A plane mirror forms an image that is:",
+      "options": [
+        "virtual, upright and laterally inverted",
+        "real and inverted",
+        "real and magnified",
+        "virtual and upside down"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q14",
+      "subject": "Physics",
+      "chapter": "Electricity",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-14-M5",
+      "question": "A current of 3 A flows for 4 s. Charge transferred is:",
+      "options": [
+        "0.75 C",
+        "12 C",
+        "1.333 C",
+        "7 C"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q15",
+      "subject": "Physics",
+      "chapter": "Magnetism and Electromagnetic Induction",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-15-M1",
+      "question": "During the laboratory-style science review, apply the relevant principle. Outside a bar magnet, magnetic field lines run from:",
+      "options": [
+        "south to north only",
+        "east to west",
+        "north pole to south pole",
+        "centre to both poles without a loop"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q16",
+      "subject": "Physics",
+      "chapter": "Modern Physics",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-16-M2",
+      "question": "During the applied concept audit, apply the relevant principle. In the photoelectric effect, increasing light frequency above threshold mainly increases emitted electrons':",
+      "options": [
+        "rest mass",
+        "electric charge",
+        "number of protons",
+        "maximum kinetic energy"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q17",
+      "subject": "Physics",
+      "chapter": "Electronics and Communication",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-17-M3",
+      "question": "During the data-led experimental briefing, apply the relevant principle. An LED produces light mainly when electrons and holes:",
+      "options": [
+        "recombine across the junction",
+        "stop all current",
+        "become neutrons",
+        "evaporate from the semiconductor"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q18",
+      "subject": "Chemistry",
+      "chapter": "Mole Concept and Matter",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-18-M4",
+      "question": "During the comparative mixed-science exercise, apply the relevant principle. Which is a homogeneous mixture?",
+      "options": [
+        "granite",
+        "air free of dust",
+        "oil and water",
+        "sand in water"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q19",
+      "subject": "Chemistry",
+      "chapter": "Atomic Structure",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-19-M5",
+      "question": "During the analytical science review, apply the relevant principle. Isotopes differ in neutron number but have nearly identical:",
+      "options": [
+        "mass numbers",
+        "nuclear stability in every case",
+        "chemical properties",
+        "neutron counts"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q20",
+      "subject": "Chemistry",
+      "chapter": "Periodic Classification",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-20-M1",
+      "question": "During the field-oriented concept audit, apply the relevant principle. Across a period from left to right, atomic radius generally:",
+      "options": [
+        "increases continuously",
+        "remains identical",
+        "becomes infinite",
+        "decreases"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q21",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-21-M2",
+      "question": "During the preliminary reasoning check, apply the relevant principle. The molecular shape of methane, CH₄, is:",
+      "options": [
+        "tetrahedral",
+        "linear",
+        "bent",
+        "trigonal planar"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q22",
+      "subject": "Chemistry",
+      "chapter": "States of Matter and Gas Laws",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-22-M3",
+      "question": "During the case-based mixed-science exercise, apply the relevant principle. According to Graham's law, a lighter gas generally diffuses:",
+      "options": [
+        "more slowly",
+        "faster than a heavier gas",
+        "at exactly the same rate",
+        "only downward"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q23",
+      "subject": "Chemistry",
+      "chapter": "Solutions and Colloids",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-23-M4",
+      "question": "During the cross-concept science review, apply the relevant principle. The Tyndall effect is the scattering of light by:",
+      "options": [
+        "a true solution's individual ions only",
+        "vacuum",
+        "colloidal particles",
+        "large settled stones"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q24",
+      "subject": "Chemistry",
+      "chapter": "Acids, Bases and Salts",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-24-M5",
+      "question": "During the integrated concept audit, apply the relevant principle. For [H⁺] = 1 × 10⁻3 mol/L, pH is:",
+      "options": [
+        "11",
+        "0.001",
+        "4",
+        "3"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q25",
+      "subject": "Chemistry",
+      "chapter": "Redox and Electrochemistry",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-25-M1",
+      "question": "During the laboratory-style reasoning check, apply the relevant principle. Oxidation is defined as:",
+      "options": [
+        "loss of electrons",
+        "gain of electrons",
+        "gain of neutrons",
+        "loss of all protons"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q26",
+      "subject": "Chemistry",
+      "chapter": "Kinetics and Equilibrium",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-26-M2",
+      "question": "During the applied mixed-science exercise, apply the relevant principle. Increasing temperature usually increases reaction rate because a larger fraction of collisions:",
+      "options": [
+        "have zero energy",
+        "exceed activation energy",
+        "remove all reactants",
+        "become non-collisional"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q27",
+      "subject": "Chemistry",
+      "chapter": "Metals and Metallurgy",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-27-M3",
+      "question": "During the data-led science review, apply the relevant principle. In electrolytic refining of copper, pure copper is deposited on the:",
+      "options": [
+        "anode mud",
+        "salt bridge",
+        "cathode",
+        "electrolyte surface"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q28",
+      "subject": "Chemistry",
+      "chapter": "Non-metals and Common Compounds",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-28-M4",
+      "question": "During the comparative experimental briefing, apply the relevant principle. Chlorine disinfects water mainly through formation of oxidising species such as:",
+      "options": [
+        "sodium metal",
+        "nitrogen",
+        "calcium oxide only",
+        "hypochlorous acid"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q29",
+      "subject": "Chemistry",
+      "chapter": "Organic Chemistry Basics",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-29-M5",
+      "question": "During the analytical reasoning check, apply the relevant principle. The functional group –COOH identifies a:",
+      "options": [
+        "carboxylic acid",
+        "ketone",
+        "ether",
+        "amine"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q30",
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-30-M1",
+      "question": "During the field-oriented mixed-science exercise, apply the relevant principle. Methane reacts with chlorine in sunlight mainly by:",
+      "options": [
+        "addition across a double bond",
+        "substitution",
+        "neutralisation",
+        "polymer hydrolysis"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q31",
+      "subject": "Chemistry",
+      "chapter": "Functional Groups",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-31-M2",
+      "question": "During the preliminary concept audit, apply the relevant principle. Tollens' reagent is commonly used to test for:",
+      "options": [
+        "alkanes",
+        "ethers",
+        "aldehydes",
+        "sodium chloride"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q32",
+      "subject": "Chemistry",
+      "chapter": "Polymers and Materials",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-32-M3",
+      "question": "During the case-based experimental briefing, apply the relevant principle. A thermoplastic can usually be:",
+      "options": [
+        "set irreversibly on first heating",
+        "converted into an element",
+        "melted only at absolute zero",
+        "softened and remoulded repeatedly by heating"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q33",
+      "subject": "Chemistry",
+      "chapter": "Environmental and Everyday Chemistry",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-33-M4",
+      "question": "During the cross-concept reasoning check, apply the relevant principle. Excess nitrate and phosphate fertiliser runoff can cause:",
+      "options": [
+        "eutrophication",
+        "ozone formation in the stratosphere",
+        "nuclear fission",
+        "metal refining"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q34",
+      "subject": "Biology",
+      "chapter": "Cell Biology",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-34-M5",
+      "question": "During the integrated mixed-science exercise, apply the relevant principle. Which cell structure is most directly responsible for selective control of material movement?",
+      "options": [
+        "mitochondrion",
+        "plasma membrane",
+        "ribosome",
+        "nucleus"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q35",
+      "subject": "Biology",
+      "chapter": "Biomolecules and Enzymes",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-35-M1",
+      "question": "During the laboratory-style concept audit, apply the relevant principle. Which biomolecule is most closely associated with amino acids?",
+      "options": [
+        "starch",
+        "lipids",
+        "proteins",
+        "DNA"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q36",
+      "subject": "Biology",
+      "chapter": "Cell Division and Genetics",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-36-M2",
+      "question": "During the applied experimental briefing, apply the relevant principle. Meiosis reduces chromosome number by half and helps generate:",
+      "options": [
+        "identical body cells only",
+        "no gametes",
+        "double the chromosome number in every product",
+        "genetic variation"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q37",
+      "subject": "Biology",
+      "chapter": "Classification",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-37-M3",
+      "question": "During the data-led reasoning check, apply the relevant principle. Which major group is best described as mostly unicellular eukaryotes?",
+      "options": [
+        "Protists",
+        "Bacteria",
+        "Fungi",
+        "Plants"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q38",
+      "subject": "Biology",
+      "chapter": "Plant Transport",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-38-M4",
+      "question": "During the comparative science review, apply the relevant principle. Which plant structure or process is most directly associated with large surface area for absorption?",
+      "options": [
+        "xylem",
+        "root hairs",
+        "phloem",
+        "stomata"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q39",
+      "subject": "Biology",
+      "chapter": "Photosynthesis and Respiration",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-39-M5",
+      "question": "During the analytical concept audit, apply the relevant principle. ATP functions primarily as a cell's:",
+      "options": [
+        "hereditary chromosome",
+        "cell-wall polymer",
+        "immediate energy-transfer molecule",
+        "digestive organ"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q40",
+      "subject": "Biology",
+      "chapter": "Plant Reproduction",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-40-M1",
+      "question": "During the field-oriented experimental briefing, apply the relevant principle. Which term matches this description: transfer of pollen from anther to stigma?",
+      "options": [
+        "fertilisation",
+        "seed",
+        "vegetative propagation",
+        "pollination"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q41",
+      "subject": "Biology",
+      "chapter": "Human Digestion and Nutrition",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-41-M2",
+      "question": "During the preliminary mixed-science exercise, apply the relevant principle. Which digestive component digests proteins in the acidic stomach?",
+      "options": [
+        "pepsin",
+        "salivary amylase",
+        "bile",
+        "pancreatic enzymes"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q42",
+      "subject": "Biology",
+      "chapter": "Respiration and Circulation",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-42-M3",
+      "question": "During the case-based science review, apply the relevant principle. Which structure or component most directly pumps oxygenated blood into the systemic circulation?",
+      "options": [
+        "alveoli",
+        "left ventricle",
+        "haemoglobin",
+        "arteries"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q43",
+      "subject": "Biology",
+      "chapter": "Excretion and Homeostasis",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-43-M4",
+      "question": "During the cross-concept concept audit, apply the relevant principle. Which organ, structure or hormone most directly converts toxic ammonia into urea?",
+      "options": [
+        "nephron",
+        "glomerulus",
+        "liver",
+        "ADH"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q44",
+      "subject": "Biology",
+      "chapter": "Nervous and Endocrine Systems",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-44-M5",
+      "question": "During the integrated experimental briefing, apply the relevant principle. Which structure or hormone most directly prepares the body for an acute fight-or-flight response?",
+      "options": [
+        "neuron",
+        "reflex arc",
+        "cerebellum",
+        "adrenaline"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q45",
+      "subject": "Biology",
+      "chapter": "Human Reproduction",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-45-M1",
+      "question": "During the laboratory-style mixed-science exercise, apply the relevant principle. Which term is most closely associated with male gamete?",
+      "options": [
+        "sperm",
+        "ovum",
+        "oviduct",
+        "placenta"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q46",
+      "subject": "Biology",
+      "chapter": "Health, Disease and Immunity",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-46-M2",
+      "question": "During the applied science review, apply the relevant principle. Which answer correctly matches the clue: treat susceptible bacterial infections but not viral infections?",
+      "options": [
+        "vaccination",
+        "antibiotics",
+        "female Anopheles mosquito",
+        "vitamin C deficiency"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q47",
+      "subject": "Biology",
+      "chapter": "Microbiology and Biotechnology",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-47-M3",
+      "question": "During the data-led concept audit, apply the relevant principle. Which process or biological tool small circular DNA often used as a genetic vector?",
+      "options": [
+        "yeast fermentation",
+        "Rhizobium",
+        "plasmid",
+        "PCR"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q48",
+      "subject": "Biology",
+      "chapter": "Ecology",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-48-M4",
+      "question": "During the comparative reasoning check, apply the relevant principle. Which ecological term raises persistent pollutant concentration at higher trophic levels?",
+      "options": [
+        "producer",
+        "decomposer",
+        "food web",
+        "biomagnification"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q49",
+      "subject": "Biology",
+      "chapter": "Evolution",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-49-M5",
+      "question": "During the analytical mixed-science exercise, apply the relevant principle. Camouflage that improves survival in a habitat is an example of:",
+      "options": [
+        "adaptation",
+        "digestion",
+        "fertilisation",
+        "artificial lighting"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-SCI-B01-T001-Q50",
+      "subject": "Biology",
+      "chapter": "Conservation Biology",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "science-50-M1",
+      "question": "During the field-oriented science review, apply the relevant principle. Which conservation term protects species within their natural habitats?",
+      "options": [
+        "ex situ conservation",
+        "in situ conservation",
+        "endangered species",
+        "invasive alien species"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    }
+  ]
+}

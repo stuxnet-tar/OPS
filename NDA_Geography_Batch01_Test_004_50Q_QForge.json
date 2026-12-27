@@ -1,0 +1,1067 @@
+{
+  "version": 1,
+  "id": "nda-geography-variety-b01-test-004-2026",
+  "title": "NDA Geography Variety Mock — Batch 01 Test 004",
+  "subject": "Geography",
+  "durationMinutes": 45,
+  "marking": {
+    "correct": 4,
+    "incorrect": -1.333333,
+    "unattended": 0
+  },
+  "settings": {
+    "lockAfterCheck": true
+  },
+  "questions": [
+    {
+      "id": "NDA-GEO-B01-T004-Q01",
+      "subject": "Geography",
+      "chapter": "Earth and Coordinates",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "longitude-minutes",
+      "question": "During the comparative geospatial exercise, the following geographic inference is required. A ship moves due east through 37.5° of longitude. By how many minutes should local solar time be advanced?",
+      "options": [
+        "75 minutes",
+        "225 minutes",
+        "165 minutes",
+        "150 minutes"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q02",
+      "subject": "Geography",
+      "chapter": "Earth and Coordinates",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "date-line-westward",
+      "question": "During the analytical atlas review, the following geographic inference is required. A traveller crosses the International Date Line westward. What calendar adjustment is normally made?",
+      "options": [
+        "Add one day",
+        "Subtract one day",
+        "Add twelve hours only",
+        "Make no change"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q03",
+      "subject": "Geography",
+      "chapter": "Earth–Sun Relations",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "june-solstice",
+      "question": "During the field-based terrain briefing, the following geographic inference is required. During the June solstice, the noon Sun is directly overhead closest to:",
+      "options": [
+        "0°",
+        "23½°N",
+        "23½°S",
+        "66½°N"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q04",
+      "subject": "Geography",
+      "chapter": "Cartography",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "ground-to-map-length",
+      "question": "At a scale of 1 cm to 3 km, a road 24 km long should measure:",
+      "options": [
+        "72 cm",
+        "6 cm",
+        "8 cm",
+        "80 cm"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q05",
+      "subject": "Geography",
+      "chapter": "Cartography",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "closed-contours-hill",
+      "question": "During the synoptic geospatial exercise, the following geographic inference is required. Closed concentric contours with elevations increasing inward represent:",
+      "options": [
+        "a depression without hachures",
+        "a river delta",
+        "a uniform coastal plain",
+        "a hill"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q06",
+      "subject": "Geography",
+      "chapter": "Human Geography",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "physiological-density",
+      "question": "During the cross-map atlas review, the following geographic inference is required. Physiological density compares total population with:",
+      "options": [
+        "area of arable land",
+        "total political area",
+        "number of urban settlements",
+        "length of transport routes"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q07",
+      "subject": "Geography",
+      "chapter": "Human Geography",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "dependency-ratio",
+      "question": "In a population, 24% are children, 9% are elderly and the rest are working-age. The dependency ratio is closest to:",
+      "options": [
+        "33%",
+        "49.25%",
+        "203.03%",
+        "50.75%"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q08",
+      "subject": "Geography",
+      "chapter": "Climatology",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "temperature-inversion",
+      "question": "During the regional field-report audit, the following geographic inference is required. A temperature inversion occurs when:",
+      "options": [
+        "temperature falls at the normal lapse rate",
+        "air pressure increases upward",
+        "air temperature increases with height through a layer",
+        "humidity becomes exactly zero"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q09",
+      "subject": "Geography",
+      "chapter": "Climatology",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "warming-rh",
+      "question": "During the applied geospatial exercise, the following geographic inference is required. If unsaturated air is warmed without adding water vapour, its relative humidity normally:",
+      "options": [
+        "increases to 100%",
+        "remains exactly unchanged",
+        "becomes equal to air pressure",
+        "decreases"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q10",
+      "subject": "Geography",
+      "chapter": "Climatology",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "sea-breeze",
+      "question": "During the data-led atlas review, the following geographic inference is required. A daytime sea breeze develops because:",
+      "options": [
+        "land heats faster, creating relatively lower pressure over land",
+        "the sea heats faster than land",
+        "Coriolis force vanishes over the sea",
+        "air pressure cannot change over land"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q11",
+      "subject": "Geography",
+      "chapter": "Climatology",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "westerlies-direction",
+      "question": "During the comparative map-room check, the following geographic inference is required. The prevailing mid-latitude westerlies generally move from:",
+      "options": [
+        "east to west",
+        "west to east",
+        "pole to equator without deflection",
+        "sea to land only during daytime"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q12",
+      "subject": "Geography",
+      "chapter": "Climatology",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "tropical-cyclone-rotation",
+      "question": "During the analytical field-report audit, the following geographic inference is required. Viewed from above, a tropical cyclone in the Northern Hemisphere normally rotates:",
+      "options": [
+        "clockwise",
+        "without rotation",
+        "anticlockwise",
+        "alternately clockwise and anticlockwise each hour"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q13",
+      "subject": "Geography",
+      "chapter": "Indian Climate",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "monsoon-arabian-branch",
+      "question": "During the field-based geospatial exercise, the following geographic inference is required. The very heavy windward rainfall on the Western Ghats is chiefly produced by:",
+      "options": [
+        "the winter northeast monsoon",
+        "cold Labrador Current",
+        "descending air on the western slope",
+        "orographic uplift of the Arabian Sea branch"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q14",
+      "subject": "Geography",
+      "chapter": "Oceanography",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "current-fog",
+      "question": "During the preliminary terrain briefing, the following geographic inference is required. Dense fog is likely where warm moist air passes over:",
+      "options": [
+        "a cold ocean current",
+        "a hotter land surface",
+        "a warm current of equal temperature",
+        "a dry subtropical high with no moisture"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q15",
+      "subject": "Geography",
+      "chapter": "Oceanography",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "funnel-estuary-tide",
+      "question": "During the synoptic map-room check, the following geographic inference is required. A funnel-shaped estuary can produce an unusually large tidal range because the incoming tide is:",
+      "options": [
+        "converted entirely into groundwater",
+        "constricted and amplified",
+        "blocked by Coriolis force",
+        "unaffected by coastal shape"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q16",
+      "subject": "Geography",
+      "chapter": "Oceanography",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "subtropical-salinity",
+      "question": "During the cross-map field-report audit, the following geographic inference is required. High open-ocean surface salinity is commonly found in subtropical belts where:",
+      "options": [
+        "precipitation greatly exceeds evaporation",
+        "large rivers dominate every coastline",
+        "evaporation exceeds precipitation",
+        "sea ice melts throughout the year"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q17",
+      "subject": "Geography",
+      "chapter": "Geomorphology",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "plate-spreading-rate",
+      "question": "Two points on opposite sides of a ridge separate at 6 cm/year. In 9 million years, the added separation is about:",
+      "options": [
+        "27 km",
+        "15 km",
+        "540 km",
+        "54 km"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q18",
+      "subject": "Geography",
+      "chapter": "Geomorphology",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "epicentre-definition",
+      "question": "During the regional terrain briefing, the following geographic inference is required. The epicentre of an earthquake is:",
+      "options": [
+        "the point on Earth's surface vertically above the focus",
+        "the deepest point in the ocean",
+        "the boundary between crust and mantle",
+        "the station recording the smallest waves"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q19",
+      "subject": "Geography",
+      "chapter": "Geomorphology",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "metamorphism",
+      "question": "During the applied map-room check, the following geographic inference is required. Metamorphic rock forms when pre-existing rock is changed mainly by:",
+      "options": [
+        "evaporation of seawater only",
+        "heat, pressure and chemically active fluids without complete melting",
+        "complete melting followed by cooling",
+        "deposition without compaction"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q20",
+      "subject": "Geography",
+      "chapter": "Geomorphology",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "oxidation-weathering",
+      "question": "During the data-led field-report audit, the following geographic inference is required. Reddish-brown staining in iron-bearing rock commonly indicates:",
+      "options": [
+        "frost wedging",
+        "solution of pure quartz",
+        "oxidation",
+        "river deposition"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q21",
+      "subject": "Geography",
+      "chapter": "Fluvial Geomorphology",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "natural-levee",
+      "question": "During the comparative atlas review, the following geographic inference is required. Natural levees beside a river channel form mainly by:",
+      "options": [
+        "glacial plucking",
+        "wave refraction",
+        "solution of limestone below ground",
+        "deposition of coarser flood sediment near the channel"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q22",
+      "subject": "Geography",
+      "chapter": "Drainage Patterns",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "drainage-dendritic",
+      "question": "During the analytical terrain briefing, the following geographic inference is required. Which drainage pattern is most likely where channels show uniform rock without strong structural control?",
+      "options": [
+        "Dendritic",
+        "Trellis",
+        "Radial",
+        "Rectangular"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q23",
+      "subject": "Geography",
+      "chapter": "Soils",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "eluviation",
+      "question": "During the field-based map-room check, the following geographic inference is required. Eluviation is the process by which fine material and dissolved substances are:",
+      "options": [
+        "deposited in a delta",
+        "washed out of an upper soil horizon",
+        "melted into magma",
+        "raised by faulting"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q24",
+      "subject": "Geography",
+      "chapter": "Hydrology",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "water-table",
+      "question": "During the preliminary geospatial exercise, the following geographic inference is required. The water table is the upper surface of the zone where:",
+      "options": [
+        "all pores contain only air",
+        "magma begins",
+        "soil and rock pores are saturated",
+        "surface runoff becomes seawater"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q25",
+      "subject": "Geography",
+      "chapter": "Geospatial Techniques",
+      "type": "Single correct",
+      "difficulty": "NDA standard",
+      "patternId": "gps-trilateration",
+      "question": "During the synoptic atlas review, the following geographic inference is required. A GPS receiver estimates its position mainly from:",
+      "options": [
+        "ocean-current speed",
+        "magnetic declination at one station only",
+        "the colour of visible clouds",
+        "distances inferred from timed signals sent by multiple satellites"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q26",
+      "subject": "Geography",
+      "chapter": "World Drainage",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "world-rivers-M2",
+      "question": "Identify the river from these two clues — source region: the Swiss Alps; outlet: North Sea.",
+      "options": [
+        "Rhine",
+        "Nile",
+        "Amazon",
+        "Yangtze"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q27",
+      "subject": "Geography",
+      "chapter": "World Relief",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "world-mountains-M3",
+      "question": "During the integrated map-room check, the following geographic inference is required. Which mountain system–tectonic or landform character pair is correctly matched?",
+      "options": [
+        "Andes — a major Cordilleran mountain system",
+        "Himalayas — young fold mountains formed by continental collision",
+        "Alps — young fold mountains",
+        "Appalachians — a fold mountain system"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q28",
+      "subject": "Geography",
+      "chapter": "World Relief",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "plateaus-deserts-M4",
+      "question": "A map note labels Deccan Plateau. Which description of its distinguishing feature is accurate?",
+      "options": [
+        "a major source region for Brazilian rivers",
+        "the Grand Canyon",
+        "the Deccan Traps",
+        "headwaters of the Blue Nile"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q29",
+      "subject": "Geography",
+      "chapter": "Map-based Geography",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "straits-M5",
+      "question": "Which strait fits all three clues: Persian Gulf and Gulf of Oman; Iran and the Arabian Peninsula; and strategic oil-shipping chokepoint?",
+      "options": [
+        "Bab-el-Mandeb",
+        "Bering Strait",
+        "Bosporus",
+        "Strait of Hormuz"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q30",
+      "subject": "Geography",
+      "chapter": "World Political Geography",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "countries-M1",
+      "question": "Which capital is correctly associated with Mongolia?",
+      "options": [
+        "Ulaanbaatar",
+        "Lima",
+        "Oslo",
+        "Hanoi"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q31",
+      "subject": "Geography",
+      "chapter": "World Climatology",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "world-climates-M2",
+      "question": "Identify the climate type from these two clues — typical location: western continental margins around 30°–45° latitude; rainfall–temperature regime: dry summers and winter rainfall.",
+      "options": [
+        "Marine west-coast climate",
+        "Mediterranean climate",
+        "Humid subtropical climate",
+        "Steppe climate"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q32",
+      "subject": "Geography",
+      "chapter": "Biogeography",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "biomes-M3",
+      "question": "During the analytical geospatial exercise, the following geographic inference is required. Which biome–vegetation pair is correctly matched?",
+      "options": [
+        "Taiga — mosses, lichens and low shrubs",
+        "Montane biome — vertical vegetation belts",
+        "Temperate deciduous forest — broad-leaved trees that shed leaves",
+        "Savanna — salt-tolerant trees with specialised roots"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q33",
+      "subject": "Geography",
+      "chapter": "Physiography of India",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "india-physiography-M4",
+      "question": "A map note labels Khadar. Which description of its diagnostic feature is accurate?",
+      "options": [
+        "strong orographic influence on southwest monsoon rain",
+        "cut across by major east-flowing rivers",
+        "extensive basalt in its northwestern part",
+        "generally high fertility"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q34",
+      "subject": "Geography",
+      "chapter": "Indian Mountain Passes",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "india-passes-M5",
+      "question": "Which pass or gap fits all three clues: Kerala and Tamil Nadu lowlands; between the Nilgiri and Anaimalai hills; and a major break in the Western Ghats?",
+      "options": [
+        "Palghat Gap",
+        "Bhor Ghat",
+        "Thal Ghat",
+        "Zoji La"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q35",
+      "subject": "Geography",
+      "chapter": "Drainage of India",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "india-rivers-M1",
+      "question": "Which source is correctly associated with Kaveri?",
+      "options": [
+        "the Aravalli region",
+        "Talakaveri in the Brahmagiri hills",
+        "the Bhagirathi from the Gangotri glacier system",
+        "Yamunotri glacier"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q36",
+      "subject": "Geography",
+      "chapter": "Lakes and Wetlands",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "india-lakes-M2",
+      "question": "Identify the lake or wetland from these two clues — location: Rajasthan; water-body type: managed freshwater wetland.",
+      "options": [
+        "Wular Lake",
+        "Sambhar Lake",
+        "Keoladeo wetland",
+        "Chilika Lake"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q37",
+      "subject": "Geography",
+      "chapter": "Soils of India",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "india-soils-M3",
+      "question": "During the integrated atlas review, the following geographic inference is required. Which soil type–key property pair is correctly matched?",
+      "options": [
+        "Black soil — iron compounds give a red colour and nitrogen is often low",
+        "Laterite soil — strong leaching under alternating wet and dry conditions",
+        "Saline and alkaline soil — low humus and frequent salt accumulation",
+        "Alluvial soil — mixture of sand, silt and clay with regional variation"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q38",
+      "subject": "Geography",
+      "chapter": "Agriculture of India",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "india-crops-M4",
+      "question": "A map note labels Wheat. Which description of its soil or agronomic clue is accurate?",
+      "options": [
+        "fertile, well-drained plains",
+        "sandy or light soils in dry regions",
+        "deep fertile soil",
+        "black soil is especially suitable"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q39",
+      "subject": "Geography",
+      "chapter": "Water Resources",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "irrigation-M5",
+      "question": "Which water-management method fits all three clues: undulating hard-rock peninsular terrain; stores seasonal runoff in local depressions; and traditionally important in southern India?",
+      "options": [
+        "Drip irrigation",
+        "Tank irrigation",
+        "Sprinkler irrigation",
+        "Watershed management"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q40",
+      "subject": "Geography",
+      "chapter": "Mineral Resources",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "india-minerals-M1",
+      "question": "Which major occurrence is correctly associated with Mica?",
+      "options": [
+        "Damodar valley and other Gondwana basins",
+        "Neyveli and some younger sedimentary basins",
+        "Koderma–Gaya–Hazaribagh and parts of Andhra Pradesh",
+        "Mumbai High, Assam and sedimentary basins"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q41",
+      "subject": "Geography",
+      "chapter": "Industry and Energy",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "india-industry-M2",
+      "question": "Identify the industrial or energy centre from these two clues — location factor: humid coastal setting, market, labour and port links; state or basin: Maharashtra.",
+      "options": [
+        "Ahmedabad textile centre",
+        "Bengaluru technology cluster",
+        "Jamnagar refining complex",
+        "Mumbai–Pune cotton-textile belt"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q42",
+      "subject": "Geography",
+      "chapter": "Transport Geography",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "india-ports-M3",
+      "question": "During the analytical map-room check, the following geographic inference is required. Which port–coast or water body pair is correctly matched?",
+      "options": [
+        "Kochi Port — Arabian Sea and backwater entrance",
+        "V.O. Chidambaranar Port — Bay of Bengal",
+        "Visakhapatnam Port — Bay of Bengal",
+        "Mumbai Port — Bay of Bengal"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q43",
+      "subject": "Geography",
+      "chapter": "Political Map of India",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "india-states-M4",
+      "question": "A map note labels Madhya Pradesh. Which description of its boundary or coastal clue is accurate?",
+      "options": [
+        "Bangladesh",
+        "a landlocked central state",
+        "Pakistan",
+        "Bhutan, China and Myanmar"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q44",
+      "subject": "Geography",
+      "chapter": "Protected Areas",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "india-national-parks-M5",
+      "question": "Which national park fits all three clues: Rajasthan; waterbirds; and managed wetland?",
+      "options": [
+        "Hemis National Park",
+        "Silent Valley National Park",
+        "Keoladeo National Park",
+        "Kaziranga National Park"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q45",
+      "subject": "Geography",
+      "chapter": "Conservation Geography",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "india-biospheres-M1",
+      "question": "Which location is correctly associated with Agasthyamalai Biosphere Reserve?",
+      "options": [
+        "West Bengal",
+        "Tamil Nadu, Kerala and Karnataka",
+        "Uttarakhand",
+        "Kerala and Tamil Nadu"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q46",
+      "subject": "Geography",
+      "chapter": "Environmental Geography",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "environment-process-M2",
+      "question": "Identify the environmental concept from these two clues — main driver: human demand on biologically productive land and water; main consequence: comparison of consumption demand with ecological capacity.",
+      "options": [
+        "Ecological footprint",
+        "Eutrophication",
+        "Biomagnification",
+        "Stratospheric ozone depletion"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q47",
+      "subject": "Geography",
+      "chapter": "Disaster Geography",
+      "type": "Single correct",
+      "difficulty": "NDA standard–advanced",
+      "patternId": "disaster-process-M3",
+      "question": "During the integrated field-report audit, the following geographic inference is required. Which hazard–warning or effect pair is correctly matched?",
+      "options": [
+        "Storm surge — temporary loss of soil strength",
+        "Tsunami — rapid sea withdrawal or unusual coastal water movement",
+        "Rain-triggered landslide — cracks, tilting trees or small rock falls",
+        "Heatwave — declining soil moisture and reservoir inflow"
+      ],
+      "answer": "B",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q48",
+      "subject": "Geography",
+      "chapter": "Integrated World Geography",
+      "type": "Single correct",
+      "difficulty": "NDA advanced",
+      "patternId": "integrated-correct-pair",
+      "question": "During the regional atlas review, the following geographic inference is required. Which river–outlet pair is geographically correct?",
+      "options": [
+        "Rhine — Aconcagua",
+        "Andes — North Sea",
+        "Rhine — North Sea",
+        "Mekong — the Swiss Alps"
+      ],
+      "answer": "C",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q49",
+      "subject": "Geography",
+      "chapter": "Environmental Geography",
+      "type": "Single correct",
+      "difficulty": "NDA advanced",
+      "patternId": "assertion-cause-effect",
+      "question": "During the applied terrain briefing, the following geographic inference is required. A regional environmental report identifies a sharp increase in chlorine- and bromine-releasing compounds. Which outcome–response combination is most defensible?",
+      "options": [
+        "No ecological effect; increase the same pressure",
+        "Only tectonic uplift; build a sea wall",
+        "Lower latitude; change the time zone",
+        "more harmful ultraviolet radiation reaches the surface; phase out ozone-depleting substances"
+      ],
+      "answer": "D",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    },
+    {
+      "id": "NDA-GEO-B01-T004-Q50",
+      "subject": "Geography",
+      "chapter": "Map Sequence and Association",
+      "type": "Single correct",
+      "difficulty": "NDA advanced",
+      "patternId": "multi-clue-map-inference",
+      "question": "During the data-led map-room check, the following geographic inference is required. A river's mapped source clue is “Talakaveri in the Brahmagiri hills”; it moves toward Bay of Bengal and is known for a river with a developed delta in Tamil Nadu. Which river is it?",
+      "options": [
+        "Kaveri",
+        "Luni",
+        "Yamuna",
+        "Narmada"
+      ],
+      "answer": "A",
+      "marks": {
+        "correct": 4,
+        "incorrect": -1.333333,
+        "unattended": 0
+      }
+    }
+  ]
+}

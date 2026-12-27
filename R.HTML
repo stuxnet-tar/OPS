@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OPS Workspace — Central Material Library</title>
+    <style>
+        /* ── reset & base ── */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        :root {
+            --bg-primary: #0b0d15;
+            --bg-secondary: #11141f;
+            --bg-card: rgba(18, 25, 45, 0.75);
+            --bg-card-hover: rgba(28, 40, 70, 0.85);
+            --border-subtle: rgba(64, 164, 255, 0.15);
+            --border-glow: rgba(64, 164, 255, 0.35);
+            --text-primary: #e8edf5;
+            --text-secondary: #8da4c8;
+            --text-muted: #5a7195;
+            --accent-blue: #40a4ff;
+            --accent-cyan: #5dd9ff;
+            --accent-purple: #8b7cf7;
+            --accent-glow: rgba(64, 164, 255, 0.08);
+            --radius: 14px;
+            --shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+            --transition: 0.2s ease;
+            --font: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+        html {
+            font-size: 16px;
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: var(--font);
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.5;
+            background-image:
+                radial-gradient(ellipse at 20% 20%, rgba(64, 164, 255, 0.04) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 80%, rgba(139, 124, 247, 0.04) 0%, transparent 60%);
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-secondary);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--accent-blue);
+            border-radius: 8px;
+        }
+
+        .container {
+            max-width: 1440px;
+            margin: 0 auto;
+        }
+
+        /* ── header ── */
+        .header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 28px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: var(--shadow);
+            margin-bottom: 28px;
+            gap: 16px;
+        }
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        .header-left .badge {
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent-cyan);
+            background: rgba(93, 217, 255, 0.12);
+            padding: 4px 12px;
+            border-radius: 100px;
+            border: 1px solid rgba(93, 217, 255, 0.2);
+        }
+        .header h1 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            background: linear-gradient(135deg, #e8edf5 0%, var(--accent-cyan) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .header h1 small {
+            font-weight: 400;
+            font-size: 0.9rem;
+            -webkit-text-fill-color: var(--text-secondary);
+            background: none;
+            margin-left: 8px;
+        }
+        .header-stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px 32px;
+            font-size: 0.85rem;
+        }
+        .header-stats .stat {
+            display: flex;
+            align-items: baseline;
+            gap: 6px;
+            color: var(--text-secondary);
+        }
+        .header-stats .stat strong {
+            color: var(--text-primary);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+        .header-stats .stat .label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--text-muted);
+        }
+
+        /* ── controls ── */
+        .controls {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 14px 20px;
+            margin-bottom: 24px;
+            padding: 0 4px;
+        }
+        .search-wrap {
+            flex: 1 1 280px;
+            position: relative;
+        }
+        .search-wrap input {
+            width: 100%;
+            padding: 12px 18px 12px 44px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 100px;
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            outline: none;
+            transition: border var(--transition), box-shadow var(--transition);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+        .search-wrap input::placeholder {
+            color: var(--text-muted);
+        }
+        .search-wrap input:focus {
+            border-color: var(--accent-blue);
+            box-shadow: 0 0 0 3px rgba(64, 164, 255, 0.15);
+        }
+        .search-wrap .icon {
+            position: absolute;
+            left: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            pointer-events: none;
+        }
+
+        .filter-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            align-items: center;
+        }
+        .filter-group .filter-btn {
+            padding: 6px 16px;
+            border-radius: 100px;
+            background: transparent;
+            border: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            cursor: pointer;
+            transition: all var(--transition);
+            font-family: var(--font);
+        }
+        .filter-group .filter-btn:hover {
+            border-color: var(--accent-blue);
+            color: var(--text-primary);
+        }
+        .filter-group .filter-btn.active {
+            background: var(--accent-blue);
+            border-color: var(--accent-blue);
+            color: #fff;
+            box-shadow: 0 0 20px rgba(64, 164, 255, 0.2);
+        }
+
+        .sort-group {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .sort-group select {
+            padding: 6px 14px 6px 12px;
+            border-radius: 100px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+            font-family: var(--font);
+            outline: none;
+            cursor: pointer;
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+        .sort-group select:focus {
+            border-color: var(--accent-blue);
+        }
+        .sort-group select option {
+            background: var(--bg-secondary);
+            color: var(--text-primary);
+        }
+
+        /* ── file grid ── */
+        .file-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 18px;
+            margin-top: 8px;
+        }
+
+        /* ── file card ── */
+        .file-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius);
+            padding: 18px 20px 16px;
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            transition: all var(--transition);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+        }
+        .file-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent-blue), transparent);
+            opacity: 0;
+            transition: opacity var(--transition);
+        }
+        .file-card:hover {
+            background: var(--bg-card-hover);
+            border-color: var(--border-glow);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+        }
+        .file-card:hover::before {
+            opacity: 1;
+        }
+
+        .file-card .card-top {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .file-card .card-icon {
+            font-size: 1.6rem;
+            line-height: 1;
+            flex-shrink: 0;
+            width: 36px;
+            text-align: center;
+        }
+        .file-card .card-info {
+            flex: 1;
+            min-width: 0;
+        }
+        .file-card .card-name {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            word-break: break-word;
+            line-height: 1.3;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        .file-card .card-meta {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 4px 10px;
+            margin-top: 4px;
+            font-size: 0.7rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+        .file-card .card-meta .type-badge {
+            background: rgba(64, 164, 255, 0.1);
+            padding: 1px 10px;
+            border-radius: 100px;
+            border: 1px solid rgba(64, 164, 255, 0.1);
+            color: var(--accent-cyan);
+            font-weight: 600;
+        }
+        .file-card .card-meta .cat-badge {
+            color: var(--text-secondary);
+        }
+        .file-card .card-filename {
+            font-size: 0.65rem;
+            color: var(--text-muted);
+            margin-top: 4px;
+            word-break: break-all;
+            font-family: 'Consolas', monospace;
+            opacity: 0.7;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .file-card .card-actions {
+            margin-top: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 12px;
+            flex-wrap: wrap;
+        }
+        .file-card .btn-open {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 18px;
+            border-radius: 100px;
+            background: var(--accent-blue);
+            border: none;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.75rem;
+            font-family: var(--font);
+            cursor: pointer;
+            transition: all var(--transition);
+            letter-spacing: 0.02em;
+        }
+        .file-card .btn-open:hover {
+            background: #2d8cff;
+            transform: scale(1.02);
+            box-shadow: 0 0 24px rgba(64, 164, 255, 0.3);
+        }
+        .file-card .btn-open:active {
+            transform: scale(0.97);
+        }
+
+        .file-card .btn-download {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 18px;
+            border-radius: 100px;
+            background: var(--accent-purple);
+            border: none;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.75rem;
+            font-family: var(--font);
+            cursor: pointer;
+            transition: all var(--transition);
+            letter-spacing: 0.02em;
+        }
+        .file-card .btn-download:hover {
+            background: #7a6ae6;
+            transform: scale(1.02);
+            box-shadow: 0 0 24px rgba(139, 124, 247, 0.3);
+        }
+        .file-card .btn-download:active {
+            transform: scale(0.97);
+        }
+
+        /* ── empty state ── */
+        .empty-state {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 60px 20px;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+        .empty-state .icon {
+            font-size: 3rem;
+            display: block;
+            margin-bottom: 16px;
+        }
+
+        /* ── category header ── */
+        .category-section {
+            margin-top: 32px;
+        }
+        .category-section:first-of-type {
+            margin-top: 0;
+        }
+        .category-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            padding: 8px 4px 12px 4px;
+            border-bottom: 1px solid var(--border-subtle);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .category-title .count {
+            font-size: 0.7rem;
+            font-weight: 400;
+            color: var(--text-muted);
+            background: var(--bg-card);
+            padding: 0 10px;
+            border-radius: 100px;
+            border: 1px solid var(--border-subtle);
+        }
+
+        /* ── responsive ── */
+        @media (max-width: 768px) {
+            body {
+                padding: 12px;
+            }
+            .header {
+                padding: 16px 18px;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 12px;
+            }
+            .header-left {
+                flex-wrap: wrap;
+            }
+            .header h1 {
+                font-size: 1.3rem;
+            }
+            .header h1 small {
+                display: block;
+                margin-left: 0;
+                font-size: 0.8rem;
+            }
+            .header-stats {
+                gap: 10px 20px;
+                font-size: 0.8rem;
+                justify-content: space-between;
+            }
+            .controls {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 12px;
+            }
+            .search-wrap {
+                flex: 1 1 auto;
+            }
+            .filter-group {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .sort-group {
+                justify-content: center;
+            }
+            .file-grid {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+            .file-card .card-name {
+                font-size: 0.9rem;
+            }
+            .file-card .card-actions {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .file-card .btn-open,
+            .file-card .btn-download {
+                justify-content: center;
+            }
+        }
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .file-grid {
+                grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            }
+        }
+
+        .hidden {
+            display: none !important;
+        }
+        .text-ellipsis {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container" id="app">
+        <!-- HEADER -->
+        <header class="header">
+            <div class="header-left">
+                <div>
+                    <h1>
+                        OPS WORKSPACE
+                        <small>Central Material Library</small>
+                    </h1>
+                </div>
+                <span class="badge">v2.1</span>
+            </div>
+            <div class="header-stats" id="statsContainer">
+                <div class="stat"><strong id="statTotal">0</strong> <span class="label">Files</span></div>
+                <div class="stat"><strong id="statPdf">0</strong> <span class="label">PDF</span></div>
+                <div class="stat"><strong id="statHtml">0</strong> <span class="label">Programs</span></div>
+                <div class="stat"><strong id="statJson">0</strong> <span class="label">Data</span></div>
+                <div class="stat"><strong id="statOther">0</strong> <span class="label">Other</span></div>
+            </div>
+        </header>
+
+        <!-- CONTROLS -->
+        <div class="controls">
+            <div class="search-wrap">
+                <span class="icon">&#128269;</span>
+                <input type="text" id="searchInput" placeholder="Search OPS materials by name, type, category..." />
+            </div>
+            <div class="filter-group" id="filterGroup">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="pdf">PDF</button>
+                <button class="filter-btn" data-filter="html">HTML</button>
+                <button class="filter-btn" data-filter="json">JSON</button>
+                <button class="filter-btn" data-filter="zip">ZIP</button>
+                <button class="filter-btn" data-filter="other">Other</button>
+            </div>
+            <div class="sort-group">
+                <select id="sortSelect">
+                    <option value="name-asc">A &rarr; Z</option>
+                    <option value="name-desc">Z &rarr; A</option>
+                    <option value="type">File Type</option>
+                    <option value="category">Category</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- FILE GRID -->
+        <div id="fileGridContainer"></div>
+    </div>
+
+    <script>
+        // ════════════════════════════════════════════════════════════════
+        //  FILE REGISTRY — Add / edit files here.
+        //  Each entry must have: name, filename, path, type, category.
+        //  Path should be relative to this HTML file (e.g. "foo.pdf").
+        //  Categories are auto-detected from filename patterns, but you can
+        //  override by setting category explicitly.
+        // ════════════════════════════════════════════════════════════════
+
+        // Helper to generate display name from filename (remove extension, replace underscores/dashes)
+        function displayNameFromFilename(filename) {
+            let name = filename.replace(/\.[^.]+$/, ''); // remove extension
+            name = name.replace(/[_-]/g, ' '); // replace underscores/dashes with spaces
+            name = name.replace(/\s+/g, ' ').trim();
+            // Capitalize each word
+            return name.replace(/\w\S*/g, (w) => w.charAt(0).toUpperCase() + w.substr(1).toLowerCase());
+        }
+
+        // Auto-categorize based on filename
+        function inferCategory(filename, type) {
+            const lower = filename.toLowerCase();
+            if (type === 'PDF') {
+                if (lower.includes('answer_key') || lower.includes('answer key')) return 'Answer Keys';
+                return 'Study Material';
+            }
+            if (type === 'HTML') return 'OPS Programs';
+            if (type === 'JSON') return 'Question Banks';
+            if (type === 'ZIP') return 'Archives';
+            return 'Other';
+        }
+
+        // ─── Build the file list ──────────────────────────────────────
+
+        // 1. All PDFs (math notes, worksheets, answer keys) – we'll manually list them from the directory
+        const pdfFilenames = [
+            "3-D DIMENSIONAL GEOMETRY DPP.pdf",
+            "ANUJ SIR MODULE FOUNDATION.pdf",
+            "BINOMIAL THEOREM COMPLETE.pdf",
+            "caculus Test 2.pdf",
+            "CARTESIAN SYSTEM COMPLETE.pdf",
+            "CIRCLE COMPLETE.pdf",
+            "CIRCLE DPP WITH SOL.pdf",
+            "COMPLEX NUMBERS DPP.pdf",
+            "definite integration DPP-1.pdf",
+            "DETERMINANTS WITH SOLUTION.pdf",
+            "differentiation DPP-1.pdf",
+            "differentiation DPP-2.pdf",
+            "differentiation DPP-3.pdf",
+            "differentiation DPP-4.pdf",
+            "differentiation DPP-5.pdf",
+            "DIRECT & INDIRECT.pdf",
+            "Electricity Worksheet.pdf",
+            "ELLIPSE COMPLETE.pdf",
+            "HYPERBOLA COMPLETE.pdf",
+            "Indefinite integration DPP-2.pdf",
+            "Indefinite integration DPP-3.pdf",
+            "Indefinite integration DPP-4.pdf",
+            "Inequalities & Logarithm - 1.pdf",
+            "INVERSE TRIGONOMETRY DPP.pdf",
+            "limit conti and differ. TEST 2.pdf",
+            "Limit Test 1 (1).pdf",
+            "Limit Test 1.pdf",
+            "LWS NISHKARSH OFFLINE MATHS BOOKLET-1 F 2026-1 NDA.pdf",
+            "MATRICES WITH SOLUTION.pdf",
+            "MODULE SOLANKI SIR- 2.pdf",
+            "Motion Worksheet.pdf",
+            "NISHKARSH BATCH SOLUTION MODULE.pdf",
+            "PARABOLA COMPLETE.pdf",
+            "Parts Of Speech.pdf",
+            "Passive Voice.pdf",
+            "PERMUTATION & COMBINATION DPP.pdf",
+            "PROPERTIES OF TRIANGLE COMPLETE.pdf",
+            "Quadratic Equation - 1 (1).pdf",
+            "Quadratic Equation - 1.pdf",
+            "QUADRATIC EQUN-25 (2).pdf",
+            "RELATION COMPLETE DPP-.pdf",
+            "RELATION DPP WITHOUT SOLUTION.pdf",
+            "SEQUENCE & SERIES- complete.pdf",
+            "Sequence and Series DPP-1.pdf",
+            "SETS COMPLETE DPP-.pdf",
+            "STATISTICS DPP WITH SOLUTION.pdf",
+            "STRAIGHT LINE COMPLETE.pdf",
+            "STRAIGHT LINE DPP WITH SOL.pdf",
+            "SURPRIZE TEST.pdf",
+            "T-RATIOS & IDENTITIES DPP WITH SOL.pdf",
+            "Test 3.pdf",
+            "Test Complex Numbers-2.pdf",
+            "Test Inequalities & Logarithm-2.pdf",
+            "TEST-1 INEQUALITIES, LOGARITHM.pdf",
+            "TEST-3.pdf",
+            "Test-Binomial Theorem , Permutation & Combination.pdf",
+            "Test-Binomial Theorem-1.pdf",
+            "Test-Binomial Theorem-2.pdf",
+            "Test-Combination-.pdf",
+            "Test-Complex Numbers-1.pdf",
+            "Test-Matrices & Determinants-1.pdf",
+            "Test-Matrices & Determinants-2.pdf",
+            "Test-Matrices & Determinants-3.pdf",
+            "Test-Permutation & Combination-2.pdf",
+            "Test-Permutation.pdf",
+            "Test-Sets & Relation-1.pdf",
+            "Test-Sets & Relation-2.pdf",
+            "Test-T-Ratios & Identities-1.pdf",
+            "Test-T-ratios & Identities-2.pdf",
+            "Test-T-ratios & Identities-3.pdf",
+            "Time & Tense.pdf",
+            "TRIGONOMETRIC EQUATIONS COMPLETE.pdf",
+            "Trogonometry (1).pdf",
+            "Trogonometry.pdf",
+            "Unit 1 - Foundation Mathematics (Compared).pdf",
+            "VECTOR DPP WITH SOL.pdf",
+            "VECTOR DPP-(7-3-26) WITH SOL.pdf"
+        ];
+
+        // Answer keys PDFs
+        const answerKeyFilenames = [
+            "NDA_NA_II_2015_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_II_2016_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_II_2017_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_II_2018_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_II_2019_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_II_2021_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_II_2022_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_II_2023_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_II_2024_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_II_2025_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_I_2015_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_I_2016_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_I_2017_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_I_2018_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_I_2019_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_I_2021_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_I_2022_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_I_2023_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_I_2024_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_I_2025_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_I_2026_Maths_GAT_Answer_Key_Series_A.pdf",
+            "NDA_NA_I_II_2020_Maths_GAT_Answer_Key_Series_A.pdf"
+        ];
+
+        // 2. HTML files (OPS Programs)
+        const htmlFilenames = [
+            "1-OS-W.html", "11-TRACKER-GAT-2000TPCS.html", "12-TRACKER-GAT-700TPCS.html",
+            "13-OPS-Z.html", "14-OPS-A.html", "2-OS-A.html", "20-OS-F.html", "21-OS-CODEVIEW.html",
+            "3-OS-B.html", "32-OPS-Y-ENC.html", "33-OS-Y-ENC.html", "34.html", "36-OS-G-ENC.html",
+            "37-Q-M-ENC.html", "4-Q-A.html", "5-Q-B.html", "6-Q-C.html", "15-OS-AES-GCM.html",
+            "23-OPS-AEC-GCM.html", "30-Q-AES-GCM.html", "31.html", "38-OPS-W.html", "39-OS.html",
+            "40-OS-W.html", "41-Q-W-ENC.html", "43-Q-T.html", "44-OPS-T.html", "45-OS-T.html",
+            "7-CYBO.html", "8-CYBO.html", "9-CYBO.html", "16-OS-Y.html", "18-OS-D.html", "19.html",
+            "25.html", "26.html", "27.html", "28.html", "29.html", "35.html"
+        ];
+
+        // 3. JSON files – many series, we'll generate with loops
+
+        let jsonEntries = [];
+
+        // English Grammar Mock 01-10
+        for (let i = 1; i <= 10; i++) {
+            const num = String(i).padStart(2, '0');
+            jsonEntries.push({
+                name: `NDA English Grammar Mock ${num} (50Q)`,
+                filename: `NDA_English_Grammar_Mock_${num}_50Q_QForge.json`,
+                path: `NDA_English_Grammar_Mock_${num}_50Q_QForge.json`,
+                type: 'JSON',
+                category: 'Question Banks'
+            });
+        }
+
+        // English Batch 01-50
+        for (let i = 1; i <= 50; i++) {
+            const num = String(i).padStart(3, '0');
+            jsonEntries.push({
+                name: `NDA English Batch01 Test ${num} (50Q)`,
+                filename: `NDA_English_Batch01_Test_${num}_50Q_QForge.json`,
+                path: `NDA_English_Batch01_Test_${num}_50Q_QForge.json`,
+                type: 'JSON',
+                category: 'Question Banks'
+            });
+        }
+
+        // Geography Batch 01-50
+        for (let i = 1; i <= 50; i++) {
+            const num = String(i).padStart(3, '0');
+            jsonEntries.push({
+                name: `NDA Geography Batch01 Test ${num} (50Q)`,
+                filename: `NDA_Geography_Batch01_Test_${num}_50Q_QForge.json`,
+                path: `NDA_Geography_Batch01_Test_${num}_50Q_QForge.json`,
+                type: 'JSON',
+                category: 'Question Banks'
+            });
+        }
+
+        // Science Batch 01-50
+        for (let i = 1; i <= 50; i++) {
+            const num = String(i).padStart(3, '0');
+            jsonEntries.push({
+                name: `NDA Science Batch01 Test ${num} (50Q)`,
+                filename: `NDA_Science_Batch01_Test_${num}_50Q_QForge.json`,
+                path: `NDA_Science_Batch01_Test_${num}_50Q_QForge.json`,
+                type: 'JSON',
+                category: 'Question Banks'
+            });
+        }
+
+        // Polity 01-50
+        for (let i = 1; i <= 50; i++) {
+            const num = String(i).padStart(2, '0');
+            jsonEntries.push({
+                name: `Polity Paper ${num} (50Q)`,
+                filename: `Polity_Paper_${num}_50Q_QForge.json`,
+                path: `Polity_Paper_${num}_50Q_QForge.json`,
+                type: 'JSON',
+                category: 'Question Banks'
+            });
+        }
+
+        // Maths Full Mock 01-100
+        for (let i = 1; i <= 100; i++) {
+            const num = String(i);
+            const padded = num.padStart(2, '0');
+            const name = i === 100 ? 'NDA Maths Full Mock 100' : `NDA Maths Full Mock ${padded}`;
+            const filename = i === 100 ? 'NDA_Maths_Full_Mock_100.json' : `NDA_Maths_Full_Mock_${padded}.json`;
+            jsonEntries.push({
+                name: name,
+                filename: filename,
+                path: filename,
+                type: 'JSON',
+                category: 'Question Banks'
+            });
+        }
+
+        // Biology General Science 01-50
+        for (let i = 1; i <= 50; i++) {
+            const num = String(i).padStart(2, '0');
+            jsonEntries.push({
+                name: `Biology General Science Paper ${num} (50Q)`,
+                filename: `Biology_General_Science_Paper_${num}_50Q_QForge.json`,
+                path: `Biology_General_Science_Paper_${num}_50Q_QForge.json`,
+                type: 'JSON',
+                category: 'Question Banks'
+            });
+        }
+
+        // Chemistry 01-50
+        for (let i = 1; i <= 50; i++) {
+            const num = String(i).padStart(2, '0');
+            jsonEntries.push({
+                name: `Chemistry Paper ${num} (50Q)`,
+                filename: `Chemistry_Paper_${num}_50Q_QForge.json`,
+                path: `Chemistry_Paper_${num}_50Q_QForge.json`,
+                type: 'JSON',
+                category: 'Question Banks'
+            });
+        }
+
+        // English Paper 01-50
+        for (let i = 1; i <= 50; i++) {
+            const num = String(i).padStart(2, '0');
+            jsonEntries.push({
+                name: `English Paper ${num} (50Q)`,
+                filename: `English_Paper_${num}_50Q_QForge.json`,
+                path: `English_Paper_${num}_50Q_QForge.json`,
+                type: 'JSON',
+                category: 'Question Banks'
+            });
+        }
+
+        // Geography Advanced 01-50
+        for (let i = 1; i <= 50; i++) {
+            const num = String(i).padStart(2, '0');
+            jsonEntries.push({
+                name: `NDA Geography Advanced Test ${num} (50Q)`,
+                filename: `NDA_Geography_Advanced_Test_${num}_50Q_QForge.json`,
+                path: `NDA_Geography_Advanced_Test_${num}_50Q_QForge.json`,
+                type: 'JSON',
+                category: 'Question Banks'
+            });
+        }
+
+        // History 01-50
+        for (let i = 1; i <= 50; i++) {
+            const num = String(i).padStart(2, '0');
+            jsonEntries.push({
+                name: `History Paper ${num} (50Q)`,
+                filename: `History_Paper_${num}_50Q_QForge.json`,
+                path: `History_Paper_${num}_50Q_QForge.json`,
+                type: 'JSON',
+                category: 'Question Banks'
+            });
+        }
+
+        // Physics 01-50
+        for (let i = 1; i <= 50; i++) {
+            const num = String(i).padStart(2, '0');
+            jsonEntries.push({
+                name: `Physics Paper ${num} (50Q)`,
+                filename: `Physics_Paper_${num}_50Q_QForge.json`,
+                path: `Physics_Paper_${num}_50Q_QForge.json`,
+                type: 'JSON',
+                category: 'Question Banks'
+            });
+        }
+
+        // Advanced Full Mock 01-20 (120Q)
+        for (let i = 1; i <= 20; i++) {
+            const num = String(i).padStart(2, '0');
+            jsonEntries.push({
+                name: `NDA Advanced Full Mock ${num} (120Q)`,
+                filename: `NDA_Advanced_Full_Mock_${num}_120Q_QForge.json`,
+                path: `NDA_Advanced_Full_Mock_${num}_120Q_QForge.json`,
+                type: 'JSON',
+                category: 'Question Banks'
+            });
+        }
+
+        // 4. ZIP file
+        const zipEntries = [{
+            name: "NDA 2015-2026 All Attempts Maths GAT Answer Keys",
+            filename: "NDA_2015_to_2026_All_Attempts_Maths_GAT_Answer_Keys.zip",
+            path: "NDA_2015_to_2026_All_Attempts_Maths_GAT_Answer_Keys.zip",
+            type: "ZIP",
+            category: "Archives"
+        }];
+
+        // ─── Combine all files ──────────────────────────────────────────
+
+        const files = [];
+
+        // Add PDFs (study material)
+        pdfFilenames.forEach(fname => {
+            files.push({
+                name: displayNameFromFilename(fname),
+                filename: fname,
+                path: fname,
+                type: 'PDF',
+                category: inferCategory(fname, 'PDF')
+            });
+        });
+
+        // Add answer keys (override category)
+        answerKeyFilenames.forEach(fname => {
+            files.push({
+                name: displayNameFromFilename(fname),
+                filename: fname,
+                path: fname,
+                type: 'PDF',
+                category: 'Answer Keys'
+            });
+        });
+
+        // Add HTML programs
+        htmlFilenames.forEach(fname => {
+            files.push({
+                name: displayNameFromFilename(fname),
+                filename: fname,
+                path: fname,
+                type: 'HTML',
+                category: 'OPS Programs'
+            });
+        });
+
+        // Add JSON entries
+        jsonEntries.forEach(entry => {
+            files.push(entry);
+        });
+
+        // Add ZIP
+        zipEntries.forEach(entry => {
+            files.push(entry);
+        });
+
+        // ════════════════════════════════════════════════════════════════
+        //  END OF FILE REGISTRY — Do not edit below unless you know what
+        //  you're doing.  The UI renders automatically from the array above.
+        // ════════════════════════════════════════════════════════════════
+
+        // ─── helpers ─────────────────────────────────────────────────────
+        function getFileIcon(type) {
+            const t = type.toLowerCase();
+            if (t === 'pdf') return '&#128196;';
+            if (t === 'html') return '&#127760;';
+            if (t === 'json') return '&#128451;';
+            if (t === 'zip') return '&#128193;';
+            if (t === 'js') return '&#9889;';
+            if (t === 'txt' || t === 'md') return '&#128220;';
+            return '&#128451;';
+        }
+
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        // ─── stats ──────────────────────────────────────────────────────
+        function updateStats(filteredFiles) {
+            const total = files.length;
+            const pdfs = files.filter(f => f.type === 'PDF').length;
+            const htmls = files.filter(f => f.type === 'HTML').length;
+            const jsons = files.filter(f => f.type === 'JSON').length;
+            const others = files.filter(f => !['PDF', 'HTML', 'JSON', 'ZIP'].includes(f.type)).length;
+
+            document.getElementById('statTotal').textContent = total;
+            document.getElementById('statPdf').textContent = pdfs;
+            document.getElementById('statHtml').textContent = htmls;
+            document.getElementById('statJson').textContent = jsons;
+            document.getElementById('statOther').textContent = others + files.filter(f => f.type === 'ZIP').length;
+        }
+
+        // ─── render ─────────────────────────────────────────────────────
+        function renderFiles(fileList) {
+            const container = document.getElementById('fileGridContainer');
+            container.innerHTML = '';
+
+            if (!fileList.length) {
+                container.innerHTML =
+                    `<div class="empty-state"><span class="icon">&#128269;</span>No files match your search or filter.</div>`;
+                return;
+            }
+
+            // group by category
+            const groups = {};
+            fileList.forEach(f => {
+                const cat = f.category || 'Other';
+                if (!groups[cat]) groups[cat] = [];
+                groups[cat].push(f);
+            });
+
+            const sortedCats = Object.keys(groups).sort((a, b) => a.localeCompare(b));
+
+            for (const cat of sortedCats) {
+                const items = groups[cat];
+                const section = document.createElement('div');
+                section.className = 'category-section';
+
+                const title = document.createElement('div');
+                title.className = 'category-title';
+                title.innerHTML =
+                    `${escapeHtml(cat)} <span class="count">${items.length} file${items.length !== 1 ? 's' : ''}</span>`;
+                section.appendChild(title);
+
+                const grid = document.createElement('div');
+                grid.className = 'file-grid';
+
+                items.forEach(f => {
+                    const card = document.createElement('div');
+                    card.className = 'file-card';
+                    card.dataset.type = f.type.toLowerCase();
+
+                    const icon = getFileIcon(f.type);
+                    const typeLabel = f.type;
+
+                    card.innerHTML = `
+                        <div class="card-top">
+                            <div class="card-icon">${icon}</div>
+                            <div class="card-info">
+                                <div class="card-name">${escapeHtml(f.name)}</div>
+                                <div class="card-meta">
+                                    <span class="type-badge">${escapeHtml(typeLabel)}</span>
+                                    <span class="cat-badge">${escapeHtml(cat)}</span>
+                                </div>
+                                <div class="card-filename" title="${escapeHtml(f.filename)}">${escapeHtml(f.filename)}</div>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <a href="${escapeHtml(f.path)}" target="_blank" rel="noopener noreferrer" class="btn-open">
+                                &#9654; Open File
+                            </a>
+                            <a href="${escapeHtml(f.path)}" download class="btn-download">
+                                &#11015; Download
+                            </a>
+                        </div>
+                    `;
+                    grid.appendChild(card);
+                });
+
+                section.appendChild(grid);
+                container.appendChild(section);
+            }
+        }
+
+        // ─── filtering & sorting ──────────────────────────────────────
+        let currentFilter = 'all';
+        let currentSearch = '';
+        let currentSort = 'name-asc';
+
+        function getFilteredAndSorted() {
+            let result = [...files];
+
+            // filter by type
+            if (currentFilter !== 'all') {
+                result = result.filter(f => f.type.toLowerCase() === currentFilter);
+            }
+
+            // search
+            if (currentSearch.trim()) {
+                const q = currentSearch.trim().toLowerCase();
+                result = result.filter(f =>
+                    f.name.toLowerCase().includes(q) ||
+                    f.filename.toLowerCase().includes(q) ||
+                    (f.category || '').toLowerCase().includes(q) ||
+                    f.type.toLowerCase().includes(q)
+                );
+            }
+
+            // sort
+            switch (currentSort) {
+                case 'name-asc':
+                    result.sort((a, b) => a.name.localeCompare(b.name));
+                    break;
+                case 'name-desc':
+                    result.sort((a, b) => b.name.localeCompare(a.name));
+                    break;
+                case 'type':
+                    result.sort((a, b) => a.type.localeCompare(b.type) || a.name.localeCompare(b.name));
+                    break;
+                case 'category':
+                    result.sort((a, b) => (a.category || '').localeCompare(b.category || '') || a.name.localeCompare(b
+                    .name));
+                    break;
+                default:
+                    break;
+            }
+
+            return result;
+        }
+
+        function refresh() {
+            const filtered = getFilteredAndSorted();
+            renderFiles(filtered);
+            updateStats(filtered);
+        }
+
+        // ─── event listeners ────────────────────────────────────────────
+        document.addEventListener('DOMContentLoaded', () => {
+            // filter buttons
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    currentFilter = btn.dataset.filter;
+                    refresh();
+                });
+            });
+
+            // search
+            document.getElementById('searchInput').addEventListener('input', (e) => {
+                currentSearch = e.target.value;
+                refresh();
+            });
+
+            // sort
+            document.getElementById('sortSelect').addEventListener('change', (e) => {
+                currentSort = e.target.value;
+                refresh();
+            });
+
+            // initial render
+            refresh();
+        });
+    </script>
+
+</body>
+</html>
